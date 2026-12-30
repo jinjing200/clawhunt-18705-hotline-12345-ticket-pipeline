@@ -17,7 +17,7 @@ Harbor 格式可直接交付的题目包：`harbor_task/` 是题目本体（inst
 
 ```
 harbor_task/
-  instruction.md            题面（10 节，22.9 KB）
+  instruction.md            题面（11 节 §0–§10，22.9 KB）
   task.toml                 Harbor 配置（verifier 900 s / agent 4 h）
   environment/
     Dockerfile              python:3.11-slim，COPY app/，构建期跑一次 legacy 自检
