@@ -137,11 +137,13 @@ python3 -m pipeline.cli run --input <DIR> --out <DIR> --watermark <YYYY-MM-DDTHH
 | 2 | `E_TYPE` | `type` 不在 5 个枚举内 |
 | 3 | `E_FIELD` | 核心字段缺失/非字符串/空串；或该类型的额外必填字段缺失/为空 |
 | 4 | `E_TIME` | `event_time` 或 `ingest_time` 不能按 `YYYY-MM-DDTHH:MM:SS` 解析；或 `event_time > ingest_time` |
-| 5 | `E_FIELD` | `callback` 的 `satisfaction` 不是整数或不在 1–5（已能解析成整数但在范围外的、非整数的一律此码） |
+| 5 | `E_FIELD` | `callback` 的 `satisfaction` 不是整数或不在 1–5（整数，以及能解析成整数的字符串如 `"3"`，按整数接受；越界、非数字字符串如 `"x"`、空串一律此码） |
 | 6 | `E_CATEGORY` | `call` 的 `src_category` 不在 `category_map.csv` 中 |
 | 7 | `E_DEPT` | 带 `dept_id` 的类型（call/transfer/handle/finish）在 `event_time` 时点命中不到 `org.csv` 有效行 |
 
 `rejects.csv` 列（顺序固定）：`source,line,event_id,ticket_no,reason_code,detail`
+
+- 行序：校验拒绝与孤儿拒绝（`E_ORPHAN`）合并后，统一按 `(source, line)` 升序写出。
 
 - `source` = 事件文件**基名**（如 `hotline_a.jsonl`）；`line` = 1 起物理行号。
 - `detail` = 自由文本（说明原因，确定性、单行、≤120 字符）；判分不比对 detail 文字，只要求非空且 ≤120 字符。
@@ -185,7 +187,7 @@ python3 -m pipeline.cli run --input <DIR> --out <DIR> --watermark <YYYY-MM-DDTHH
 2. 之后每张单 `t`：
    - `within = (t.accept_time - 当前组 first) <= merge_window_hours 小时`（**恰好等于窗口算 within**）；
    - `closed = 当前组 finish 非空 且 t.accept_time > 当前组 finish`；
-   - 若 `within` 且 `not closed` → **并入**当前组；组 `finish` 更新为 `max(组 finish, t.finish_time)`（任一方为空则不更新；双方都有取较晚者）；
+   - 若 `within` 且 `not closed` → **并入**当前组；组 `finish` 更新规则：`t.finish_time` 为空则组 `finish` 不变；`t.finish_time` 非空时，若组 `finish` 为空则取 `t.finish_time`，否则取两者较晚者（即组 `finish` = 组内所有非空 `finish_time` 的最大值）；
    - 否则 → 开新组：`first = t.accept_time`，`finish = t.finish_time`，`parent = 当前组主单 ticket_no`（当且仅当 `closed` 为真；否则 `parent = ""`，即「窗口过了但上一组还没办结」只开新组、不挂父单）。
 
 每个组产出一行工单，`ticket_no` = 组主单（= 组内 `(accept_time, ticket_no)` 最小的那张单）的 `ticket_no`：

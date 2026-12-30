@@ -27,7 +27,7 @@ SOURCES.md                 ← 来源与授权：全合成、零第三方、MIT
 PROGRESS.log               ← 阶段流水（带时间）
 meta.json meta-files.json  ← 统计 + 全量 sha256 清单（tools/mkmeta.py 生成）
 harbor_task/
-  instruction.md           ← 做题者唯一说明（22,911 字节，11 节 §0–§10）
+  instruction.md           ← 做题者唯一说明（23,215 字节，11 节 §0–§10）
   task.toml                ← Harbor 配置（verifier 900 s / agent 4 h / python:3.11-slim）
   environment/
     Dockerfile             ← python:3.11-slim，构建期零装包、零外网，跑一次 legacy 自检

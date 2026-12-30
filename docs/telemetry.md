@@ -11,7 +11,7 @@
 | S1 预言机 | 17:07–17:10 | `tests/fixtures/reference.py`（509 行） |
 | S2 夹具生成器 | 17:09–17:13 | `gen_fixtures.py`（485 行）+ dev/edge/hidden 三套 + expected |
 | S3 参考解修通 | 17:10–17:32 | `engine.py` 287 行 / `runner.py` 197 行 / `cli.py` 33 行，与预言机逐单元格对齐 |
-| S4 题面与环境 | 17:24–17:33 | `instruction.md`（22,911 字节）、`legacy.py` 108 行、`Dockerfile`、`task.toml`、`solve.sh`、可见数据拷贝 |
+| S4 题面与环境 | 17:24–17:33 | `instruction.md`（23,215 字节，试做后修订；试做副本 22,911 字节）、`legacy.py` 108 行、`Dockerfile`、`task.toml`、`solve.sh`、可见数据拷贝 |
 | S5 判分脚本 | 17:28–17:34 | `test_outputs.py`（646 行、94 CHECK）、`test.sh` |
 | S6 自验框架 | 17:36–17:40 | `checks/{verify,mutation,audit}.py`，`verify --mode all` ok=true |
 | S7 加固 | 17:38–17:42 | 输入 stage 到临时目录（不带 expected）；stub 空壳不再让判分脚本崩溃（94 行全跑完） |

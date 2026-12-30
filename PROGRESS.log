@@ -12,3 +12,4 @@
 2026-12-30 17:57 CST GitHub 已推：https://github.com/jinjing200/clawhunt-18705-hotline-12345-ticket-pipeline（main，89 文件，meta-files 77 文件 27,104,765 字节，remote blob sha 与本地一致）
 2026-12-30 18:30 CST 接单参谋：README 重写为 8.0KB 含客户 6 条 AC 逐条命令/预期输出对照表（§2）+ 已知缺口 R1/R2；新建 docs/model_trial.md（进行中版本，含隔离设置与 TRIAL.log 原文，回执后替换数字）；18:28 实测 test.sh 快跑：reward.txt=1、94/94、reward.json 一致
 2026-12-30 18:33 CST 盲测 r1 回执：试做者（18:25:27→18:29:14，约 4 分钟）写 core.py 27.5KB + cli.py，自测 dev 616/edge 28→32 全过；出题方判分 SUMMARY total=94 passed=88 failed=6 → reward 0.0（失分 F03/F06/W16/W17/A06/A09：合并组 finish 口径 + rejects.csv 行序）；docs/model_trial.md 定稿、GRADE_output.txt 落盘；mkmeta 78 文件 27,115,408 字节 --check 通过
+2026-12-30 18:38 CST 参谋 18:32 按试做 3 条模糊处改 harbor_task/instruction.md（22,911→23,215 B：satisfaction 字符串整数、rejects.csv 行序、合并组 finish 取非空最大值）；同步 README/milestones/telemetry 字节数、model_trial.md 加「试做后修订」节；oracle 94/94 2.93s、empty 0.0 1.15s 复跑通过；mkmeta 重算

@@ -1,8 +1,8 @@
 {
  "algorithm": "sha256",
  "count": 78,
- "total_bytes": 27115821,
- "generated_at": "2026-12-30T18:32:09+0800",
+ "total_bytes": 27117993,
+ "generated_at": "2026-12-30T18:33:55+0800",
  "root": "clawhunt-18705-hotline-12345-ticket-pipeline",
  "files": [
   {
@@ -22,13 +22,13 @@
   },
   {
    "path": "PROGRESS.log",
-   "bytes": 3316,
-   "sha256": "a226276330428137ca996531553d4d554c2c143511597b62f58ed1d84dd25c15"
+   "bytes": 4161,
+   "sha256": "9ea5e49b61403e2e00296e22d92d7c73fd79f8d7ab6ca298fd5994a0f07fdeb9"
   },
   {
    "path": "README.md",
    "bytes": 8074,
-   "sha256": "bf3e4cc09c6132d6330b31919b63f63a44506d7b9a9a74660fbee1bc9dad0f00"
+   "sha256": "537be7023a914aebeee85b1cbae67741e6393d1c3f24d02dfebc851ef7b52b5c"
   },
   {
    "path": "SOURCES.md",
@@ -63,12 +63,12 @@
   {
    "path": "docs/milestones.md",
    "bytes": 3505,
-   "sha256": "acf11cab84fefb074714399d71a0d21e718420d4ccc47a28ad24bde9d7d4fa13"
+   "sha256": "e8a0f5bf60e0eaa733fdf9e308c6921f2f2be3e2e8725069fea4c3a26d724389"
   },
   {
    "path": "docs/model_trial.md",
-   "bytes": 4845,
-   "sha256": "f92acc780916fad1e13999fd84df067748eb19aa68ed70209178034941e5b626"
+   "bytes": 5821,
+   "sha256": "a5738aa737aa07fa6a1dc5331d0f4a981e2e5269112d46a96231c7e0ae867af4"
   },
   {
    "path": "docs/mutation_report.md",
@@ -82,8 +82,8 @@
   },
   {
    "path": "docs/telemetry.md",
-   "bytes": 2541,
-   "sha256": "87362630e23f61f93bebf4da43bc42c2a331569c75d9d3dfca38b5c272fd0693"
+   "bytes": 2588,
+   "sha256": "bae0d7f0e1c2a6b08433435a81ad8c841e2c3182b306089425ff4c80ef4395da"
   },
   {
    "path": "docs/verify_all_result.json",
@@ -192,8 +192,8 @@
   },
   {
    "path": "harbor_task/instruction.md",
-   "bytes": 22911,
-   "sha256": "507b064ad2df87ce84e0711dae8e473248d1e389fee00e7f113e9e53e4aee034"
+   "bytes": 23215,
+   "sha256": "2322bc01569d324330536cd510710677c8e31106a0e4720c50ba9dfcbab432d8"
   },
   {
    "path": "harbor_task/solution/files/pipeline/__init__.py",

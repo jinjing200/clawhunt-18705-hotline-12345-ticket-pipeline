@@ -24,7 +24,7 @@ graph TD
 
 | # | 里程碑 | 产出 | 检查点（命令 → 预期） | 人天 |
 |---|---|---|---|---|
-| M1 | 契约冻结 | `instruction.md`（22,911 字节、11 节 §0–§10）、`task.toml`；5 张 CSV 列序、15 键 dq_report、5 键 state、7 个 reason_code、CLI 退出码 | `grep -c '^## ' instruction.md` → 11；`grep -c '^\\[' task.toml` → 5 | 0.5 |
+| M1 | 契约冻结 | `instruction.md`（23,215 字节、11 节 §0–§10）、`task.toml`；5 张 CSV 列序、15 键 dq_report、5 键 state、7 个 reason_code、CLI 退出码 | `grep -c '^## ' instruction.md` → 11；`grep -c '^\\[' task.toml` → 5 | 0.5 |
 | M2 | 数据与预言机 | `tests/fixtures/reference.py`（509 行，独立实现，不 import 参考解）、`gen_fixtures.py`（485 行，固定种子）、三套数据 + expected | 三套规模见下表；`python3 gen_fixtures.py --only edge_case` → `built edge_case` | 1.0 |
 | M3 | 起始工程 | `environment/app/pipeline/{legacy.py,cli.py}`（能跑、口径全错，缺陷 10 条对应题面 §9）、`data/dev`+`data/edge`、`Dockerfile` | legacy 走判分入口 → reward 0.0，11/94 通过（实测 `checks/out/empty.json`） | 0.25 |
 | M4 | 参考解 | `solution/files/pipeline/`（`engine.py` 287 行 + `runner.py` 197 行 + `cli.py` 33 行 + `__init__.py`）、`solution/solve.sh` | `checks/verify.py --mode oracle` → reward 1.0、94/94、2.88 s；edge 0.03 s / dev 0.08 s / hidden 2.13 s | 1.0 |
