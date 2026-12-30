@@ -1,0 +1,15 @@
+{
+ "category": "backend",
+ "clawhunt_title": "[客户代发] B4 数据管道重构·政务系统·专家·#09692",
+ "difficulty": "expert",
+ "meta_files": {
+  "algorithm": "sha256",
+  "count": 77,
+  "file": "meta-files.json",
+  "generated_at": "2026-12-30T17:53:44+0800",
+  "total_bytes": 27105250
+ },
+ "problem_id": 18705,
+ "task_id": "#09692",
+ "topic": "B4 数据管道重构 · 政务系统 · 专家 ·「12345 便民热线」工单主题库"
+}

@@ -1,0 +1,7 @@
+{"caller_key": "K7", "channel": "phone", "dept_id": "D11", "event_id": "E2001", "event_time": "2026-09-10T09:00:00", "ingest_time": "2026-11-05T09:00:00", "src_category": "s_market", "ticket_no": "T2001", "type": "call"}
+{"caller_key": "K1", "channel": "phone", "dept_id": "D01", "event_id": "E2002", "event_time": "2026-08-03T21:00:00", "ingest_time": "2026-11-05T09:05:00", "src_category": "s_market", "ticket_no": "T1001", "type": "call"}
+{"caller_key": "K1", "channel": "phone", "dept_id": "D01", "event_id": "E2003", "event_time": "2026-08-03T22:00:00", "ingest_time": "2026-11-05T09:10:00", "src_category": "s_market", "ticket_no": "T2002", "type": "call"}
+{"dept_id": "D01", "event_id": "E2004", "event_time": "2026-08-12T09:00:00", "ingest_time": "2026-11-05T09:15:00", "result_code": "RESOLVED", "ticket_no": "T1007", "type": "finish"}
+{"event_id": "E2005", "event_time": "2026-08-13T09:00:00", "ingest_time": "2026-11-05T09:20:00", "satisfaction": 5, "ticket_no": "T1007", "type": "callback"}
+{"dept_id": "D01", "event_id": "E2006", "event_time": "2026-08-11T10:00:00", "ingest_time": "2026-11-05T09:25:00", "operator": "OP1", "ticket_no": "T1007", "type": "handle"}
+{"caller_key": "K37", "channel": "phone", "dept_id": "D12", "event_id": "E2007", "event_time": "2026-11-05T09:00:00", "ingest_time": "2026-11-05T09:30:00", "src_category": "t_road", "ticket_no": "T2003", "type": "call"}

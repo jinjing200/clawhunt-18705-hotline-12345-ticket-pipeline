@@ -1,0 +1,48 @@
+{
+ "expect": "reward 1.0, 94/94",
+ "mode": "oracle",
+ "observed": {
+  "checks_failed": 0,
+  "checks_passed": 94,
+  "checks_total": 94,
+  "failed_first": [],
+  "groups": {
+   "A_audit": {
+    "failed": 0,
+    "passed": 15,
+    "total": 15
+   },
+   "F_feature": {
+    "failed": 0,
+    "passed": 27,
+    "total": 27
+   },
+   "I_idem": {
+    "failed": 0,
+    "passed": 8,
+    "total": 8
+   },
+   "O_org": {
+    "failed": 0,
+    "passed": 8,
+    "total": 8
+   },
+   "S_contract": {
+    "failed": 0,
+    "passed": 12,
+    "total": 12
+   },
+   "W_watermark": {
+    "failed": 0,
+    "passed": 24,
+    "total": 24
+   }
+  },
+  "rc": 0,
+  "reward": 1.0,
+  "reward_txt": "1",
+  "seconds": 2.88
+ },
+ "ok": true,
+ "wall_seconds": 2.89
+}

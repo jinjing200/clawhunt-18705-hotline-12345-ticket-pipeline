@@ -1,0 +1,21 @@
+{
+ "determinism": {
+  "dev_case": true,
+  "edge_case": true,
+  "hidden_case": true
+ },
+ "empty_reward": 0.0,
+ "equivalent_pass": "1/1",
+ "mode": "all",
+ "mutants_caught": "15/15",
+ "ok": true,
+ "oracle_checks": "94/94",
+ "oracle_reward": 1.0,
+ "sections": {
+  "determinism": true,
+  "empty": true,
+  "mutants": true,
+  "oracle": true
+ },
+ "task": "18705"
+}

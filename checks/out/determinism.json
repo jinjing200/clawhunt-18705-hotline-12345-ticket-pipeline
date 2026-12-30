@@ -1,0 +1,63 @@
+{
+ "datasets": {
+  "dev_case": {
+   "differing": [],
+   "files_compared": 11,
+   "ok": true,
+   "seconds_first_run": 0.08,
+   "sha256": {
+    "dept_monthly.csv": "18626031c80ca92d171961c9e7486521e6b9831f9006209402e811f911bfc651",
+    "dq_report.json": "a9fad9862d489f01e8ae01100a73bf431c79293ac5d539d1df1d1453380b19ac",
+    "late_impact.csv": "a5d59f0dd21a0cf4a846d8724ccd8aabaf05ea32234e533d3c549285d2c93327",
+    "partitions/2026-05/tickets.csv": "4ce63968f18aae463d177509df4824d2b80cc706b9c844b45bfe70dc3d5d2292",
+    "partitions/2026-06/tickets.csv": "c9083a4416b678322d4b755e9a3186a54f0c21c3e699255d361e94118e7a3ed8",
+    "partitions/2026-07/tickets.csv": "8615125ed2615aef5b4c624f15ab828cbbcc44b461c5c19f0532aeacbc9511e2",
+    "partitions/2026-08/tickets.csv": "4bc436f61bf239c76deebad44a5a1c0033baeb3f030ac4f07fadb9f9ddb3d2b9",
+    "rejects.csv": "c4ade0f93093b9961cbfdb4d3410a69e46b34f6830179ac49ebf58c15b7b6e79",
+    "side_output.csv": "f1d348b03c16d5c15807d91f5e787db281a35dc2f93226b8957dd602e2cfc8f8",
+    "state.json": "8271f9e27c83f7affc3bf08d4a14429f35cc7e3a9bfad7ebee8351d2e194705c",
+    "tickets.csv": "1ececb5455c15a89b22a192320f9b234a8c8f1de85326c0b2754a5304a6c548d"
+   }
+  },
+  "edge_case": {
+   "differing": [],
+   "files_compared": 10,
+   "ok": true,
+   "seconds_first_run": 0.03,
+   "sha256": {
+    "dept_monthly.csv": "8f3879ae461ca53dc4afd39941e84568698e57a86b02cb76130b7addd40f1f77",
+    "dq_report.json": "48df99715570c4f9ed325b05265282d6acf64b468731699b3b755fc158a772f1",
+    "late_impact.csv": "a5d59f0dd21a0cf4a846d8724ccd8aabaf05ea32234e533d3c549285d2c93327",
+    "partitions/2026-08/tickets.csv": "0a8a676d82da12de5a1ca41f76800abbcf523edd7e3b82cef4d53eb85ace3ed6",
+    "partitions/2026-09/tickets.csv": "9ac20abe9a968e60b8320401e692ffa794de3e251a577e7611912c70a5a62f3e",
+    "partitions/2026-10/tickets.csv": "4fce6e2a5afcc1079442f100b1d8764c419d892a163860a8f1be11d8982568a7",
+    "rejects.csv": "c42b8df7997b0b5584e13b488ab39b420a04bfd1f1ea5a0f77fe92a066aca448",
+    "side_output.csv": "e20bb7cbb9b11fd70c21be8bb5905552e227ef302998a499e4ed613ffc499dfa",
+    "state.json": "e345cb23ef8d461bc9738ea177833209998ec41417fb15a75b6dc90102256569",
+    "tickets.csv": "00dd9c4b4de8a2a89a86fae1f7bb5837560bf0127f7334df5c41de78a3dabe01"
+   }
+  },
+  "hidden_case": {
+   "differing": [],
+   "files_compared": 11,
+   "ok": true,
+   "seconds_first_run": 2.13,
+   "sha256": {
+    "dept_monthly.csv": "583ebf488485411ad96fd0539cab7eea5583355441f0a1ace98e5f4591f406bb",
+    "dq_report.json": "fb01c26cf54795c1a2fff40ec10afcdfb67d20cca215485c7d3822e17a826777",
+    "late_impact.csv": "a5d59f0dd21a0cf4a846d8724ccd8aabaf05ea32234e533d3c549285d2c93327",
+    "partitions/2026-05/tickets.csv": "554447c88e0cc74751280d58b5f1de8ab531dae17ed3e49d2eacb2e61af7567b",
+    "partitions/2026-06/tickets.csv": "613a864f80beeea1e0a2e8cf950c63b87ab75ef1ec1ee67ea4943ba6f6214cef",
+    "partitions/2026-07/tickets.csv": "1c1b837349ce763af850e3cae45a2666cfb807cc6dc0c743b166242072fc2654",
+    "partitions/2026-08/tickets.csv": "15508a843498ea5cfa66fe0d68cd5f2a04a6e5cd79d9e301cc301ecd0916d658",
+    "rejects.csv": "825aa8f42731db2469d91fdd4bcb451c2d787dbab392f4327a37add5ff0ba15c",
+    "side_output.csv": "73f6478aede4c0ef014db9d04289513dccabe1f4edbd81d9ffb6e212b5ae67ba",
+    "state.json": "9f888c32712ad3472d5813dc1d1a69e526a3e4a32971ddabe59679bf370a05be",
+    "tickets.csv": "85500ae9a56dba258346bfce1c3e7fa0ddf4467b6ff65ab88e3c007b0112cafe"
+   }
+  }
+ },
+ "mode": "determinism",
+ "ok": true,
+ "wall_seconds": 4.5
+}

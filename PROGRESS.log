@@ -1,0 +1,12 @@
+2026-12-30 11:36 CST 首领建 18705 骨架：harbor_task/{environment/app/{pipeline,data/{dev,edge}},solution/files/pipeline,tests/fixtures}、checks/out、docs、tools、.github/workflows；tools/mkmeta.py 与 CI workflow 由 18704 改号复用（problem 18705 / #09692）。内容（instruction、legacy、reference、gen_fixtures、test_outputs、solve、verify、audit、mutation、docs）待写。
+2026-12-30 17:25:00 CST 接续前序落盘：harbor_task 下 instruction/legacy/cli/gen_fixtures/reference/test_outputs/solution(engine,runner) 与 dev/edge/hidden 数据及 expected 已存在；缺口=checks/{verify,audit,mutation}.py、docs/*、README/SOURCES、mkmeta 复核。先实跑验证现有 pipeline。
+2026-12-30 17:27:25 CST 修 test_outputs 两处：main() 补 global 变量、I04 取第二轮后 stat；solution runner --resume 同水位线重跑改为幂等（state 记 late_impact，沿用 prev_watermark）。实跑 solution：test_outputs SUMMARY total=94 passed=94 failed=0（dev 616 单/edge/hidden 20382 单）。
+2026-12-30 17:28:39 CST instruction 补 --resume 同水位线重跑幂等规则；test_outputs 输入改 stage 到临时目录（不拷 expected/）；复跑 solution 94/94。
+2026-12-30 17:34 CST 首领：子代理把 verify.py/mutation.py 写到 bot 家目录嵌套绝对路径，已 cp 回 ~/clawhunt/18705/checks/（verify 10881B、mutation 8241B）；开始跑 mutation 与 verify --mode all。
+2026-12-30 17:46 CST 交付主体打通：reference.py(509)/gen_fixtures.py(485)/engine+runner+cli(517)/test_outputs.py(646, 94 CHECK)
+2026-12-30 17:47 CST verify --mode all: ok=true (oracle 94/94 reward 1.0 3.14s; empty 0.0 11/94; determinism 3/3; mutants 15/15 + eq 1/1 50.3s)
+2026-12-30 17:47 CST audit.py 15/15 (12 静态 + 3 作弊解全 reward 0.0); 输入 stage 到临时目录(不带 expected)
+2026-12-30 17:48 CST 文档：README/SOURCES/docs/{milestones,anti_cheat_audit,mutation_report,telemetry}.md；R1 残余风险已写明
+2026-12-30 17:50 CST meta.json/meta-files.json 生成并 --check 通过；推 GitHub（api.github.com 可用，github.com:443 被墙 → 走 Git Data API 推）
+2026-12-30 17:56 CST 终检（当前盘面）：verify --mode all ok=true（oracle 94/94 reward 1.0 2.88s / empty 0.0 11/94 / determinism 3/3 / mutants 15/15 + 等价 1/1 46.4s）；audit 15/15 1.2s；mkmeta --check mismatch=0
+2026-12-30 17:57 CST GitHub 已推：https://github.com/jinjing200/clawhunt-18705-hotline-12345-ticket-pipeline（main，89 文件，meta-files 77 文件 27,104,765 字节，remote blob sha 与本地一致）

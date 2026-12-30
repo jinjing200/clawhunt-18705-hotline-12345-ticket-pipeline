@@ -1,0 +1,582 @@
+not json at all
+{"caller_key": "KX", "channel": "phone", "dept_id": "D99", "event_id": "B000006", "event_time": "2026-07-06T06:16:42", "ingest_time": "2026-07-06T06:16:42", "src_category": "s_market", "ticket_no": "TB000006", "type": "call"}
+{"event_id": "B000005", "event_time": "2026-07-29T02:50:56", "ingest_time": "2026-07-29T02:50:56", "satisfaction": "x", "ticket_no": "TB000005", "type": "callback"}
+{"dept_id": "D16", "event_id": "B000004", "event_time": "2026-13-45T99:00:00", "ingest_time": "2026-07-12T13:22:39", "operator": "OP1", "ticket_no": "TB000004", "type": "handle"}
+{"dept_id": "D16", "event_id": "B000003", "event_time": "2026-07-30T13:38:31", "ingest_time": "2026-07-30T12:38:31", "operator": "OP1", "ticket_no": "TB000003", "type": "handle"}
+{"event_id": "B000000", "event_time": "2026-07-23T08:31:49", "ingest_time": "2026-07-23T08:31:49", "ticket_no": "TB000000", "type": "dispatch"}
+{"dept_id": "D08", "event_id": "S00001380", "event_time": "2026-08-04T14:42:00", "from_dept": "D07", "ingest_time": "2026-08-04T16:49:28", "ticket_no": "TS0000374", "type": "transfer"}
+{"event_id": "S00001999", "event_time": "2026-06-16T11:23:52", "ingest_time": "2026-06-16T11:25:52", "satisfaction": 5, "ticket_no": "TS0000541", "type": "callback"}
+{"caller_key": "KC00006", "channel": "visit", "dept_id": "D08", "event_id": "S00000722", "event_time": "2026-06-13T05:52:24", "ingest_time": "2026-06-13T07:05:24", "src_category": "s_waste", "ticket_no": "TS0000188", "type": "call"}
+{"dept_id": "D03", "event_id": "S00000508", "event_time": "2026-05-06T04:15:32", "ingest_time": "2026-05-06T04:55:32", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000130", "type": "finish"}
+{"caller_key": "KC00080", "channel": "web", "dept_id": "D07", "event_id": "S00001522", "event_time": "2026-06-24T13:44:29", "ingest_time": "2026-06-24T15:03:20", "src_category": "l_wage", "ticket_no": "TS0000412", "type": "call"}
+{"dept_id": "D04", "event_id": "S00000948", "event_time": "2026-05-04T04:58:16", "ingest_time": "2026-05-04T07:51:19", "operator": "OP07", "ticket_no": "TS0000253", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00001229", "event_time": "2026-06-02T11:54:27", "ingest_time": "2026-06-02T15:24:44", "operator": "OP25", "ticket_no": "TS0000331", "type": "handle"}
+{"dept_id": "D16", "event_id": "S00001619", "event_time": "2026-05-20T14:03:14", "from_dept": "D09", "ingest_time": "2026-05-20T16:19:36", "ticket_no": "TS0000438", "type": "transfer"}
+{"dept_id": "D04", "event_id": "S00001041", "event_time": "2026-08-01T00:10:11", "ingest_time": "2026-08-01T03:03:35", "operator": "OP24", "ticket_no": "TS0000280", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00000823", "event_time": "2026-07-29T20:59:31", "from_dept": "D10", "ingest_time": "2026-07-29T23:13:30", "ticket_no": "TS0000218", "type": "transfer"}
+{"dept_id": "D03", "event_id": "S00000535", "event_time": "2026-05-12T02:14:46", "ingest_time": "2026-05-12T04:44:44", "operator": "OP06", "ticket_no": "TS0000137", "type": "handle"}
+{"event_id": "S00000273", "event_time": "2026-05-06T03:55:49", "ingest_time": "2026-05-06T04:56:49", "satisfaction": 2, "ticket_no": "TS0000069", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00000983", "event_time": "2026-08-03T17:14:09", "ingest_time": "2026-08-03T17:17:09", "result_code": "RESOLVED", "ticket_no": "TS0000263", "type": "finish"}
+{"event_id": "S00001296", "event_time": "2026-06-30T23:49:48", "ingest_time": "2026-07-01T00:35:48", "satisfaction": 3, "ticket_no": "TS0000348", "type": "callback"}
+{"event_id": "S00000220", "event_time": "2026-08-20T13:39:14", "ingest_time": "2026-08-20T13:54:14", "satisfaction": 1, "ticket_no": "TS0000056", "type": "callback"}
+{"dept_id": "D01", "event_id": "S00000259", "event_time": "2026-07-25T03:14:58", "ingest_time": "2026-07-25T04:12:58", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000066", "type": "finish"}
+{"event_id": "S00000019", "event_time": "2026-07-28T02:37:47", "ingest_time": "2026-07-28T03:09:47", "satisfaction": 2, "ticket_no": "TS0000004", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00001769", "event_time": "2026-08-14T18:17:33", "ingest_time": "2026-08-14T21:01:33", "operator": "OP13", "ticket_no": "TS0000478", "type": "handle"}
+{"caller_key": "KC00032", "channel": "phone", "dept_id": "D10", "event_id": "S00001941", "event_time": "2026-08-07T07:33:03", "ingest_time": "2026-08-07T10:41:03", "src_category": "h_quality", "ticket_no": "TS0000524", "type": "call"}
+{"dept_id": "D02", "event_id": "S00000039", "event_time": "2026-05-12T22:30:45", "from_dept": "D07", "ingest_time": "2026-05-13T00:12:27", "ticket_no": "TS0000010", "type": "transfer"}
+{"dept_id": "D06", "event_id": "S00000380", "event_time": "2026-08-10T21:55:20", "ingest_time": "2026-08-10T23:33:20", "result_code": "TRANSFERRED", "ticket_no": "TS0000097", "type": "finish"}
+{"dept_id": "D10", "event_id": "S00000119", "event_time": "2026-07-01T06:03:12", "ingest_time": "2026-07-01T06:44:12", "result_code": "RESOLVED", "ticket_no": "TS0000030", "type": "finish"}
+{"caller_key": "KC00035", "channel": "app", "dept_id": "D07", "event_id": "S00000212", "event_time": "2026-07-16T15:00:59", "ingest_time": "2026-07-16T17:18:59", "src_category": "m_price", "ticket_no": "TS0000055", "type": "call"}
+{"dept_id": "D09", "event_id": "S00000751", "event_time": "2026-05-31T14:06:18", "ingest_time": "2026-05-31T17:44:35", "operator": "OP11", "ticket_no": "TS0000198", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00000164", "event_time": "2026-07-03T23:24:32", "from_dept": "D17", "ingest_time": "2026-07-04T01:36:34", "ticket_no": "TS0000043", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00000530", "event_time": "2026-07-04T17:13:53", "ingest_time": "2026-07-04T20:34:29", "operator": "OP21", "ticket_no": "TS0000136", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00000253", "event_time": "2026-07-29T02:28:08", "ingest_time": "2026-07-29T03:37:08", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000064", "type": "finish"}
+{"caller_key": "KC00016", "channel": "web", "dept_id": "D03", "event_id": "S00002103", "event_time": "2026-06-26T06:18:36", "ingest_time": "2026-06-26T09:25:36", "src_category": "s_waste", "ticket_no": "TS0000569", "type": "call"}
+{"caller_key": "KC00061", "channel": "web", "dept_id": "D06", "event_id": "S00000502", "event_time": "2026-07-27T22:53:28", "ingest_time": "2026-07-28T01:59:28", "src_category": "e_school", "ticket_no": "TS0000129", "type": "call"}
+{"dept_id": "D17", "event_id": "S00001397", "event_time": "2026-08-05T10:58:33", "ingest_time": "2026-08-05T13:00:37", "operator": "OP25", "ticket_no": "TS0000379", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00000462", "event_time": "2026-08-04T00:59:49", "ingest_time": "2026-08-04T02:52:49", "result_code": "RESOLVED", "ticket_no": "TS0000118", "type": "finish"}
+{"event_id": "S00000764", "event_time": "2026-08-12T02:46:45", "ingest_time": "2026-08-12T03:36:45", "satisfaction": 5, "ticket_no": "TS0000202", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00000330", "event_time": "2026-05-04T22:02:54", "from_dept": "D06", "ingest_time": "2026-05-05T00:42:36", "ticket_no": "TS0000083", "type": "transfer"}
+{"event_id": "S00000209", "event_time": "2026-05-18T12:43:01", "ingest_time": "2026-05-18T13:50:01", "satisfaction": 3, "ticket_no": "TS0000053", "type": "callback"}
+{"caller_key": "KC00114", "channel": "letter", "dept_id": "D17", "event_id": "S00000651", "event_time": "2026-07-14T18:32:41", "ingest_time": "2026-07-14T20:53:41", "src_category": "s_waste", "ticket_no": "TS0000167", "type": "call"}
+{"dept_id": "D07", "event_id": "S00002095", "event_time": "2026-07-01T21:46:01", "ingest_time": "2026-07-01T22:39:01", "result_code": "RESOLVED", "ticket_no": "TS0000566", "type": "finish"}
+{"event_id": "S00001730", "event_time": "2026-06-23T18:13:34", "ingest_time": "2026-06-23T18:18:34", "satisfaction": 2, "ticket_no": "TS0000467", "type": "callback"}
+{"caller_key": "KC00006", "channel": "app", "dept_id": "D10", "event_id": "S00000265", "event_time": "2026-07-16T01:40:22", "ingest_time": "2026-07-16T03:12:22", "src_category": "m_food", "ticket_no": "TS0000068", "type": "call"}
+{"dept_id": "D10", "event_id": "S00000156", "event_time": "2026-05-19T22:07:52", "from_dept": "D08", "ingest_time": "2026-05-20T00:51:23", "ticket_no": "TS0000041", "type": "transfer"}
+{"dept_id": "D02", "event_id": "S00000198", "event_time": "2026-07-11T07:11:08", "ingest_time": "2026-07-11T08:11:08", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000051", "type": "finish"}
+{"dept_id": "D07", "event_id": "S00002079", "event_time": "2026-07-21T04:52:47", "ingest_time": "2026-07-21T07:16:12", "operator": "OP11", "ticket_no": "TS0000562", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00001022", "event_time": "2026-05-17T03:57:53", "ingest_time": "2026-05-17T04:36:53", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000274", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00000974", "event_time": "2026-06-10T11:07:12", "ingest_time": "2026-06-10T13:07:23", "operator": "OP09", "ticket_no": "TS0000261", "type": "handle"}
+{"caller_key": "KC00038", "channel": "visit", "dept_id": "D10", "event_id": "S00000797", "event_time": "2026-08-14T20:50:12", "ingest_time": "2026-08-14T21:03:12", "src_category": "l_wage", "ticket_no": "TS0000211", "type": "call"}
+{"dept_id": "D01", "event_id": "S00000202", "event_time": "2026-06-20T20:53:39", "ingest_time": "2026-06-20T23:57:13", "operator": "OP29", "ticket_no": "TS0000052", "type": "handle"}
+{"dept_id": "D08", "event_id": "S00000695", "event_time": "2026-07-11T16:35:57", "ingest_time": "2026-07-11T17:39:57", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000179", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00001736", "event_time": "2026-07-06T06:32:46", "ingest_time": "2026-07-06T08:23:46", "result_code": "REJECTED_LAW", "ticket_no": "TS0000469", "type": "finish"}
+{"dept_id": "D02", "event_id": "S00002279", "event_time": "2026-05-14T22:59:53", "ingest_time": "2026-05-15T02:32:31", "operator": "OP02", "ticket_no": "TS0000618", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00001146", "event_time": "2026-08-02T00:13:58", "ingest_time": "2026-08-02T00:37:58", "result_code": "RESOLVED", "ticket_no": "TS0000308", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00000069", "event_time": "2026-07-25T10:05:31", "from_dept": "D10", "ingest_time": "2026-07-25T12:52:58", "ticket_no": "TS0000017", "type": "transfer"}
+{"dept_id": "D17", "event_id": "S00000837", "event_time": "2026-08-10T14:16:58", "ingest_time": "2026-08-10T17:23:04", "operator": "OP03", "ticket_no": "TS0000222", "type": "handle"}
+{"dept_id": "D06", "event_id": "S00001411", "event_time": "2026-05-19T21:05:13", "from_dept": "D04", "ingest_time": "2026-05-19T23:52:15", "ticket_no": "TS0000382", "type": "transfer"}
+{"dept_id": "D03", "event_id": "S00000993", "event_time": "2026-07-02T23:09:12", "ingest_time": "2026-07-03T00:24:12", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000266", "type": "finish"}
+{"caller_key": "KC00099", "channel": "web", "dept_id": "D17", "event_id": "S00001177", "event_time": "2026-05-24T18:06:19", "ingest_time": "2026-05-25T00:37:19", "src_category": "s_market", "ticket_no": "TS0000317", "type": "call"}
+{"dept_id": "D06", "event_id": "S00000504", "event_time": "2026-07-28T00:49:07", "ingest_time": "2026-07-28T02:53:28", "operator": "OP27", "ticket_no": "TS0000129", "type": "handle"}
+{"caller_key": "KC00001", "channel": "visit", "dept_id": "D05", "event_id": "S00001210", "event_time": "2026-06-12T17:44:20", "ingest_time": "2026-06-12T19:07:53", "src_category": "s_market", "ticket_no": "TS0000327", "type": "call"}
+{"event_id": "S00000906", "event_time": "2026-07-29T17:18:27", "ingest_time": "2026-07-29T17:25:27", "satisfaction": 3, "ticket_no": "TS0000240", "type": "callback"}
+{"event_id": "S00000423", "event_time": "2026-08-13T01:56:16", "ingest_time": "2026-08-13T02:27:16", "satisfaction": 2, "ticket_no": "TS0000108", "type": "callback"}
+{"dept_id": "D04", "event_id": "S00000546", "event_time": "2026-05-16T20:11:43", "from_dept": "D10", "ingest_time": "2026-05-16T22:59:27", "ticket_no": "TS0000141", "type": "transfer"}
+{"event_id": "S00000328", "event_time": "2026-05-17T03:19:46", "ingest_time": "2026-05-17T03:56:46", "satisfaction": 4, "ticket_no": "TS0000082", "type": "callback"}
+{"caller_key": "KC00031", "channel": "app", "dept_id": "D10", "event_id": "S00000312", "event_time": "2026-07-30T05:28:16", "ingest_time": "2026-07-30T07:41:16", "src_category": "t_bus", "ticket_no": "TS0000079", "type": "call"}
+{"dept_id": "D08", "event_id": "S00000078", "event_time": "2026-05-25T03:46:41", "from_dept": "D04", "ingest_time": "2026-05-25T05:45:09", "ticket_no": "TS0000019", "type": "transfer"}
+{"dept_id": "D09", "event_id": "S00001024", "event_time": "2026-06-05T23:11:12", "ingest_time": "2026-06-05T23:24:12", "result_code": "RESOLVED", "ticket_no": "TS0000275", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00000289", "event_time": "2026-05-24T04:30:09", "from_dept": "D08", "ingest_time": "2026-05-24T07:05:28", "ticket_no": "TS0000073", "type": "transfer"}
+{"caller_key": "KC00060", "channel": "web", "dept_id": "D03", "event_id": "S00000034", "event_time": "2026-05-31T06:22:39", "ingest_time": "2026-05-31T08:11:39", "src_category": "h_quality", "ticket_no": "TS0000009", "type": "call"}
+{"dept_id": "D07", "event_id": "S00001221", "event_time": "2026-07-11T09:29:51", "from_dept": "D01", "ingest_time": "2026-07-11T11:08:55", "ticket_no": "TS0000329", "type": "transfer"}
+{"dept_id": "D10", "event_id": "S00002241", "event_time": "2026-06-04T14:25:29", "ingest_time": "2026-06-04T17:42:37", "operator": "OP27", "ticket_no": "TS0000606", "type": "handle"}
+{"event_id": "S00001112", "event_time": "2026-05-12T16:16:58", "ingest_time": "2026-05-12T17:13:58", "satisfaction": 2, "ticket_no": "TS0000299", "type": "callback"}
+{"caller_key": "KC00085", "channel": "phone", "dept_id": "D17", "event_id": "S00002214", "event_time": "2026-06-27T07:13:25", "ingest_time": "2026-06-27T07:54:25", "src_category": "e_med", "ticket_no": "TS0000600", "type": "call"}
+{"dept_id": "D03", "event_id": "S00000160", "event_time": "2026-05-26T23:35:03", "ingest_time": "2026-05-27T02:00:56", "operator": "OP23", "ticket_no": "TS0000042", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00000183", "event_time": "2026-06-24T15:48:43", "ingest_time": "2026-06-24T18:50:32", "operator": "OP01", "ticket_no": "TS0000048", "type": "handle"}
+{"dept_id": "D16", "event_id": "S00000478", "event_time": "2026-06-29T19:22:22", "ingest_time": "2026-06-29T22:15:46", "operator": "OP24", "ticket_no": "TS0000122", "type": "handle"}
+{"dept_id": "D06", "event_id": "S00000332", "event_time": "2026-05-10T05:06:36", "ingest_time": "2026-05-10T05:41:36", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000083", "type": "finish"}
+{"dept_id": "D16", "event_id": "S00000373", "event_time": "2026-08-15T23:42:51", "ingest_time": "2026-08-16T01:06:51", "result_code": "REJECTED_LAW", "ticket_no": "TS0000095", "type": "finish"}
+{"caller_key": "KC00119", "channel": "phone", "dept_id": "D02", "event_id": "S00001820", "event_time": "2026-08-10T12:25:06", "ingest_time": "2026-08-10T12:33:06", "src_category": "e_med", "ticket_no": "TS0000491", "type": "call"}
+{"dept_id": "D07", "event_id": "S00000343", "event_time": "2026-08-01T04:49:44", "from_dept": "D08", "ingest_time": "2026-08-01T06:39:29", "ticket_no": "TS0000087", "type": "transfer"}
+{"caller_key": "KC00062", "channel": "visit", "dept_id": "D07", "event_id": "S00001794", "event_time": "2026-06-24T16:10:13", "ingest_time": "2026-06-24T17:33:44", "src_category": "m_price", "ticket_no": "TS0000485", "type": "call"}
+{"caller_key": "KC00050", "channel": "app", "dept_id": "D10", "event_id": "S00000661", "event_time": "2026-08-18T19:54:02", "ingest_time": "2026-08-18T20:15:02", "src_category": "s_waste", "ticket_no": "TS0000170", "type": "call"}
+{"caller_key": "KC00041", "channel": "app", "dept_id": "D05", "event_id": "S00000653", "event_time": "2026-08-14T15:50:02", "ingest_time": "2026-08-14T17:07:42", "src_category": "t_bus", "ticket_no": "TS0000168", "type": "call"}
+{"dept_id": "D03", "event_id": "S00001504", "event_time": "2026-07-01T04:07:44", "ingest_time": "2026-07-01T04:08:44", "result_code": "TRANSFERRED", "ticket_no": "TS0000407", "type": "finish"}
+{"caller_key": "KC00002", "channel": "phone", "dept_id": "D10", "event_id": "S00000826", "event_time": "2026-07-18T19:03:53", "ingest_time": "2026-07-18T22:54:53", "src_category": "l_wage", "ticket_no": "TS0000220", "type": "call"}
+{"event_id": "S00001466", "event_time": "2026-08-08T19:49:30", "ingest_time": "2026-08-08T21:12:30", "satisfaction": 3, "ticket_no": "TS0000398", "type": "callback"}
+{"event_id": "S00001589", "event_time": "2026-08-02T00:35:28", "ingest_time": "2026-08-02T00:38:28", "satisfaction": 2, "ticket_no": "TS0000430", "type": "callback"}
+{"caller_key": "KC00056", "channel": "app", "dept_id": "D10", "event_id": "S00000830", "event_time": "2026-07-28T15:19:16", "ingest_time": "2026-07-28T16:23:16", "src_category": "h_rent", "ticket_no": "TS0000221", "type": "call"}
+{"dept_id": "D04", "event_id": "S00000887", "event_time": "2026-07-26T21:49:44", "ingest_time": "2026-07-26T22:06:44", "result_code": "REJECTED_LAW", "ticket_no": "TS0000235", "type": "finish"}
+{"caller_key": "KC00061", "channel": "app", "dept_id": "D01", "event_id": "S00000168", "event_time": "2026-06-20T13:25:09", "ingest_time": "2026-06-20T13:46:09", "src_category": "h_quality", "ticket_no": "TS0000044", "type": "call"}
+{"dept_id": "D04", "event_id": "S00000547", "event_time": "2026-05-16T20:24:07", "ingest_time": "2026-05-16T23:59:27", "operator": "OP17", "ticket_no": "TS0000141", "type": "handle"}
+{"event_id": "S00001767", "event_time": "2026-05-29T00:37:16", "ingest_time": "2026-05-29T01:20:16", "satisfaction": 1, "ticket_no": "TS0000477", "type": "callback"}
+{"caller_key": "KC00096", "channel": "app", "dept_id": "D02", "event_id": "S00000753", "event_time": "2026-07-18T15:02:40", "ingest_time": "2026-07-18T15:51:40", "src_category": "t_bus", "ticket_no": "TS0000199", "type": "call"}
+{"dept_id": "D02", "event_id": "S00001335", "event_time": "2026-07-09T00:43:24", "from_dept": "D06", "ingest_time": "2026-07-09T03:32:32", "ticket_no": "TS0000360", "type": "transfer"}
+{"caller_key": "KC00005", "channel": "phone", "dept_id": "D10", "event_id": "S00000378", "event_time": "2026-08-06T09:08:20", "ingest_time": "2026-08-06T09:15:20", "src_category": "e_med", "ticket_no": "TS0000097", "type": "call"}
+{"caller_key": "KC00029", "channel": "app", "dept_id": "D08", "event_id": "S00001390", "event_time": "2026-07-05T20:42:09", "ingest_time": "2026-07-06T00:40:09", "src_category": "l_social", "ticket_no": "TS0000377", "type": "call"}
+{"event_id": "S00000432", "event_time": "2026-07-13T12:12:25", "ingest_time": "2026-07-13T13:05:25", "satisfaction": 2, "ticket_no": "TS0000110", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00001993", "event_time": "2026-05-12T23:18:37", "ingest_time": "2026-05-13T02:50:53", "operator": "OP24", "ticket_no": "TS0000540", "type": "handle"}
+{"dept_id": "D08", "event_id": "S00001039", "event_time": "2026-07-14T04:26:02", "ingest_time": "2026-07-14T06:30:26", "operator": "OP09", "ticket_no": "TS0000279", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00002156", "event_time": "2026-08-12T19:29:33", "from_dept": "D09", "ingest_time": "2026-08-12T21:05:39", "ticket_no": "TS0000584", "type": "transfer"}
+{"event_id": "S00001171", "event_time": "2026-07-16T04:38:15", "ingest_time": "2026-07-16T05:58:15", "satisfaction": 3, "ticket_no": "TS0000314", "type": "callback"}
+{"caller_key": "KC00113", "channel": "phone", "dept_id": "D05", "event_id": "S00001835", "event_time": "2026-07-29T11:25:24", "ingest_time": "2026-07-29T12:15:24", "src_category": "h_rent", "ticket_no": "TS0000496", "type": "call"}
+{"dept_id": "D07", "event_id": "S00002006", "event_time": "2026-07-04T17:51:49", "ingest_time": "2026-07-05T04:04:52", "operator": "OP14", "ticket_no": "TS0000543", "type": "handle"}
+{"dept_id": "D04", "event_id": "S00001754", "event_time": "2026-06-14T21:16:36", "from_dept": "D09", "ingest_time": "2026-06-14T22:54:04", "ticket_no": "TS0000474", "type": "transfer"}
+{"dept_id": "D05", "event_id": "S00001150", "event_time": "2026-05-29T17:34:21", "ingest_time": "2026-05-29T21:00:29", "operator": "OP02", "ticket_no": "TS0000309", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00001636", "event_time": "2026-07-04T22:12:00", "ingest_time": "2026-07-05T01:31:06", "operator": "OP19", "ticket_no": "TS0000442", "type": "handle"}
+{"dept_id": "D16", "event_id": "S00002276", "event_time": "2026-07-16T09:39:17", "ingest_time": "2026-07-16T12:01:55", "operator": "OP01", "ticket_no": "TS0000617", "type": "handle"}
+{"dept_id": "D05", "event_id": "S00002230", "event_time": "2026-06-27T16:06:47", "ingest_time": "2026-06-27T16:43:47", "result_code": "RESOLVED", "ticket_no": "TS0000603", "type": "finish"}
+{"caller_key": "KC00051", "channel": "visit", "dept_id": "D02", "event_id": "S00002273", "event_time": "2026-07-29T22:30:53", "ingest_time": "2026-07-30T02:26:53", "src_category": "t_bus", "ticket_no": "TS0000616", "type": "call"}
+{"caller_key": "KC00113", "channel": "letter", "dept_id": "D06", "event_id": "S00001345", "event_time": "2026-06-23T21:09:31", "ingest_time": "2026-06-23T23:20:31", "src_category": "l_social", "ticket_no": "TS0000364", "type": "call"}
+{"dept_id": "D02", "event_id": "S00001790", "event_time": "2026-08-08T22:28:34", "from_dept": "D04", "ingest_time": "2026-08-09T00:48:30", "ticket_no": "TS0000484", "type": "transfer"}
+{"dept_id": "D02", "event_id": "S00000810", "event_time": "2026-06-06T13:19:38", "ingest_time": "2026-06-06T14:06:38", "result_code": "TRANSFERRED", "ticket_no": "TS0000215", "type": "finish"}
+{"caller_key": "KC00047", "channel": "visit", "dept_id": "D10", "event_id": "S00001689", "event_time": "2026-06-25T21:59:54", "ingest_time": "2026-06-25T23:25:54", "src_category": "l_wage", "ticket_no": "TS0000456", "type": "call"}
+{"caller_key": "KC00111", "channel": "phone", "dept_id": "D04", "event_id": "S00000050", "event_time": "2026-06-24T19:08:14", "ingest_time": "2026-06-24T21:58:14", "src_category": "m_food", "ticket_no": "TS0000013", "type": "call"}
+{"dept_id": "D04", "event_id": "S00001888", "event_time": "2026-05-17T22:10:08", "ingest_time": "2026-05-18T01:44:52", "operator": "OP12", "ticket_no": "TS0000510", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00001133", "event_time": "2026-08-04T07:39:27", "ingest_time": "2026-08-04T09:50:08", "operator": "OP04", "ticket_no": "TS0000305", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00001293", "event_time": "2026-06-27T12:25:07", "ingest_time": "2026-06-27T15:31:48", "operator": "OP16", "ticket_no": "TS0000348", "type": "handle"}
+{"caller_key": "KC00112", "channel": "app", "dept_id": "D01", "event_id": "S00000132", "event_time": "2026-06-23T21:05:47", "ingest_time": "2026-06-23T23:19:47", "src_category": "m_food", "ticket_no": "TS0000034", "type": "call"}
+{"event_id": "S00000670", "event_time": "2026-06-21T07:35:42", "ingest_time": "2026-06-21T08:21:42", "satisfaction": 5, "ticket_no": "TS0000172", "type": "callback"}
+{"event_id": "S00001408", "event_time": "2026-05-18T22:08:02", "ingest_time": "2026-05-18T22:50:02", "satisfaction": 3, "ticket_no": "TS0000381", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00000314", "event_time": "2026-07-30T07:12:15", "ingest_time": "2026-07-30T09:28:16", "operator": "OP01", "ticket_no": "TS0000079", "type": "handle"}
+{"event_id": "S00000049", "event_time": "2026-06-28T00:01:39", "ingest_time": "2026-06-28T00:56:39", "satisfaction": 5, "ticket_no": "TS0000012", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00001290", "event_time": "2026-07-06T04:35:24", "ingest_time": "2026-07-06T05:29:24", "result_code": "TRANSFERRED", "ticket_no": "TS0000347", "type": "finish"}
+{"dept_id": "D04", "event_id": "S00000895", "event_time": "2026-08-13T01:22:53", "ingest_time": "2026-08-13T02:50:53", "result_code": "TRANSFERRED", "ticket_no": "TS0000238", "type": "finish"}
+{"caller_key": "KC00131", "channel": "visit", "dept_id": "D16", "event_id": "S00001570", "event_time": "2026-07-06T10:10:56", "ingest_time": "2026-07-06T11:42:56", "src_category": "h_rent", "ticket_no": "TS0000425", "type": "call"}
+{"dept_id": "D06", "event_id": "S00000995", "event_time": "2026-07-11T05:39:25", "ingest_time": "2026-07-11T08:30:57", "operator": "OP29", "ticket_no": "TS0000267", "type": "handle"}
+{"event_id": "S00000167", "event_time": "2026-07-11T05:05:34", "ingest_time": "2026-07-11T06:24:34", "satisfaction": 3, "ticket_no": "TS0000043", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00000214", "event_time": "2026-07-19T12:27:59", "ingest_time": "2026-07-19T14:18:59", "result_code": "TRANSFERRED", "ticket_no": "TS0000055", "type": "finish"}
+{"dept_id": "D02", "event_id": "S00000334", "event_time": "2026-05-27T06:40:29", "from_dept": "D01", "ingest_time": "2026-05-27T08:51:16", "ticket_no": "TS0000084", "type": "transfer"}
+{"dept_id": "D17", "event_id": "S00002030", "event_time": "2026-05-21T13:42:01", "ingest_time": "2026-05-21T15:34:01", "result_code": "REJECTED_LAW", "ticket_no": "TS0000549", "type": "finish"}
+{"dept_id": "D03", "event_id": "S00000677", "event_time": "2026-06-30T09:36:43", "ingest_time": "2026-06-30T12:46:20", "operator": "OP18", "ticket_no": "TS0000175", "type": "handle"}
+{"event_id": "S00000278", "event_time": "2026-05-12T07:50:53", "ingest_time": "2026-05-12T08:29:53", "satisfaction": 4, "ticket_no": "TS0000070", "type": "callback"}
+{"caller_key": "KC00131", "channel": "phone", "dept_id": "D09", "event_id": "S00001760", "event_time": "2026-05-17T07:16:26", "ingest_time": "2026-05-17T08:58:01", "src_category": "h_quality", "ticket_no": "TS0000475", "type": "call"}
+{"dept_id": "D05", "event_id": "S00000219", "event_time": "2026-08-18T00:04:14", "ingest_time": "2026-08-18T01:44:14", "result_code": "TRANSFERRED", "ticket_no": "TS0000056", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00000511", "event_time": "2026-07-16T05:42:37", "ingest_time": "2026-07-16T07:34:37", "result_code": "REJECTED_LAW", "ticket_no": "TS0000131", "type": "finish"}
+{"event_id": "S00000013", "event_time": "2026-05-20T07:32:00", "ingest_time": "2026-05-20T07:42:00", "satisfaction": 2, "ticket_no": "TS0000003", "type": "callback"}
+{"event_id": "S00000057", "event_time": "2026-07-11T02:04:14", "ingest_time": "2026-07-11T02:36:14", "satisfaction": 5, "ticket_no": "TS0000014", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00000556", "event_time": "2026-07-24T04:57:12", "ingest_time": "2026-07-24T06:47:12", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000143", "type": "finish"}
+{"dept_id": "D03", "event_id": "S00000964", "event_time": "2026-07-07T08:02:54", "ingest_time": "2026-07-07T09:47:54", "result_code": "RESOLVED", "ticket_no": "TS0000257", "type": "finish"}
+{"dept_id": "D03", "event_id": "S00001370", "event_time": "2026-07-28T11:18:05", "from_dept": "D09", "ingest_time": "2026-07-28T12:56:48", "ticket_no": "TS0000370", "type": "transfer"}
+{"event_id": "S00001865", "event_time": "2026-07-31T20:25:00", "ingest_time": "2026-07-31T21:47:00", "satisfaction": 4, "ticket_no": "TS0000503", "type": "callback"}
+{"dept_id": "D06", "event_id": "S00002171", "event_time": "2026-06-06T07:48:25", "ingest_time": "2026-06-06T10:20:56", "operator": "OP24", "ticket_no": "TS0000588", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00002087", "event_time": "2026-05-02T20:12:47", "from_dept": "D02", "ingest_time": "2026-05-02T22:32:45", "ticket_no": "TS0000564", "type": "transfer"}
+{"caller_key": "KC00015", "channel": "app", "dept_id": "D16", "event_id": "S00002263", "event_time": "2026-08-03T03:02:56", "ingest_time": "2026-08-03T04:41:16", "src_category": "h_quality", "ticket_no": "TS0000613", "type": "call"}
+{"dept_id": "D02", "event_id": "S00001850", "event_time": "2026-07-20T02:33:15", "ingest_time": "2026-07-20T04:42:49", "operator": "OP07", "ticket_no": "TS0000500", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00002092", "event_time": "2026-05-21T07:54:38", "ingest_time": "2026-05-21T09:21:38", "result_code": "RESOLVED", "ticket_no": "TS0000565", "type": "finish"}
+{"dept_id": "D10", "event_id": "S00000064", "event_time": "2026-07-03T18:18:44", "ingest_time": "2026-07-03T18:34:44", "result_code": "RESOLVED", "ticket_no": "TS0000016", "type": "finish"}
+{"event_id": "S00000120", "event_time": "2026-07-03T09:29:12", "ingest_time": "2026-07-03T09:36:12", "satisfaction": 1, "ticket_no": "TS0000030", "type": "callback"}
+{"caller_key": "KC00121", "channel": "phone", "dept_id": "D09", "event_id": "S00001492", "event_time": "2026-05-20T03:05:33", "ingest_time": "2026-05-20T03:28:33", "src_category": "t_road", "ticket_no": "TS0000405", "type": "call"}
+{"caller_key": "KC00090", "channel": "letter", "dept_id": "D17", "event_id": "S00000835", "event_time": "2026-08-10T13:48:32", "ingest_time": "2026-08-10T15:23:04", "src_category": "e_med", "ticket_no": "TS0000222", "type": "call"}
+{"dept_id": "D17", "event_id": "S00000146", "event_time": "2026-08-03T05:05:31", "ingest_time": "2026-08-03T07:34:30", "operator": "OP17", "ticket_no": "TS0000038", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00001668", "event_time": "2026-06-28T23:21:23", "from_dept": "D08", "ingest_time": "2026-06-29T02:08:34", "ticket_no": "TS0000451", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00000127", "event_time": "2026-07-10T00:32:58", "ingest_time": "2026-07-10T03:42:10", "operator": "OP29", "ticket_no": "TS0000032", "type": "handle"}
+{"caller_key": "KC00108", "channel": "app", "dept_id": "D02", "event_id": "S00001047", "event_time": "2026-07-09T23:24:24", "ingest_time": "2026-07-10T02:45:24", "src_category": "h_rent", "ticket_no": "TS0000282", "type": "call"}
+{"dept_id": "D03", "event_id": "S00001708", "event_time": "2026-07-29T20:08:18", "ingest_time": "2026-07-29T22:36:06", "operator": "OP08", "ticket_no": "TS0000462", "type": "handle"}
+{"caller_key": "KC00039", "channel": "visit", "dept_id": "D07", "event_id": "S00000696", "event_time": "2026-06-27T08:15:14", "ingest_time": "2026-06-27T09:46:14", "src_category": "l_social", "ticket_no": "TS0000180", "type": "call"}
+{"caller_key": "KC00103", "channel": "web", "dept_id": "D01", "event_id": "S00000280", "event_time": "2026-07-05T20:35:11", "ingest_time": "2026-07-05T22:13:50", "src_category": "l_wage", "ticket_no": "TS0000071", "type": "call"}
+{"caller_key": "KC00128", "channel": "letter", "dept_id": "D09", "event_id": "S00000420", "event_time": "2026-08-07T19:45:31", "ingest_time": "2026-08-07T21:25:16", "src_category": "s_market", "ticket_no": "TS0000108", "type": "call"}
+{"caller_key": "KC00108", "channel": "app", "dept_id": "D02", "event_id": "S00001778", "event_time": "2026-08-03T19:35:03", "ingest_time": "2026-08-03T21:00:42", "src_category": "e_school", "ticket_no": "TS0000481", "type": "call"}
+{"caller_key": "KC00029", "channel": "web", "dept_id": "D16", "event_id": "S00000966", "event_time": "2026-05-15T07:31:59", "ingest_time": "2026-05-15T11:00:59", "src_category": "e_med", "ticket_no": "TS0000258", "type": "call"}
+{"dept_id": "D07", "event_id": "S00001222", "event_time": "2026-07-11T09:14:44", "ingest_time": "2026-07-11T12:08:55", "operator": "OP24", "ticket_no": "TS0000329", "type": "handle"}
+{"dept_id": "D08", "event_id": "S00000157", "event_time": "2026-05-23T02:40:23", "ingest_time": "2026-05-23T04:30:23", "result_code": "REJECTED_LAW", "ticket_no": "TS0000041", "type": "finish"}
+{"dept_id": "D10", "event_id": "S00000747", "event_time": "2026-07-24T15:50:59", "ingest_time": "2026-07-24T18:21:50", "operator": "OP25", "ticket_no": "TS0000197", "type": "handle"}
+{"event_id": "S00001311", "event_time": "2026-08-11T23:41:18", "ingest_time": "2026-08-12T00:29:18", "satisfaction": 2, "ticket_no": "TS0000353", "type": "callback"}
+{"event_id": "S00001783", "event_time": "2026-08-05T03:00:42", "ingest_time": "2026-08-05T03:03:42", "satisfaction": 5, "ticket_no": "TS0000481", "type": "callback"}
+{"dept_id": "D01", "event_id": "S00000134", "event_time": "2026-06-23T23:00:50", "ingest_time": "2026-06-24T01:05:47", "operator": "OP16", "ticket_no": "TS0000034", "type": "handle"}
+{"event_id": "S00001995", "event_time": "2026-05-18T17:28:53", "ingest_time": "2026-05-18T17:54:53", "satisfaction": 4, "ticket_no": "TS0000540", "type": "callback"}
+{"dept_id": "D06", "event_id": "S00001801", "event_time": "2026-06-07T07:02:39", "ingest_time": "2026-06-07T08:33:39", "result_code": "REJECTED_LAW", "ticket_no": "TS0000486", "type": "finish"}
+{"caller_key": "KC00080", "channel": "web", "dept_id": "D07", "event_id": "S00001521", "event_time": "2026-06-24T13:03:20", "ingest_time": "2026-06-24T15:51:20", "src_category": "l_wage", "ticket_no": "TS0000412", "type": "call"}
+{"dept_id": "D16", "event_id": "S00000147", "event_time": "2026-08-07T19:39:30", "ingest_time": "2026-08-07T19:44:30", "result_code": "TRANSFERRED", "ticket_no": "TS0000038", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00000872", "event_time": "2026-08-08T18:59:01", "from_dept": "D05", "ingest_time": "2026-08-08T21:39:25", "ticket_no": "TS0000232", "type": "transfer"}
+{"dept_id": "D07", "event_id": "S00001998", "event_time": "2026-06-15T18:53:52", "ingest_time": "2026-06-15T20:09:52", "result_code": "REJECTED_LAW", "ticket_no": "TS0000541", "type": "finish"}
+{"caller_key": "KC00127", "channel": "app", "dept_id": "D10", "event_id": "S00001554", "event_time": "2026-06-02T19:54:28", "ingest_time": "2026-06-02T23:34:28", "src_category": "e_school", "ticket_no": "TS0000420", "type": "call"}
+{"dept_id": "D05", "event_id": "S00000769", "event_time": "2026-06-24T00:55:14", "ingest_time": "2026-06-24T04:22:16", "operator": "OP12", "ticket_no": "TS0000203", "type": "handle"}
+{"caller_key": "KC00069", "channel": "phone", "dept_id": "D05", "event_id": "S00000930", "event_time": "2026-07-27T06:21:30", "ingest_time": "2026-07-27T09:04:30", "src_category": "e_med", "ticket_no": "TS0000248", "type": "call"}
+{"event_id": "S00001811", "event_time": "2026-06-10T03:27:19", "ingest_time": "2026-06-10T03:58:19", "satisfaction": 1, "ticket_no": "TS0000488", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00001271", "event_time": "2026-05-29T09:50:42", "ingest_time": "2026-05-29T11:07:42", "result_code": "RESOLVED", "ticket_no": "TS0000342", "type": "finish"}
+{"event_id": "S00000785", "event_time": "2026-05-14T08:08:38", "ingest_time": "2026-05-14T09:13:38", "satisfaction": 3, "ticket_no": "TS0000206", "type": "callback"}
+{"caller_key": "KC00108", "channel": "visit", "dept_id": "D09", "event_id": "S00001844", "event_time": "2026-06-18T16:05:01", "ingest_time": "2026-06-18T19:14:01", "src_category": "m_price", "ticket_no": "TS0000499", "type": "call"}
+{"caller_key": "KC00121", "channel": "web", "dept_id": "D06", "event_id": "S00000705", "event_time": "2026-05-04T10:09:31", "ingest_time": "2026-05-04T13:01:31", "src_category": "l_wage", "ticket_no": "TS0000182", "type": "call"}
+{"caller_key": "KC00003", "channel": "phone", "dept_id": "D07", "event_id": "S00001602", "event_time": "2026-07-13T23:08:09", "ingest_time": "2026-07-14T02:51:09", "src_category": "l_social", "ticket_no": "TS0000434", "type": "call"}
+{"dept_id": "D17", "event_id": "S00000007", "event_time": "2026-07-24T12:55:50", "ingest_time": "2026-07-24T16:26:44", "operator": "OP12", "ticket_no": "TS0000002", "type": "handle"}
+{"caller_key": "KC00114", "channel": "web", "dept_id": "D01", "event_id": "S00001672", "event_time": "2026-05-11T11:19:29", "ingest_time": "2026-05-11T11:35:29", "src_category": "l_wage", "ticket_no": "TS0000452", "type": "call"}
+{"event_id": "S00000778", "event_time": "2026-05-14T18:07:21", "ingest_time": "2026-05-14T18:12:21", "satisfaction": 4, "ticket_no": "TS0000205", "type": "callback"}
+{"dept_id": "D07", "event_id": "S00001572", "event_time": "2026-07-12T11:59:56", "ingest_time": "2026-07-12T12:54:56", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000425", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00000584", "event_time": "2026-07-16T01:25:07", "from_dept": "D05", "ingest_time": "2026-07-16T03:58:45", "ticket_no": "TS0000150", "type": "transfer"}
+{"dept_id": "D09", "event_id": "S00001970", "event_time": "2026-07-06T10:49:33", "ingest_time": "2026-07-06T11:55:33", "result_code": "TRANSFERRED", "ticket_no": "TS0000533", "type": "finish"}
+{"caller_key": "KC00093", "channel": "phone", "dept_id": "D03", "event_id": "S00000726", "event_time": "2026-06-03T07:20:47", "ingest_time": "2026-06-03T10:37:47", "src_category": "m_food", "ticket_no": "TS0000189", "type": "call"}
+{"caller_key": "KC00011", "channel": "app", "dept_id": "D01", "event_id": "S00001787", "event_time": "2026-05-13T08:50:31", "ingest_time": "2026-05-13T10:27:31", "src_category": "m_food", "ticket_no": "TS0000483", "type": "call"}
+{"dept_id": "D09", "event_id": "S00001044", "event_time": "2026-05-16T09:13:32", "ingest_time": "2026-05-16T10:46:32", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000281", "type": "finish"}
+{"caller_key": "KC00083", "channel": "web", "dept_id": "D04", "event_id": "S00002061", "event_time": "2026-06-01T21:54:24", "ingest_time": "2026-06-01T22:45:24", "src_category": "t_bus", "ticket_no": "TS0000558", "type": "call"}
+{"dept_id": "D04", "event_id": "S00001610", "event_time": "2026-06-23T20:11:15", "ingest_time": "2026-06-23T23:01:52", "operator": "OP17", "ticket_no": "TS0000436", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00001652", "event_time": "2026-08-14T18:07:19", "from_dept": "D02", "ingest_time": "2026-08-14T19:49:50", "ticket_no": "TS0000447", "type": "transfer"}
+{"dept_id": "D03", "event_id": "S00000286", "event_time": "2026-06-22T14:20:31", "from_dept": "D08", "ingest_time": "2026-06-22T16:33:06", "ticket_no": "TS0000072", "type": "transfer"}
+{"dept_id": "D17", "event_id": "S00002233", "event_time": "2026-06-20T10:10:40", "ingest_time": "2026-06-20T13:25:28", "operator": "OP12", "ticket_no": "TS0000604", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00000179", "event_time": "2026-05-07T16:12:41", "from_dept": "D02", "ingest_time": "2026-05-07T18:00:20", "ticket_no": "TS0000047", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00002225", "event_time": "2026-08-16T19:43:07", "ingest_time": "2026-08-16T21:57:20", "operator": "OP10", "ticket_no": "TS0000602", "type": "handle"}
+{"event_id": "S00000829", "event_time": "2026-07-25T06:54:53", "ingest_time": "2026-07-25T08:08:53", "satisfaction": 1, "ticket_no": "TS0000220", "type": "callback"}
+{"dept_id": "D05", "event_id": "S00000768", "event_time": "2026-06-24T01:49:18", "from_dept": "D05", "ingest_time": "2026-06-24T03:22:16", "ticket_no": "TS0000203", "type": "transfer"}
+{"dept_id": "D17", "event_id": "S00000002", "event_time": "2026-06-08T05:52:17", "from_dept": "D04", "ingest_time": "2026-06-08T08:27:48", "ticket_no": "TS0000001", "type": "transfer"}
+{"dept_id": "D07", "event_id": "S00000234", "event_time": "2026-06-14T04:33:25", "ingest_time": "2026-06-14T07:04:22", "operator": "OP21", "ticket_no": "TS0000059", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00000903", "event_time": "2026-07-27T14:30:05", "ingest_time": "2026-07-27T17:49:27", "operator": "OP12", "ticket_no": "TS0000240", "type": "handle"}
+{"caller_key": "KC00062", "channel": "app", "dept_id": "D06", "event_id": "S00002138", "event_time": "2026-07-14T08:54:01", "ingest_time": "2026-07-14T12:28:01", "src_category": "s_market", "ticket_no": "TS0000579", "type": "call"}
+{"event_id": "S00001933", "event_time": "2026-06-27T08:05:59", "ingest_time": "2026-06-27T08:34:59", "satisfaction": 3, "ticket_no": "TS0000521", "type": "callback"}
+{"dept_id": "D04", "event_id": "S00001258", "event_time": "2026-06-16T12:55:08", "ingest_time": "2026-06-16T15:22:16", "operator": "OP13", "ticket_no": "TS0000338", "type": "handle"}
+{"event_id": "S00000400", "event_time": "2026-07-25T01:36:09", "ingest_time": "2026-07-25T02:28:09", "satisfaction": 3, "ticket_no": "TS0000102", "type": "callback"}
+{"dept_id": "D09", "event_id": "S00000450", "event_time": "2026-06-17T07:35:18", "ingest_time": "2026-06-17T10:08:12", "operator": "OP23", "ticket_no": "TS0000115", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00001451", "event_time": "2026-06-15T05:43:49", "ingest_time": "2026-06-15T08:12:40", "operator": "OP12", "ticket_no": "TS0000394", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00002109", "event_time": "2026-05-17T20:03:32", "ingest_time": "2026-05-17T23:26:38", "operator": "OP28", "ticket_no": "TS0000570", "type": "handle"}
+{"dept_id": "D04", "event_id": "S00000426", "event_time": "2026-05-04T13:00:45", "ingest_time": "2026-05-04T16:23:23", "operator": "OP10", "ticket_no": "TS0000109", "type": "handle"}
+{"caller_key": "KC00080", "channel": "visit", "dept_id": "D17", "event_id": "S00000100", "event_time": "2026-08-17T13:30:33", "ingest_time": "2026-08-17T14:44:33", "src_category": "h_quality", "ticket_no": "TS0000025", "type": "call"}
+{"event_id": "S00001943", "event_time": "2026-08-12T05:30:03", "ingest_time": "2026-08-12T06:57:03", "satisfaction": 3, "ticket_no": "TS0000524", "type": "callback"}
+{"caller_key": "KC00110", "channel": "app", "dept_id": "D04", "event_id": "S00001609", "event_time": "2026-06-23T19:01:52", "ingest_time": "2026-06-23T19:11:52", "src_category": "h_rent", "ticket_no": "TS0000436", "type": "call"}
+{"dept_id": "D02", "event_id": "S00000036", "event_time": "2026-06-04T14:34:39", "ingest_time": "2026-06-04T20:33:39", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000009", "type": "finish"}
+{"caller_key": "KC00025", "channel": "letter", "dept_id": "D10", "event_id": "S00001375", "event_time": "2026-08-08T04:07:45", "ingest_time": "2026-08-08T05:22:58", "src_category": "t_road", "ticket_no": "TS0000372", "type": "call"}
+{"caller_key": "KC00104", "channel": "letter", "dept_id": "D09", "event_id": "S00002246", "event_time": "2026-05-29T00:10:45", "ingest_time": "2026-05-29T00:19:45", "src_category": "h_rent", "ticket_no": "TS0000608", "type": "call"}
+{"dept_id": "D07", "event_id": "S00000203", "event_time": "2026-06-23T02:14:13", "ingest_time": "2026-06-23T03:14:13", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000052", "type": "finish"}
+{"caller_key": "KC00099", "channel": "phone", "dept_id": "D08", "event_id": "S00001037", "event_time": "2026-07-14T02:30:26", "ingest_time": "2026-07-14T06:12:26", "src_category": "s_market", "ticket_no": "TS0000279", "type": "call"}
+{"event_id": "S00002137", "event_time": "2026-07-04T16:32:50", "ingest_time": "2026-07-04T17:13:50", "satisfaction": 5, "ticket_no": "TS0000578", "type": "callback"}
+{"caller_key": "KC00051", "channel": "phone", "dept_id": "D16", "event_id": "S00001387", "event_time": "2026-06-25T09:00:24", "ingest_time": "2026-06-25T11:35:24", "src_category": "h_quality", "ticket_no": "TS0000376", "type": "call"}
+{"dept_id": "D06", "event_id": "S00001951", "event_time": "2026-07-31T15:10:51", "ingest_time": "2026-07-31T16:20:51", "result_code": "RESOLVED", "ticket_no": "TS0000526", "type": "finish"}
+{"caller_key": "KC00020", "channel": "web", "dept_id": "D16", "event_id": "S00002223", "event_time": "2026-08-16T17:57:20", "ingest_time": "2026-08-16T21:33:20", "src_category": "s_market", "ticket_no": "TS0000602", "type": "call"}
+{"event_id": "S00002046", "event_time": "2026-05-04T21:17:11", "ingest_time": "2026-05-04T21:28:11", "satisfaction": 2, "ticket_no": "TS0000553", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00001808", "event_time": "2026-06-04T11:58:28", "from_dept": "D01", "ingest_time": "2026-06-04T14:45:19", "ticket_no": "TS0000488", "type": "transfer"}
+{"event_id": "S00001465", "event_time": "2026-08-10T02:18:30", "ingest_time": "2026-08-10T02:38:30", "satisfaction": 1, "ticket_no": "TS0000398", "type": "callback"}
+{"caller_key": "KC00088", "channel": "app", "dept_id": "D07", "event_id": "S00001061", "event_time": "2026-08-08T01:50:05", "ingest_time": "2026-08-08T03:32:05", "src_category": "s_market", "ticket_no": "TS0000286", "type": "call"}
+{"dept_id": "D06", "event_id": "S00001953", "event_time": "2026-08-14T02:46:08", "ingest_time": "2026-08-14T06:09:46", "operator": "OP14", "ticket_no": "TS0000527", "type": "handle"}
+{"event_id": "S00000454", "event_time": "2026-08-16T21:10:25", "ingest_time": "2026-08-16T21:20:25", "satisfaction": 2, "ticket_no": "TS0000116", "type": "callback"}
+{"dept_id": "D09", "event_id": "S00001102", "event_time": "2026-06-04T20:01:43", "ingest_time": "2026-06-04T21:25:43", "result_code": "REJECTED_LAW", "ticket_no": "TS0000296", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00000944", "event_time": "2026-06-30T22:54:34", "from_dept": "D01", "ingest_time": "2026-07-01T00:40:29", "ticket_no": "TS0000252", "type": "transfer"}
+{"caller_key": "KC00055", "channel": "visit", "dept_id": "D01", "event_id": "S00001239", "event_time": "2026-05-25T18:55:32", "ingest_time": "2026-05-25T22:52:32", "src_category": "l_social", "ticket_no": "TS0000334", "type": "call"}
+{"event_id": "S00000854", "event_time": "2026-07-24T14:55:50", "ingest_time": "2026-07-24T15:14:50", "satisfaction": 4, "ticket_no": "TS0000226", "type": "callback"}
+{"dept_id": "D17", "event_id": "S00002024", "event_time": "2026-07-09T05:09:29", "ingest_time": "2026-07-09T08:04:53", "operator": "OP14", "ticket_no": "TS0000548", "type": "handle"}
+{"dept_id": "D04", "event_id": "S00001544", "event_time": "2026-06-02T05:10:07", "ingest_time": "2026-06-02T07:33:34", "operator": "OP12", "ticket_no": "TS0000417", "type": "handle"}
+{"dept_id": "D04", "event_id": "S00000607", "event_time": "2026-06-24T10:45:49", "ingest_time": "2026-06-24T12:04:49", "result_code": "RESOLVED", "ticket_no": "TS0000156", "type": "finish"}
+{"caller_key": "KC00035", "channel": "phone", "dept_id": "D03", "event_id": "S00001371", "event_time": "2026-05-03T13:17:45", "ingest_time": "2026-05-03T13:36:45", "src_category": "t_road", "ticket_no": "TS0000371", "type": "call"}
+{"caller_key": "KC00007", "channel": "letter", "dept_id": "D16", "event_id": "S00002282", "event_time": "2026-05-22T16:41:29", "ingest_time": "2026-05-22T18:23:47", "src_category": "t_road", "ticket_no": "TS0000619", "type": "call"}
+{"dept_id": "D16", "event_id": "S00002022", "event_time": "2026-05-22T11:48:11", "ingest_time": "2026-05-22T14:30:54", "operator": "OP17", "ticket_no": "TS0000547", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00000089", "event_time": "2026-08-10T16:34:55", "ingest_time": "2026-08-10T17:14:55", "result_code": "REJECTED_LAW", "ticket_no": "TS0000021", "type": "finish"}
+{"caller_key": "KC00131", "channel": "visit", "dept_id": "D03", "event_id": "S00001129", "event_time": "2026-08-18T04:17:32", "ingest_time": "2026-08-18T04:50:32", "src_category": "e_school", "ticket_no": "TS0000304", "type": "call"}
+{"dept_id": "D04", "event_id": "S00000251", "event_time": "2026-07-28T12:09:28", "from_dept": "D06", "ingest_time": "2026-07-28T14:09:08", "ticket_no": "TS0000064", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00002264", "event_time": "2026-08-03T04:23:47", "ingest_time": "2026-08-03T06:41:16", "operator": "OP25", "ticket_no": "TS0000613", "type": "handle"}
+{"caller_key": "KC00010", "channel": "app", "dept_id": "D16", "event_id": "S00001119", "event_time": "2026-07-15T18:08:51", "ingest_time": "2026-07-15T19:03:51", "src_category": "h_quality", "ticket_no": "TS0000301", "type": "call"}
+{"dept_id": "D09", "event_id": "S00000449", "event_time": "2026-06-17T07:00:19", "from_dept": "D07", "ingest_time": "2026-06-17T09:08:12", "ticket_no": "TS0000115", "type": "transfer"}
+{"caller_key": "KC00013", "channel": "web", "dept_id": "D03", "event_id": "S00001308", "event_time": "2026-08-03T17:21:18", "ingest_time": "2026-08-03T17:55:18", "src_category": "e_med", "ticket_no": "TS0000353", "type": "call"}
+{"dept_id": "D04", "event_id": "S00001579", "event_time": "2026-05-15T15:03:36", "ingest_time": "2026-05-15T17:52:43", "operator": "OP05", "ticket_no": "TS0000427", "type": "handle"}
+{"event_id": "S00001161", "event_time": "2026-06-17T04:13:13", "ingest_time": "2026-06-17T04:32:13", "satisfaction": 1, "ticket_no": "TS0000312", "type": "callback"}
+{"dept_id": "D06", "event_id": "S00000004", "event_time": "2026-06-13T13:20:48", "ingest_time": "2026-06-13T14:03:48", "result_code": "REJECTED_LAW", "ticket_no": "TS0000001", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00000138", "event_time": "2026-05-28T11:17:07", "ingest_time": "2026-05-28T14:46:24", "operator": "OP20", "ticket_no": "TS0000035", "type": "handle"}
+{"caller_key": "KC00024", "channel": "app", "dept_id": "D05", "event_id": "S00002054", "event_time": "2026-06-19T06:15:52", "ingest_time": "2026-06-19T10:04:52", "src_category": "h_quality", "ticket_no": "TS0000556", "type": "call"}
+{"dept_id": "D08", "event_id": "S00000108", "event_time": "2026-06-14T18:44:49", "from_dept": "D08", "ingest_time": "2026-06-14T20:56:57", "ticket_no": "TS0000027", "type": "transfer"}
+{"dept_id": "D06", "event_id": "S00001765", "event_time": "2026-05-25T20:05:00", "from_dept": "D09", "ingest_time": "2026-05-25T22:08:16", "ticket_no": "TS0000477", "type": "transfer"}
+{"caller_key": "KC00047", "channel": "web", "dept_id": "D04", "event_id": "S00001427", "event_time": "2026-07-09T01:18:30", "ingest_time": "2026-07-09T03:21:30", "src_category": "h_rent", "ticket_no": "TS0000387", "type": "call"}
+{"dept_id": "D04", "event_id": "S00001909", "event_time": "2026-06-22T16:36:27", "from_dept": "D02", "ingest_time": "2026-06-22T18:17:33", "ticket_no": "TS0000516", "type": "transfer"}
+{"event_id": "S00000302", "event_time": "2026-05-19T00:55:40", "ingest_time": "2026-05-19T01:58:40", "satisfaction": 1, "ticket_no": "TS0000075", "type": "callback"}
+{"caller_key": "KC00131", "channel": "app", "dept_id": "D08", "event_id": "S00000918", "event_time": "2026-06-30T18:42:36", "ingest_time": "2026-06-30T19:49:36", "src_category": "h_rent", "ticket_no": "TS0000244", "type": "call"}
+{"event_id": "S00000371", "event_time": "2026-07-01T19:15:16", "ingest_time": "2026-07-01T20:13:16", "satisfaction": 1, "ticket_no": "TS0000094", "type": "callback"}
+{"dept_id": "D08", "event_id": "S00002272", "event_time": "2026-06-04T17:59:45", "ingest_time": "2026-06-04T18:33:45", "result_code": "REJECTED_LAW", "ticket_no": "TS0000615", "type": "finish"}
+{"caller_key": "KC00069", "channel": "letter", "dept_id": "D05", "event_id": "S00001301", "event_time": "2026-08-10T03:33:46", "ingest_time": "2026-08-10T05:43:46", "src_category": "s_waste", "ticket_no": "TS0000350", "type": "call"}
+{"dept_id": "D04", "event_id": "S00001217", "event_time": "2026-05-14T00:44:03", "ingest_time": "2026-05-14T01:38:03", "result_code": "REJECTED_LAW", "ticket_no": "TS0000328", "type": "finish"}
+{"caller_key": "KC00076", "channel": "app", "dept_id": "D05", "event_id": "S00001183", "event_time": "2026-05-04T18:11:22", "ingest_time": "2026-05-04T19:16:36", "src_category": "l_wage", "ticket_no": "TS0000319", "type": "call"}
+{"dept_id": "D01", "event_id": "S00001637", "event_time": "2026-07-10T23:08:06", "ingest_time": "2026-07-11T00:20:06", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000442", "type": "finish"}
+{"dept_id": "D10", "event_id": "S00001015", "event_time": "2026-08-12T02:06:21", "ingest_time": "2026-08-12T02:36:21", "result_code": "TRANSFERRED", "ticket_no": "TS0000272", "type": "finish"}
+{"caller_key": "KC00039", "channel": "letter", "dept_id": "D17", "event_id": "S00002232", "event_time": "2026-06-20T09:25:28", "ingest_time": "2026-06-20T13:20:28", "src_category": "m_food", "ticket_no": "TS0000604", "type": "call"}
+{"event_id": "S00001485", "event_time": "2026-05-19T18:52:00", "ingest_time": "2026-05-19T19:41:00", "satisfaction": 1, "ticket_no": "TS0000403", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00000554", "event_time": "2026-07-19T14:58:13", "from_dept": "D04", "ingest_time": "2026-07-19T16:52:12", "ticket_no": "TS0000143", "type": "transfer"}
+{"caller_key": "KC00112", "channel": "letter", "dept_id": "D04", "event_id": "S00001577", "event_time": "2026-05-15T13:52:43", "ingest_time": "2026-05-15T15:47:43", "src_category": "l_wage", "ticket_no": "TS0000427", "type": "call"}
+{"event_id": "S00001147", "event_time": "2026-08-02T20:13:58", "ingest_time": "2026-08-02T21:19:58", "satisfaction": 2, "ticket_no": "TS0000308", "type": "callback"}
+{"caller_key": "KC00081", "channel": "web", "dept_id": "D06", "event_id": "S00001453", "event_time": "2026-06-04T10:34:02", "ingest_time": "2026-06-04T12:53:02", "src_category": "e_school", "ticket_no": "TS0000395", "type": "call"}
+{"caller_key": "KC00034", "channel": "letter", "dept_id": "D07", "event_id": "S00002081", "event_time": "2026-06-23T09:04:36", "ingest_time": "2026-06-23T10:17:36", "src_category": "l_social", "ticket_no": "TS0000563", "type": "call"}
+{"caller_key": "KC00027", "channel": "app", "dept_id": "D10", "event_id": "S00001447", "event_time": "2026-05-22T13:55:06", "ingest_time": "2026-05-22T16:00:06", "src_category": "t_road", "ticket_no": "TS0000392", "type": "call"}
+{"caller_key": "KC00052", "channel": "web", "dept_id": "D16", "event_id": "S00000270", "event_time": "2026-05-02T09:59:49", "ingest_time": "2026-05-02T12:38:49", "src_category": "h_quality", "ticket_no": "TS0000069", "type": "call"}
+{"dept_id": "D01", "event_id": "S00001932", "event_time": "2026-06-25T13:14:59", "ingest_time": "2026-06-25T13:19:59", "result_code": "RESOLVED", "ticket_no": "TS0000521", "type": "finish"}
+{"caller_key": "KC00025", "channel": "letter", "dept_id": "D10", "event_id": "S00001374", "event_time": "2026-08-08T03:22:58", "ingest_time": "2026-08-08T07:04:58", "src_category": "t_road", "ticket_no": "TS0000372", "type": "call"}
+{"dept_id": "D02", "event_id": "S00000709", "event_time": "2026-08-02T17:04:02", "ingest_time": "2026-08-02T18:41:02", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000183", "type": "finish"}
+{"caller_key": "KC00026", "channel": "letter", "dept_id": "D17", "event_id": "S00001267", "event_time": "2026-07-09T22:54:20", "ingest_time": "2026-07-10T00:09:20", "src_category": "s_market", "ticket_no": "TS0000341", "type": "call"}
+{"dept_id": "D08", "event_id": "S00000046", "event_time": "2026-06-21T06:49:07", "ingest_time": "2026-06-21T09:01:39", "operator": "OP17", "ticket_no": "TS0000012", "type": "handle"}
+{"event_id": "S00001496", "event_time": "2026-05-25T19:00:33", "ingest_time": "2026-05-25T20:06:33", "satisfaction": 3, "ticket_no": "TS0000405", "type": "callback"}
+{"caller_key": "KC00056", "channel": "phone", "dept_id": "D09", "event_id": "S00000680", "event_time": "2026-07-07T15:23:44", "ingest_time": "2026-07-07T18:59:44", "src_category": "h_quality", "ticket_no": "TS0000176", "type": "call"}
+{"caller_key": "KC00006", "channel": "app", "dept_id": "D02", "event_id": "S00000387", "event_time": "2026-07-26T09:13:44", "ingest_time": "2026-07-26T10:36:44", "src_category": "e_med", "ticket_no": "TS0000100", "type": "call"}
+{"dept_id": "D02", "event_id": "S00000399", "event_time": "2026-07-22T11:13:09", "ingest_time": "2026-07-22T12:13:09", "result_code": "TRANSFERRED", "ticket_no": "TS0000102", "type": "finish"}
+{"caller_key": "KC00090", "channel": "letter", "dept_id": "D17", "event_id": "S00000834", "event_time": "2026-08-10T13:23:04", "ingest_time": "2026-08-10T16:22:04", "src_category": "e_med", "ticket_no": "TS0000222", "type": "call"}
+{"dept_id": "D01", "event_id": "S00000755", "event_time": "2026-07-18T21:06:40", "ingest_time": "2026-07-18T21:39:40", "result_code": "RESOLVED", "ticket_no": "TS0000199", "type": "finish"}
+{"dept_id": "D01", "event_id": "S00000919", "event_time": "2026-07-04T06:36:36", "ingest_time": "2026-07-04T07:48:36", "result_code": "TRANSFERRED", "ticket_no": "TS0000244", "type": "finish"}
+{"caller_key": "KC00102", "channel": "app", "dept_id": "D10", "event_id": "S00000604", "event_time": "2026-06-20T17:40:49", "ingest_time": "2026-06-20T20:34:49", "src_category": "m_price", "ticket_no": "TS0000156", "type": "call"}
+{"dept_id": "D07", "event_id": "S00001557", "event_time": "2026-06-07T09:56:28", "ingest_time": "2026-06-07T11:12:28", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000420", "type": "finish"}
+{"dept_id": "D02", "event_id": "S00000040", "event_time": "2026-05-12T22:05:41", "ingest_time": "2026-05-13T01:12:27", "operator": "OP01", "ticket_no": "TS0000010", "type": "handle"}
+{"dept_id": "D09", "event_id": "S00001537", "event_time": "2026-06-09T15:37:03", "from_dept": "D10", "ingest_time": "2026-06-09T17:42:57", "ticket_no": "TS0000416", "type": "transfer"}
+{"dept_id": "D10", "event_id": "S00000798", "event_time": "2026-08-14T21:17:52", "from_dept": "D07", "ingest_time": "2026-08-14T23:50:12", "ticket_no": "TS0000211", "type": "transfer"}
+{"event_id": "S00001384", "event_time": "2026-08-10T16:37:28", "ingest_time": "2026-08-10T16:39:28", "satisfaction": 2, "ticket_no": "TS0000374", "type": "callback"}
+{"dept_id": "D05", "event_id": "S00001729", "event_time": "2026-06-22T01:56:34", "ingest_time": "2026-06-22T03:18:34", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000467", "type": "finish"}
+{"caller_key": "KC00068", "channel": "visit", "dept_id": "D05", "event_id": "S00001562", "event_time": "2026-05-02T19:43:24", "ingest_time": "2026-05-02T21:44:24", "src_category": "l_social", "ticket_no": "TS0000422", "type": "call"}
+{"caller_key": "KC00087", "channel": "letter", "dept_id": "D08", "event_id": "S00000539", "event_time": "2026-08-18T08:45:53", "ingest_time": "2026-08-18T10:03:04", "src_category": "l_wage", "ticket_no": "TS0000139", "type": "call"}
+{"dept_id": "D01", "event_id": "S00000217", "event_time": "2026-08-15T12:21:18", "from_dept": "D03", "ingest_time": "2026-08-15T14:39:14", "ticket_no": "TS0000056", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00001584", "event_time": "2026-05-14T07:25:51", "ingest_time": "2026-05-14T10:29:38", "operator": "OP24", "ticket_no": "TS0000429", "type": "handle"}
+{"event_id": "S00001076", "event_time": "2026-05-25T22:43:23", "ingest_time": "2026-05-25T23:09:23", "satisfaction": 1, "ticket_no": "TS0000290", "type": "callback"}
+{"caller_key": "KC00062", "channel": "letter", "dept_id": "D16", "event_id": "S00000354", "event_time": "2026-08-04T00:55:56", "ingest_time": "2026-08-04T03:49:56", "src_category": "l_social", "ticket_no": "TS0000090", "type": "call"}
+{"caller_key": "KC00089", "channel": "visit", "dept_id": "D01", "event_id": "S00001686", "event_time": "2026-06-10T03:08:22", "ingest_time": "2026-06-10T06:16:22", "src_category": "t_bus", "ticket_no": "TS0000455", "type": "call"}
+{"caller_key": "KC00070", "channel": "phone", "dept_id": "D05", "event_id": "S00001749", "event_time": "2026-06-26T17:15:17", "ingest_time": "2026-06-26T18:28:17", "src_category": "m_food", "ticket_no": "TS0000473", "type": "call"}
+{"dept_id": "D09", "event_id": "S00001538", "event_time": "2026-06-09T16:13:51", "ingest_time": "2026-06-09T18:42:57", "operator": "OP11", "ticket_no": "TS0000416", "type": "handle"}
+{"caller_key": "KC00128", "channel": "letter", "dept_id": "D09", "event_id": "S00000419", "event_time": "2026-08-07T19:25:16", "ingest_time": "2026-08-07T21:53:16", "src_category": "s_market", "ticket_no": "TS0000108", "type": "call"}
+{"event_id": "S00001843", "event_time": "2026-08-13T00:06:57", "ingest_time": "2026-08-13T01:00:57", "satisfaction": 3, "ticket_no": "TS0000498", "type": "callback"}
+{"caller_key": "KC00021", "channel": "web", "dept_id": "D06", "event_id": "S00001952", "event_time": "2026-08-14T02:09:46", "ingest_time": "2026-08-14T05:21:46", "src_category": "l_social", "ticket_no": "TS0000527", "type": "call"}
+{"dept_id": "D03", "event_id": "S00000646", "event_time": "2026-07-17T19:50:08", "from_dept": "D02", "ingest_time": "2026-07-17T21:37:37", "ticket_no": "TS0000165", "type": "transfer"}
+{"event_id": "S00001361", "event_time": "2026-06-06T22:02:18", "ingest_time": "2026-06-06T23:05:18", "satisfaction": 1, "ticket_no": "TS0000367", "type": "callback"}
+{"caller_key": "KC00099", "channel": "app", "dept_id": "D06", "event_id": "S00001988", "event_time": "2026-07-07T16:28:18", "ingest_time": "2026-07-07T18:20:18", "src_category": "e_med", "ticket_no": "TS0000539", "type": "call"}
+{"dept_id": "D09", "event_id": "S00001168", "event_time": "2026-07-13T06:42:58", "ingest_time": "2026-07-13T09:08:15", "operator": "OP13", "ticket_no": "TS0000314", "type": "handle"}
+{"caller_key": "KC00095", "channel": "letter", "dept_id": "D01", "event_id": "S00000761", "event_time": "2026-08-07T23:41:45", "ingest_time": "2026-08-08T02:32:45", "src_category": "l_social", "ticket_no": "TS0000202", "type": "call"}
+{"caller_key": "KC00081", "channel": "visit", "dept_id": "D02", "event_id": "S00000495", "event_time": "2026-06-18T05:13:31", "ingest_time": "2026-06-18T09:07:31", "src_category": "h_rent", "ticket_no": "TS0000127", "type": "call"}
+{"dept_id": "D10", "event_id": "S00000411", "event_time": "2026-05-30T17:16:24", "ingest_time": "2026-05-30T18:54:24", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000105", "type": "finish"}
+{"caller_key": "KC00069", "channel": "web", "dept_id": "D09", "event_id": "S00002141", "event_time": "2026-06-24T17:37:07", "ingest_time": "2026-06-24T19:47:07", "src_category": "h_quality", "ticket_no": "TS0000580", "type": "call"}
+{"dept_id": "D09", "event_id": "S00001013", "event_time": "2026-08-10T07:54:24", "from_dept": "D03", "ingest_time": "2026-08-10T10:00:21", "ticket_no": "TS0000272", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00001900", "event_time": "2026-06-11T18:07:14", "from_dept": "D17", "ingest_time": "2026-06-11T20:17:08", "ticket_no": "TS0000514", "type": "transfer"}
+{"dept_id": "D06", "event_id": "S00001227", "event_time": "2026-07-20T09:27:01", "ingest_time": "2026-07-20T10:13:01", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000330", "type": "finish"}
+{"dept_id": "D06", "event_id": "S00001688", "event_time": "2026-06-15T20:21:22", "ingest_time": "2026-06-15T20:32:22", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000455", "type": "finish"}
+{"dept_id": "D07", "event_id": "S00002132", "event_time": "2026-07-29T20:38:13", "ingest_time": "2026-07-29T21:25:13", "result_code": "REJECTED_LAW", "ticket_no": "TS0000577", "type": "finish"}
+{"event_id": "S00001700", "event_time": "2026-08-16T23:31:25", "ingest_time": "2026-08-16T23:40:25", "satisfaction": 5, "ticket_no": "TS0000459", "type": "callback"}
+{"dept_id": "D08", "event_id": "S00000249", "event_time": "2026-07-28T12:22:48", "ingest_time": "2026-07-28T14:05:48", "result_code": "RESOLVED", "ticket_no": "TS0000063", "type": "finish"}
+{"dept_id": "D09", "event_id": "S00000310", "event_time": "2026-05-15T08:33:09", "from_dept": "D05", "ingest_time": "2026-05-15T11:14:04", "ticket_no": "TS0000078", "type": "transfer"}
+{"caller_key": "KC00036", "channel": "letter", "dept_id": "D16", "event_id": "S00001214", "event_time": "2026-05-08T20:38:03", "ingest_time": "2026-05-08T21:26:03", "src_category": "l_wage", "ticket_no": "TS0000328", "type": "call"}
+{"dept_id": "D06", "event_id": "S00001881", "event_time": "2026-06-20T23:53:04", "ingest_time": "2026-06-21T03:17:02", "operator": "OP17", "ticket_no": "TS0000508", "type": "handle"}
+{"dept_id": "D09", "event_id": "S00000941", "event_time": "2026-06-06T09:28:32", "from_dept": "D08", "ingest_time": "2026-06-06T11:33:05", "ticket_no": "TS0000251", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00001388", "event_time": "2026-06-25T09:20:53", "from_dept": "D05", "ingest_time": "2026-06-25T12:00:24", "ticket_no": "TS0000376", "type": "transfer"}
+{"dept_id": "D03", "event_id": "S00000928", "event_time": "2026-07-31T18:08:33", "ingest_time": "2026-07-31T19:23:33", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000247", "type": "finish"}
+{"caller_key": "KC00135", "channel": "letter", "dept_id": "D17", "event_id": "S00001624", "event_time": "2026-06-11T07:11:16", "ingest_time": "2026-06-11T10:51:16", "src_category": "h_quality", "ticket_no": "TS0000440", "type": "call"}
+{"dept_id": "D17", "event_id": "S00002151", "event_time": "2026-07-24T12:59:41", "ingest_time": "2026-07-24T14:02:41", "result_code": "REJECTED_LAW", "ticket_no": "TS0000582", "type": "finish"}
+{"dept_id": "D05", "event_id": "S00001303", "event_time": "2026-08-10T04:10:35", "ingest_time": "2026-08-10T07:33:46", "operator": "OP15", "ticket_no": "TS0000350", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00002190", "event_time": "2026-06-01T17:10:01", "ingest_time": "2026-06-01T19:39:50", "operator": "OP09", "ticket_no": "TS0000593", "type": "handle"}
+{"dept_id": "D08", "event_id": "S00000774", "event_time": "2026-05-21T16:53:22", "ingest_time": "2026-05-21T17:33:22", "result_code": "REJECTED_LAW", "ticket_no": "TS0000204", "type": "finish"}
+{"caller_key": "KC00066", "channel": "visit", "dept_id": "D06", "event_id": "S00001567", "event_time": "2026-05-05T20:56:21", "ingest_time": "2026-05-05T21:32:21", "src_category": "s_waste", "ticket_no": "TS0000424", "type": "call"}
+{"event_id": "S00001741", "event_time": "2026-07-21T08:11:35", "ingest_time": "2026-07-21T08:31:35", "satisfaction": 1, "ticket_no": "TS0000470", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00002104", "event_time": "2026-06-26T07:23:09", "ingest_time": "2026-06-26T10:18:36", "operator": "OP14", "ticket_no": "TS0000569", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00001622", "event_time": "2026-08-03T22:48:50", "from_dept": "D06", "ingest_time": "2026-08-04T00:46:50", "ticket_no": "TS0000439", "type": "transfer"}
+{"caller_key": "KC00023", "channel": "phone", "dept_id": "D01", "event_id": "S00001460", "event_time": "2026-06-02T14:35:00", "ingest_time": "2026-06-02T15:31:00", "src_category": "l_social", "ticket_no": "TS0000397", "type": "call"}
+{"dept_id": "D09", "event_id": "S00000668", "event_time": "2026-06-20T12:32:42", "ingest_time": "2026-06-20T14:26:42", "result_code": "RESOLVED", "ticket_no": "TS0000172", "type": "finish"}
+{"caller_key": "KC00095", "channel": "app", "dept_id": "D16", "event_id": "S00000728", "event_time": "2026-07-27T20:32:25", "ingest_time": "2026-07-27T21:31:25", "src_category": "l_social", "ticket_no": "TS0000190", "type": "call"}
+{"dept_id": "D07", "event_id": "S00001405", "event_time": "2026-05-13T20:12:41", "from_dept": "D07", "ingest_time": "2026-05-13T22:30:02", "ticket_no": "TS0000381", "type": "transfer"}
+{"caller_key": "KC00077", "channel": "phone", "dept_id": "D01", "event_id": "S00001270", "event_time": "2026-05-24T22:03:32", "ingest_time": "2026-05-24T23:46:42", "src_category": "t_bus", "ticket_no": "TS0000342", "type": "call"}
+{"dept_id": "D16", "event_id": "S00001346", "event_time": "2026-06-29T02:09:31", "ingest_time": "2026-06-29T03:39:31", "result_code": "TRANSFERRED", "ticket_no": "TS0000364", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00000117", "event_time": "2026-06-25T18:17:46", "ingest_time": "2026-06-25T20:01:46", "result_code": "RESOLVED", "ticket_no": "TS0000029", "type": "finish"}
+{"caller_key": "KC00120", "channel": "visit", "dept_id": "D09", "event_id": "S00001157", "event_time": "2026-06-12T18:13:13", "ingest_time": "2026-06-12T18:28:13", "src_category": "l_social", "ticket_no": "TS0000312", "type": "call"}
+{"dept_id": "D03", "event_id": "S00000782", "event_time": "2026-05-13T16:27:08", "ingest_time": "2026-05-13T19:37:38", "operator": "OP12", "ticket_no": "TS0000206", "type": "handle"}
+{"caller_key": "KC00018", "channel": "phone", "dept_id": "D04", "event_id": "S00001938", "event_time": "2026-07-05T18:58:42", "ingest_time": "2026-07-05T20:39:24", "src_category": "t_bus", "ticket_no": "TS0000523", "type": "call"}
+{"dept_id": "D04", "event_id": "S00000996", "event_time": "2026-07-13T02:11:57", "ingest_time": "2026-07-13T03:20:57", "result_code": "REJECTED_LAW", "ticket_no": "TS0000267", "type": "finish"}
+{"dept_id": "D04", "event_id": "S00000376", "event_time": "2026-05-23T08:42:40", "ingest_time": "2026-05-23T10:04:40", "result_code": "TRANSFERRED", "ticket_no": "TS0000096", "type": "finish"}
+{"caller_key": "KC00101", "channel": "phone", "dept_id": "D17", "event_id": "S00000735", "event_time": "2026-06-04T08:20:26", "ingest_time": "2026-06-04T10:26:26", "src_category": "m_food", "ticket_no": "TS0000193", "type": "call"}
+{"dept_id": "D01", "event_id": "S00001665", "event_time": "2026-07-01T04:37:36", "ingest_time": "2026-07-01T06:45:22", "operator": "OP08", "ticket_no": "TS0000450", "type": "handle"}
+{"dept_id": "D10", "event_id": "S00001897", "event_time": "2026-06-21T23:21:18", "from_dept": "D01", "ingest_time": "2026-06-22T02:01:55", "ticket_no": "TS0000513", "type": "transfer"}
+{"dept_id": "D04", "event_id": "S00002097", "event_time": "2026-07-15T13:56:00", "from_dept": "D06", "ingest_time": "2026-07-15T16:31:11", "ticket_no": "TS0000567", "type": "transfer"}
+{"dept_id": "D17", "event_id": "S00001724", "event_time": "2026-08-19T03:58:12", "ingest_time": "2026-08-19T04:32:12", "result_code": "TRANSFERRED", "ticket_no": "TS0000466", "type": "finish"}
+{"dept_id": "D06", "event_id": "S00000703", "event_time": "2026-08-10T15:52:14", "ingest_time": "2026-08-10T18:20:21", "operator": "OP29", "ticket_no": "TS0000181", "type": "handle"}
+{"caller_key": "KC00095", "channel": "web", "dept_id": "D03", "event_id": "S00001590", "event_time": "2026-06-11T18:31:22", "ingest_time": "2026-06-11T18:43:22", "src_category": "e_school", "ticket_no": "TS0000431", "type": "call"}
+{"caller_key": "KC00018", "channel": "app", "dept_id": "D02", "event_id": "S00001200", "event_time": "2026-08-07T19:00:37", "ingest_time": "2026-08-07T20:01:37", "src_category": "m_price", "ticket_no": "TS0000324", "type": "call"}
+{"caller_key": "KC00046", "channel": "phone", "dept_id": "D09", "event_id": "S00001155", "event_time": "2026-05-18T19:28:10", "ingest_time": "2026-05-18T20:30:53", "src_category": "t_road", "ticket_no": "TS0000311", "type": "call"}
+{"dept_id": "D07", "event_id": "S00002119", "event_time": "2026-08-16T12:16:55", "ingest_time": "2026-08-16T14:48:14", "operator": "OP29", "ticket_no": "TS0000573", "type": "handle"}
+{"dept_id": "D05", "event_id": "S00000105", "event_time": "2026-06-18T17:03:46", "from_dept": "D04", "ingest_time": "2026-06-18T18:59:07", "ticket_no": "TS0000026", "type": "transfer"}
+{"dept_id": "D08", "event_id": "S00000745", "event_time": "2026-06-04T21:19:36", "ingest_time": "2026-06-04T22:28:36", "result_code": "RESOLVED", "ticket_no": "TS0000196", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00001391", "event_time": "2026-07-05T21:48:27", "from_dept": "D06", "ingest_time": "2026-07-05T23:42:09", "ticket_no": "TS0000377", "type": "transfer"}
+{"caller_key": "KC00061", "channel": "visit", "dept_id": "D03", "event_id": "S00001559", "event_time": "2026-05-25T11:50:22", "ingest_time": "2026-05-25T13:40:22", "src_category": "m_food", "ticket_no": "TS0000421", "type": "call"}
+{"event_id": "S00001595", "event_time": "2026-06-17T23:53:22", "ingest_time": "2026-06-18T00:03:22", "satisfaction": 3, "ticket_no": "TS0000431", "type": "callback"}
+{"caller_key": "KC00092", "channel": "app", "dept_id": "D07", "event_id": "S00000897", "event_time": "2026-06-27T21:04:42", "ingest_time": "2026-06-27T22:29:37", "src_category": "e_med", "ticket_no": "TS0000239", "type": "call"}
+{"event_id": "S00000113", "event_time": "2026-05-19T05:41:55", "ingest_time": "2026-05-19T06:57:55", "satisfaction": 2, "ticket_no": "TS0000028", "type": "callback"}
+{"caller_key": "KC00022", "channel": "web", "dept_id": "D10", "event_id": "S00002182", "event_time": "2026-05-04T01:13:00", "ingest_time": "2026-05-04T03:51:00", "src_category": "m_food", "ticket_no": "TS0000592", "type": "call"}
+{"dept_id": "D02", "event_id": "S00001627", "event_time": "2026-06-16T09:20:16", "ingest_time": "2026-06-16T09:27:16", "result_code": "REJECTED_LAW", "ticket_no": "TS0000440", "type": "finish"}
+{"dept_id": "D09", "event_id": "S00000085", "event_time": "2026-06-08T14:15:28", "ingest_time": "2026-06-08T14:36:28", "result_code": "TRANSFERRED", "ticket_no": "TS0000020", "type": "finish"}
+{"event_id": "S00002166", "event_time": "2026-08-16T02:24:27", "ingest_time": "2026-08-16T02:46:27", "satisfaction": 2, "ticket_no": "TS0000586", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00000390", "event_time": "2026-07-26T10:05:22", "ingest_time": "2026-07-26T13:13:44", "operator": "OP04", "ticket_no": "TS0000100", "type": "handle"}
+{"dept_id": "D06", "event_id": "S00001799", "event_time": "2026-06-07T01:16:35", "from_dept": "D10", "ingest_time": "2026-06-07T02:48:39", "ticket_no": "TS0000486", "type": "transfer"}
+{"event_id": "S00000490", "event_time": "2026-07-13T18:35:33", "ingest_time": "2026-07-13T19:02:33", "satisfaction": 1, "ticket_no": "TS0000125", "type": "callback"}
+{"event_id": "S00001745", "event_time": "2026-05-24T15:45:20", "ingest_time": "2026-05-24T16:36:20", "satisfaction": 5, "ticket_no": "TS0000471", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00001992", "event_time": "2026-05-13T00:18:13", "from_dept": "D17", "ingest_time": "2026-05-13T01:50:53", "ticket_no": "TS0000540", "type": "transfer"}
+{"caller_key": "KC00066", "channel": "visit", "dept_id": "D02", "event_id": "S00000374", "event_time": "2026-05-23T01:46:40", "ingest_time": "2026-05-23T03:52:40", "src_category": "s_market", "ticket_no": "TS0000096", "type": "call"}
+{"event_id": "S00000124", "event_time": "2026-07-26T22:35:11", "ingest_time": "2026-07-26T23:22:11", "satisfaction": 2, "ticket_no": "TS0000031", "type": "callback"}
+{"dept_id": "D07", "event_id": "S00002082", "event_time": "2026-06-23T10:23:46", "from_dept": "D10", "ingest_time": "2026-06-23T12:04:36", "ticket_no": "TS0000563", "type": "transfer"}
+{"dept_id": "D07", "event_id": "S00001889", "event_time": "2026-05-20T06:35:52", "ingest_time": "2026-05-20T07:01:52", "result_code": "TRANSFERRED", "ticket_no": "TS0000510", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00001920", "event_time": "2026-05-13T19:40:45", "ingest_time": "2026-05-13T22:16:55", "operator": "OP01", "ticket_no": "TS0000518", "type": "handle"}
+{"caller_key": "KC00129", "channel": "app", "dept_id": "D03", "event_id": "S00000285", "event_time": "2026-06-22T14:16:32", "ingest_time": "2026-06-22T15:33:06", "src_category": "h_rent", "ticket_no": "TS0000072", "type": "call"}
+{"dept_id": "D07", "event_id": "S00001279", "event_time": "2026-07-01T04:30:51", "ingest_time": "2026-07-01T04:32:51", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000344", "type": "finish"}
+{"dept_id": "D05", "event_id": "S00000485", "event_time": "2026-06-11T22:16:03", "ingest_time": "2026-06-11T23:44:03", "result_code": "REJECTED_LAW", "ticket_no": "TS0000124", "type": "finish"}
+{"event_id": "S00001922", "event_time": "2026-05-18T09:45:55", "ingest_time": "2026-05-18T10:01:55", "satisfaction": 2, "ticket_no": "TS0000518", "type": "callback"}
+{"caller_key": "KC00041", "channel": "phone", "dept_id": "D04", "event_id": "S00001908", "event_time": "2026-06-22T15:17:33", "ingest_time": "2026-06-22T17:28:33", "src_category": "m_food", "ticket_no": "TS0000516", "type": "call"}
+{"caller_key": "KC00120", "channel": "app", "dept_id": "D08", "event_id": "S00000107", "event_time": "2026-06-14T17:56:57", "ingest_time": "2026-06-14T20:34:57", "src_category": "e_med", "ticket_no": "TS0000027", "type": "call"}
+{"caller_key": "KC00007", "channel": "phone", "dept_id": "D07", "event_id": "S00000912", "event_time": "2026-05-07T16:56:46", "ingest_time": "2026-05-07T19:27:46", "src_category": "s_waste", "ticket_no": "TS0000242", "type": "call"}
+{"caller_key": "KC00092", "channel": "app", "dept_id": "D07", "event_id": "S00001220", "event_time": "2026-07-11T08:08:55", "ingest_time": "2026-07-11T08:21:55", "src_category": "m_food", "ticket_no": "TS0000329", "type": "call"}
+{"caller_key": "KC00006", "channel": "phone", "dept_id": "D08", "event_id": "S00001743", "event_time": "2026-05-21T01:22:20", "ingest_time": "2026-05-21T03:33:20", "src_category": "s_waste", "ticket_no": "TS0000471", "type": "call"}
+{"dept_id": "D03", "event_id": "S00002100", "event_time": "2026-06-17T12:25:02", "from_dept": "D17", "ingest_time": "2026-06-17T14:17:22", "ticket_no": "TS0000568", "type": "transfer"}
+{"event_id": "S00000086", "event_time": "2026-06-08T23:54:28", "ingest_time": "2026-06-09T00:07:28", "satisfaction": 3, "ticket_no": "TS0000020", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00001470", "event_time": "2026-08-08T22:59:01", "ingest_time": "2026-08-08T23:48:01", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000399", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00000456", "event_time": "2026-05-23T11:48:27", "from_dept": "D17", "ingest_time": "2026-05-23T13:41:28", "ticket_no": "TS0000117", "type": "transfer"}
+{"event_id": "S00001436", "event_time": "2026-08-15T09:50:47", "ingest_time": "2026-08-15T10:06:47", "satisfaction": 5, "ticket_no": "TS0000388", "type": "callback"}
+{"caller_key": "KC00119", "channel": "letter", "dept_id": "D09", "event_id": "S00001167", "event_time": "2026-07-13T05:08:15", "ingest_time": "2026-07-13T08:56:15", "src_category": "m_food", "ticket_no": "TS0000314", "type": "call"}
+{"dept_id": "D09", "event_id": "S00000294", "event_time": "2026-05-28T14:02:07", "from_dept": "D04", "ingest_time": "2026-05-28T16:44:43", "ticket_no": "TS0000074", "type": "transfer"}
+{"caller_key": "KC00014", "channel": "visit", "dept_id": "D02", "event_id": "S00000417", "event_time": "2026-05-04T14:14:55", "ingest_time": "2026-05-04T17:20:55", "src_category": "m_price", "ticket_no": "TS0000107", "type": "call"}
+{"event_id": "S00001895", "event_time": "2026-06-03T01:19:31", "ingest_time": "2026-06-03T02:42:31", "satisfaction": 4, "ticket_no": "TS0000512", "type": "callback"}
+{"caller_key": "KC00129", "channel": "web", "dept_id": "D17", "event_id": "S00001549", "event_time": "2026-08-09T04:15:18", "ingest_time": "2026-08-09T05:20:19", "src_category": "t_road", "ticket_no": "TS0000419", "type": "call"}
+{"dept_id": "D04", "event_id": "S00001931", "event_time": "2026-06-22T02:37:34", "from_dept": "D06", "ingest_time": "2026-06-22T04:09:59", "ticket_no": "TS0000521", "type": "transfer"}
+{"dept_id": "D09", "event_id": "S00000197", "event_time": "2026-07-07T00:14:19", "ingest_time": "2026-07-07T02:31:08", "operator": "OP16", "ticket_no": "TS0000051", "type": "handle"}
+{"event_id": "S00001093", "event_time": "2026-07-21T11:59:34", "ingest_time": "2026-07-21T12:15:34", "satisfaction": 2, "ticket_no": "TS0000294", "type": "callback"}
+{"caller_key": "KC00003", "channel": "app", "dept_id": "D02", "event_id": "S00001132", "event_time": "2026-08-04T05:50:08", "ingest_time": "2026-08-04T09:38:08", "src_category": "t_road", "ticket_no": "TS0000305", "type": "call"}
+{"dept_id": "D02", "event_id": "S00001841", "event_time": "2026-08-06T09:32:44", "ingest_time": "2026-08-06T11:38:57", "operator": "OP20", "ticket_no": "TS0000498", "type": "handle"}
+{"dept_id": "D16", "event_id": "S00000206", "event_time": "2026-05-11T17:54:29", "ingest_time": "2026-05-11T21:16:01", "operator": "OP13", "ticket_no": "TS0000053", "type": "handle"}
+{"caller_key": "KC00048", "channel": "letter", "dept_id": "D06", "event_id": "S00001109", "event_time": "2026-05-10T07:46:58", "ingest_time": "2026-05-10T09:57:58", "src_category": "e_school", "ticket_no": "TS0000299", "type": "call"}
+{"dept_id": "D17", "event_id": "S00001626", "event_time": "2026-06-11T08:12:47", "ingest_time": "2026-06-11T11:11:16", "operator": "OP24", "ticket_no": "TS0000440", "type": "handle"}
+{"dept_id": "D01", "event_id": "S00002267", "event_time": "2026-05-10T17:07:20", "from_dept": "D01", "ingest_time": "2026-05-10T19:41:41", "ticket_no": "TS0000614", "type": "transfer"}
+{"dept_id": "D01", "event_id": "S00001461", "event_time": "2026-06-02T15:44:53", "ingest_time": "2026-06-02T18:35:00", "operator": "OP20", "ticket_no": "TS0000397", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00000987", "event_time": "2026-05-17T14:31:42", "ingest_time": "2026-05-17T15:59:42", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000264", "type": "finish"}
+{"caller_key": "KC00124", "channel": "app", "dept_id": "D06", "event_id": "S00001442", "event_time": "2026-08-14T17:51:17", "ingest_time": "2026-08-14T20:28:17", "src_category": "t_bus", "ticket_no": "TS0000391", "type": "call"}
+{"dept_id": "D08", "event_id": "S00002146", "event_time": "2026-07-25T23:52:14", "from_dept": "D03", "ingest_time": "2026-07-26T02:24:25", "ticket_no": "TS0000581", "type": "transfer"}
+{"dept_id": "D09", "event_id": "S00000479", "event_time": "2026-07-03T21:30:46", "ingest_time": "2026-07-03T22:52:46", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000122", "type": "finish"}
+{"event_id": "S00001046", "event_time": "2026-05-16T23:24:32", "ingest_time": "2026-05-17T00:35:32", "satisfaction": 2, "ticket_no": "TS0000281", "type": "callback"}
+{"caller_key": "KC00127", "channel": "app", "dept_id": "D09", "event_id": "S00000175", "event_time": "2026-05-19T23:36:27", "ingest_time": "2026-05-19T23:52:27", "src_category": "h_quality", "ticket_no": "TS0000046", "type": "call"}
+{"dept_id": "D10", "event_id": "S00000799", "event_time": "2026-08-14T22:22:24", "ingest_time": "2026-08-15T00:50:12", "operator": "OP01", "ticket_no": "TS0000211", "type": "handle"}
+{"event_id": "S00001516", "event_time": "2026-07-18T05:50:14", "ingest_time": "2026-07-18T07:05:14", "satisfaction": 1, "ticket_no": "TS0000410", "type": "callback"}
+{"dept_id": "D08", "event_id": "S00000808", "event_time": "2026-06-01T09:25:06", "from_dept": "D10", "ingest_time": "2026-06-01T11:00:38", "ticket_no": "TS0000215", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00002147", "event_time": "2026-08-01T00:10:25", "ingest_time": "2026-08-01T01:34:25", "result_code": "RESOLVED", "ticket_no": "TS0000581", "type": "finish"}
+{"dept_id": "D06", "event_id": "S00000667", "event_time": "2026-06-17T10:05:56", "ingest_time": "2026-06-17T12:35:42", "operator": "OP27", "ticket_no": "TS0000172", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00001386", "event_time": "2026-05-17T03:45:56", "ingest_time": "2026-05-17T06:35:04", "operator": "OP17", "ticket_no": "TS0000375", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00001539", "event_time": "2026-06-12T12:12:57", "ingest_time": "2026-06-12T13:21:57", "result_code": "RESOLVED", "ticket_no": "TS0000416", "type": "finish"}
+{"event_id": "S00000031", "event_time": "2026-08-09T04:10:50", "ingest_time": "2026-08-09T04:29:50", "satisfaction": 4, "ticket_no": "TS0000007", "type": "callback"}
+{"dept_id": "D04", "event_id": "S00000161", "event_time": "2026-05-31T15:28:56", "ingest_time": "2026-05-31T16:20:56", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000042", "type": "finish"}
+{"caller_key": "KC00044", "channel": "visit", "dept_id": "D10", "event_id": "S00000163", "event_time": "2026-07-03T22:36:34", "ingest_time": "2026-07-04T02:29:34", "src_category": "s_waste", "ticket_no": "TS0000043", "type": "call"}
+{"dept_id": "D17", "event_id": "S00002198", "event_time": "2026-06-05T15:15:37", "ingest_time": "2026-06-05T18:02:09", "operator": "OP02", "ticket_no": "TS0000596", "type": "handle"}
+{"caller_key": "KC00013", "channel": "phone", "dept_id": "D03", "event_id": "S00002155", "event_time": "2026-08-12T18:05:39", "ingest_time": "2026-08-12T19:26:39", "src_category": "e_med", "ticket_no": "TS0000584", "type": "call"}
+{"dept_id": "D17", "event_id": "S00000179", "event_time": "2026-05-07T16:12:41", "from_dept": "D02", "ingest_time": "2026-05-07T18:08:20", "ticket_no": "TS0000047", "type": "transfer"}
+{"event_id": "S00002019", "event_time": "2026-05-13T16:16:37", "ingest_time": "2026-05-13T17:19:37", "satisfaction": 5, "ticket_no": "TS0000546", "type": "callback"}
+{"dept_id": "D16", "event_id": "S00000345", "event_time": "2026-08-07T06:59:29", "ingest_time": "2026-08-07T08:16:29", "result_code": "RESOLVED", "ticket_no": "TS0000087", "type": "finish"}
+{"dept_id": "D09", "event_id": "S00001493", "event_time": "2026-05-20T03:27:30", "from_dept": "D06", "ingest_time": "2026-05-20T06:05:33", "ticket_no": "TS0000405", "type": "transfer"}
+{"dept_id": "D09", "event_id": "S00002220", "event_time": "2026-08-21T23:20:57", "ingest_time": "2026-08-22T00:38:57", "result_code": "RESOLVED", "ticket_no": "TS0000601", "type": "finish"}
+{"event_id": "S00000200", "event_time": "2026-07-12T12:44:08", "ingest_time": "2026-07-12T13:06:08", "satisfaction": 2, "ticket_no": "TS0000051", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00000267", "event_time": "2026-07-16T01:59:16", "ingest_time": "2026-07-16T05:40:22", "operator": "OP21", "ticket_no": "TS0000068", "type": "handle"}
+{"dept_id": "D16", "event_id": "S00000296", "event_time": "2026-05-30T05:59:43", "ingest_time": "2026-05-30T06:26:43", "result_code": "TRANSFERRED", "ticket_no": "TS0000074", "type": "finish"}
+{"dept_id": "D07", "event_id": "S00001489", "event_time": "2026-06-29T23:47:37", "ingest_time": "2026-06-30T01:09:37", "result_code": "TRANSFERRED", "ticket_no": "TS0000404", "type": "finish"}
+{"dept_id": "D09", "event_id": "S00002142", "event_time": "2026-06-24T18:45:20", "ingest_time": "2026-06-24T21:37:07", "operator": "OP10", "ticket_no": "TS0000580", "type": "handle"}
+{"caller_key": "KC00015", "channel": "phone", "dept_id": "D06", "event_id": "S00000409", "event_time": "2026-05-27T13:26:24", "ingest_time": "2026-05-27T16:11:24", "src_category": "h_rent", "ticket_no": "TS0000105", "type": "call"}
+{"event_id": "S00002085", "event_time": "2026-06-30T01:09:36", "ingest_time": "2026-06-30T02:08:36", "satisfaction": 2, "ticket_no": "TS0000563", "type": "callback"}
+{"caller_key": "KC00066", "channel": "letter", "dept_id": "D07", "event_id": "S00000771", "event_time": "2026-05-20T09:56:22", "ingest_time": "2026-05-20T11:03:22", "src_category": "l_wage", "ticket_no": "TS0000204", "type": "call"}
+{"dept_id": "D02", "event_id": "S00001587", "event_time": "2026-07-28T22:08:21", "from_dept": "D01", "ingest_time": "2026-07-29T00:21:28", "ticket_no": "TS0000430", "type": "transfer"}
+{"caller_key": "KC00055", "channel": "web", "dept_id": "D06", "event_id": "S00000839", "event_time": "2026-06-20T03:42:27", "ingest_time": "2026-06-20T07:01:27", "src_category": "l_social", "ticket_no": "TS0000223", "type": "call"}
+{"caller_key": "KC00109", "channel": "web", "dept_id": "D08", "event_id": "S00001703", "event_time": "2026-05-28T07:55:18", "ingest_time": "2026-05-28T09:29:18", "src_category": "h_quality", "ticket_no": "TS0000461", "type": "call"}
+{"dept_id": "D01", "event_id": "S00001160", "event_time": "2026-06-16T03:44:13", "ingest_time": "2026-06-16T04:06:13", "result_code": "RESOLVED", "ticket_no": "TS0000312", "type": "finish"}
+{"dept_id": "D06", "event_id": "S00000033", "event_time": "2026-08-21T21:52:42", "ingest_time": "2026-08-21T22:41:42", "result_code": "REJECTED_LAW", "ticket_no": "TS0000008", "type": "finish"}
+{"dept_id": "D02", "event_id": "S00001417", "event_time": "2026-06-28T02:41:37", "ingest_time": "2026-06-28T02:43:37", "result_code": "TRANSFERRED", "ticket_no": "TS0000383", "type": "finish"}
+{"event_id": "S00001097", "event_time": "2026-06-21T11:29:20", "ingest_time": "2026-06-21T11:35:20", "satisfaction": 2, "ticket_no": "TS0000295", "type": "callback"}
+{"caller_key": "KC00104", "channel": "visit", "dept_id": "D03", "event_id": "S00001399", "event_time": "2026-07-07T03:12:32", "ingest_time": "2026-07-07T04:04:32", "src_category": "s_waste", "ticket_no": "TS0000380", "type": "call"}
+{"dept_id": "D08", "event_id": "S00001381", "event_time": "2026-08-04T14:48:48", "ingest_time": "2026-08-04T18:59:28", "operator": "OP15", "ticket_no": "TS0000374", "type": "handle"}
+{"caller_key": "KC00046", "channel": "app", "dept_id": "D01", "event_id": "S00000190", "event_time": "2026-06-20T09:09:44", "ingest_time": "2026-06-20T12:04:44", "src_category": "l_social", "ticket_no": "TS0000050", "type": "call"}
+{"event_id": "S00002129", "event_time": "2026-08-05T17:33:05", "ingest_time": "2026-08-05T19:00:05", "satisfaction": 1, "ticket_no": "TS0000576", "type": "callback"}
+{"dept_id": "D04", "event_id": "S00002007", "event_time": "2026-07-07T14:00:52", "ingest_time": "2026-07-07T15:25:52", "result_code": "REJECTED_LAW", "ticket_no": "TS0000543", "type": "finish"}
+{"dept_id": "D06", "event_id": "S00002280", "event_time": "2026-05-15T14:54:31", "ingest_time": "2026-05-15T15:28:31", "result_code": "RESOLVED", "ticket_no": "TS0000618", "type": "finish"}
+{"dept_id": "D04", "event_id": "S00002044", "event_time": "2026-05-02T21:20:54", "ingest_time": "2026-05-02T23:36:11", "operator": "OP26", "ticket_no": "TS0000553", "type": "handle"}
+{"caller_key": "KC00107", "channel": "app", "dept_id": "D10", "event_id": "S00000746", "event_time": "2026-07-24T14:21:50", "ingest_time": "2026-07-24T14:42:50", "src_category": "m_food", "ticket_no": "TS0000197", "type": "call"}
+{"dept_id": "D08", "event_id": "S00001503", "event_time": "2026-06-26T02:37:00", "from_dept": "D10", "ingest_time": "2026-06-26T04:26:44", "ticket_no": "TS0000407", "type": "transfer"}
+{"dept_id": "D16", "event_id": "S00000879", "event_time": "2026-07-02T01:04:56", "ingest_time": "2026-07-02T02:42:56", "result_code": "REJECTED_LAW", "ticket_no": "TS0000233", "type": "finish"}
+{"event_id": "S00001250", "event_time": "2026-08-08T03:23:02", "ingest_time": "2026-08-08T03:44:02", "satisfaction": 4, "ticket_no": "TS0000336", "type": "callback"}
+{"caller_key": "KC00083", "channel": "phone", "dept_id": "D03", "event_id": "S00000414", "event_time": "2026-05-05T04:56:30", "ingest_time": "2026-05-05T07:05:30", "src_category": "s_waste", "ticket_no": "TS0000106", "type": "call"}
+{"caller_key": "KC00109", "channel": "visit", "dept_id": "D16", "event_id": "S00000600", "event_time": "2026-08-05T04:17:15", "ingest_time": "2026-08-05T07:59:15", "src_category": "s_market", "ticket_no": "TS0000155", "type": "call"}
+{"dept_id": "D07", "event_id": "S00002168", "event_time": "2026-05-08T14:43:15", "ingest_time": "2026-05-08T16:29:15", "result_code": "RESOLVED", "ticket_no": "TS0000587", "type": "finish"}
+{"dept_id": "D01", "event_id": "S00002286", "event_time": "2026-08-11T21:42:14", "ingest_time": "2026-08-12T00:13:21", "operator": "OP05", "ticket_no": "TS0000620", "type": "handle"}
+{"dept_id": "D08", "event_id": "S00000361", "event_time": "2026-05-03T08:05:13", "from_dept": "D17", "ingest_time": "2026-05-03T10:54:37", "ticket_no": "TS0000092", "type": "transfer"}
+{"dept_id": "D07", "event_id": "S00001698", "event_time": "2026-08-14T11:08:54", "ingest_time": "2026-08-14T14:36:25", "operator": "OP03", "ticket_no": "TS0000459", "type": "handle"}
+{"dept_id": "D06", "event_id": "S00001800", "event_time": "2026-06-07T00:22:35", "ingest_time": "2026-06-07T03:48:39", "operator": "OP13", "ticket_no": "TS0000486", "type": "handle"}
+{"caller_key": "KC00096", "channel": "web", "dept_id": "D16", "event_id": "S00001042", "event_time": "2026-05-14T13:40:32", "ingest_time": "2026-05-14T13:52:32", "src_category": "t_bus", "ticket_no": "TS0000281", "type": "call"}
+{"dept_id": "D07", "event_id": "S00002260", "event_time": "2026-06-25T01:29:25", "ingest_time": "2026-06-25T03:28:25", "result_code": "TRANSFERRED", "ticket_no": "TS0000612", "type": "finish"}
+{"event_id": "S00002154", "event_time": "2026-07-01T03:09:04", "ingest_time": "2026-07-01T04:16:04", "satisfaction": 2, "ticket_no": "TS0000583", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00001107", "event_time": "2026-05-26T04:44:58", "from_dept": "D08", "ingest_time": "2026-05-26T06:24:19", "ticket_no": "TS0000298", "type": "transfer"}
+{"dept_id": "D06", "event_id": "S00001569", "event_time": "2026-05-08T22:43:21", "ingest_time": "2026-05-08T23:12:21", "result_code": "RESOLVED", "ticket_no": "TS0000424", "type": "finish"}
+{"event_id": "S00000404", "event_time": "2026-06-18T07:10:23", "ingest_time": "2026-06-18T08:07:23", "satisfaction": 5, "ticket_no": "TS0000103", "type": "callback"}
+{"dept_id": "D08", "event_id": "S00001666", "event_time": "2026-07-01T11:04:22", "ingest_time": "2026-07-01T11:11:22", "result_code": "RESOLVED", "ticket_no": "TS0000450", "type": "finish"}
+{"dept_id": "D05", "event_id": "S00002131", "event_time": "2026-07-25T22:07:43", "ingest_time": "2026-07-26T00:49:13", "operator": "OP10", "ticket_no": "TS0000577", "type": "handle"}
+{"dept_id": "D16", "event_id": "S00002186", "event_time": "2026-05-05T05:06:00", "ingest_time": "2026-05-05T05:33:00", "result_code": "REJECTED_LAW", "ticket_no": "TS0000592", "type": "finish"}
+{"event_id": "S00001190", "event_time": "2026-05-17T16:29:36", "ingest_time": "2026-05-17T16:39:36", "satisfaction": 1, "ticket_no": "TS0000320", "type": "callback"}
+{"dept_id": "D16", "event_id": "S00001803", "event_time": "2026-05-22T06:01:01", "ingest_time": "2026-05-22T09:17:49", "operator": "OP09", "ticket_no": "TS0000487", "type": "handle"}
+{"dept_id": "D04", "event_id": "S00001543", "event_time": "2026-06-02T04:25:46", "from_dept": "D03", "ingest_time": "2026-06-02T06:33:34", "ticket_no": "TS0000417", "type": "transfer"}
+{"event_id": "S00001805", "event_time": "2026-05-25T19:04:49", "ingest_time": "2026-05-25T19:19:49", "satisfaction": 2, "ticket_no": "TS0000487", "type": "callback"}
+{"caller_key": "KC00006", "channel": "visit", "dept_id": "D08", "event_id": "S00000907", "event_time": "2026-07-20T17:39:15", "ingest_time": "2026-07-20T20:14:15", "src_category": "l_social", "ticket_no": "TS0000241", "type": "call"}
+{"event_id": "S00001045", "event_time": "2026-05-16T11:10:32", "ingest_time": "2026-05-16T11:33:32", "satisfaction": 3, "ticket_no": "TS0000281", "type": "callback"}
+{"dept_id": "D03", "event_id": "S00001967", "event_time": "2026-06-04T17:45:28", "from_dept": "D02", "ingest_time": "2026-06-04T19:36:17", "ticket_no": "TS0000532", "type": "transfer"}
+{"dept_id": "D02", "event_id": "S00001982", "event_time": "2026-05-20T04:40:43", "ingest_time": "2026-05-20T07:17:19", "operator": "OP16", "ticket_no": "TS0000537", "type": "handle"}
+{"dept_id": "D17", "event_id": "S00001124", "event_time": "2026-05-23T18:34:49", "ingest_time": "2026-05-23T21:47:05", "operator": "OP10", "ticket_no": "TS0000302", "type": "handle"}
+{"dept_id": "D04", "event_id": "S00001551", "event_time": "2026-08-14T22:24:19", "ingest_time": "2026-08-14T22:26:19", "result_code": "TRANSFERRED", "ticket_no": "TS0000419", "type": "finish"}
+{"dept_id": "D04", "event_id": "S00002016", "event_time": "2026-05-10T04:06:17", "from_dept": "D09", "ingest_time": "2026-05-10T06:14:37", "ticket_no": "TS0000546", "type": "transfer"}
+{"caller_key": "KC00093", "channel": "web", "dept_id": "D04", "event_id": "S00000545", "event_time": "2026-05-16T19:59:27", "ingest_time": "2026-05-16T21:12:27", "src_category": "e_med", "ticket_no": "TS0000141", "type": "call"}
+{"event_id": "S00000413", "event_time": "2026-06-02T10:56:24", "ingest_time": "2026-06-02T11:47:24", "satisfaction": 3, "ticket_no": "TS0000105", "type": "callback"}
+{"event_id": "S00000075", "event_time": "2026-07-12T12:37:18", "ingest_time": "2026-07-12T12:45:18", "satisfaction": 4, "ticket_no": "TS0000018", "type": "callback"}
+{"dept_id": "D05", "event_id": "S00000748", "event_time": "2026-07-28T11:34:50", "ingest_time": "2026-07-28T12:44:50", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000197", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00000238", "event_time": "2026-07-16T23:56:43", "from_dept": "D16", "ingest_time": "2026-07-17T01:27:43", "ticket_no": "TS0000060", "type": "transfer"}
+{"dept_id": "D02", "event_id": "S00001067", "event_time": "2026-05-14T12:53:47", "from_dept": "D06", "ingest_time": "2026-05-14T15:01:11", "ticket_no": "TS0000288", "type": "transfer"}
+{"dept_id": "D17", "event_id": "S00000263", "event_time": "2026-06-02T18:10:56", "ingest_time": "2026-06-02T19:34:56", "result_code": "REJECTED_LAW", "ticket_no": "TS0000067", "type": "finish"}
+{"dept_id": "D08", "event_id": "S00001204", "event_time": "2026-07-27T13:02:42", "ingest_time": "2026-07-27T15:09:56", "operator": "OP06", "ticket_no": "TS0000325", "type": "handle"}
+{"event_id": "S00000843", "event_time": "2026-06-23T23:01:27", "ingest_time": "2026-06-24T00:06:27", "satisfaction": 2, "ticket_no": "TS0000223", "type": "callback"}
+{"dept_id": "D09", "event_id": "S00001401", "event_time": "2026-07-08T02:54:32", "ingest_time": "2026-07-08T04:45:32", "result_code": "TRANSFERRED", "ticket_no": "TS0000380", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00001862", "event_time": "2026-07-26T00:01:01", "from_dept": "D10", "ingest_time": "2026-07-26T01:34:00", "ticket_no": "TS0000503", "type": "transfer"}
+{"dept_id": "D09", "event_id": "S00002202", "event_time": "2026-05-07T13:26:14", "ingest_time": "2026-05-07T13:47:14", "result_code": "RESOLVED", "ticket_no": "TS0000597", "type": "finish"}
+{"dept_id": "D04", "event_id": "S00001940", "event_time": "2026-07-09T16:03:24", "ingest_time": "2026-07-09T17:49:24", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000523", "type": "finish"}
+{"dept_id": "D16", "event_id": "S00001043", "event_time": "2026-05-14T14:42:18", "ingest_time": "2026-05-14T17:40:32", "operator": "OP08", "ticket_no": "TS0000281", "type": "handle"}
+{"dept_id": "D07", "event_id": "S00000344", "event_time": "2026-08-01T05:34:48", "ingest_time": "2026-08-01T07:39:29", "operator": "OP21", "ticket_no": "TS0000087", "type": "handle"}
+{"dept_id": "D01", "event_id": "S00000116", "event_time": "2026-06-23T05:42:08", "ingest_time": "2026-06-23T09:12:46", "operator": "OP26", "ticket_no": "TS0000029", "type": "handle"}
+{"caller_key": "KC00058", "channel": "app", "dept_id": "D07", "event_id": "S00001958", "event_time": "2026-08-03T23:39:02", "ingest_time": "2026-08-04T02:20:02", "src_category": "h_quality", "ticket_no": "TS0000529", "type": "call"}
+{"dept_id": "D02", "event_id": "S00000036", "event_time": "2026-06-04T14:34:39", "ingest_time": "2026-06-04T14:51:39", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000009", "type": "finish"}
+{"caller_key": "KC00131", "channel": "visit", "dept_id": "D03", "event_id": "S00001866", "event_time": "2026-08-01T08:58:21", "ingest_time": "2026-08-01T11:48:21", "src_category": "l_wage", "ticket_no": "TS0000504", "type": "call"}
+{"caller_key": "KC00078", "channel": "visit", "dept_id": "D10", "event_id": "S00001343", "event_time": "2026-07-11T10:17:48", "ingest_time": "2026-07-11T12:49:48", "src_category": "e_med", "ticket_no": "TS0000363", "type": "call"}
+{"caller_key": "KC00052", "channel": "phone", "dept_id": "D09", "event_id": "S00000041", "event_time": "2026-05-29T15:55:11", "ingest_time": "2026-05-29T18:34:11", "src_category": "s_market", "ticket_no": "TS0000011", "type": "call"}
+{"caller_key": "KC00027", "channel": "visit", "dept_id": "D06", "event_id": "S00000775", "event_time": "2026-05-10T09:39:21", "ingest_time": "2026-05-10T13:26:21", "src_category": "e_school", "ticket_no": "TS0000205", "type": "call"}
+{"caller_key": "KC00023", "channel": "letter", "dept_id": "D01", "event_id": "S00002284", "event_time": "2026-08-11T20:13:21", "ingest_time": "2026-08-11T23:40:21", "src_category": "m_food", "ticket_no": "TS0000620", "type": "call"}
+{"dept_id": "D05", "event_id": "S00001838", "event_time": "2026-07-23T12:45:20", "ingest_time": "2026-07-23T15:33:12", "operator": "OP24", "ticket_no": "TS0000497", "type": "handle"}
+{"caller_key": "KC00057", "channel": "phone", "dept_id": "D08", "event_id": "S00000023", "event_time": "2026-08-05T13:31:55", "ingest_time": "2026-08-05T15:44:55", "src_category": "h_quality", "ticket_no": "TS0000006", "type": "call"}
+{"dept_id": "D10", "event_id": "S00000860", "event_time": "2026-05-29T19:53:09", "ingest_time": "2026-05-29T21:01:09", "result_code": "REJECTED_LAW", "ticket_no": "TS0000228", "type": "finish"}
+{"event_id": "S00001895", "event_time": "2026-06-03T01:19:31", "ingest_time": "2026-06-03T12:00:31", "satisfaction": 4, "ticket_no": "TS0000512", "type": "callback"}
+{"event_id": "S00001929", "event_time": "2026-06-05T23:10:37", "ingest_time": "2026-06-06T00:31:37", "satisfaction": 2, "ticket_no": "TS0000520", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00001898", "event_time": "2026-06-22T00:41:37", "ingest_time": "2026-06-22T03:01:55", "operator": "OP08", "ticket_no": "TS0000513", "type": "handle"}
+{"caller_key": "KC00082", "channel": "web", "dept_id": "D03", "event_id": "S00002251", "event_time": "2026-05-22T14:37:26", "ingest_time": "2026-05-22T16:42:26", "src_category": "h_quality", "ticket_no": "TS0000610", "type": "call"}
+{"event_id": "S00000199", "event_time": "2026-07-13T06:42:08", "ingest_time": "2026-07-13T06:48:08", "satisfaction": 5, "ticket_no": "TS0000051", "type": "callback"}
+{"caller_key": "KC00039", "channel": "phone", "dept_id": "D04", "event_id": "S00002208", "event_time": "2026-07-14T04:39:47", "ingest_time": "2026-07-14T08:26:47", "src_category": "e_school", "ticket_no": "TS0000599", "type": "call"}
+{"dept_id": "D09", "event_id": "S00000693", "event_time": "2026-07-11T06:16:14", "from_dept": "D06", "ingest_time": "2026-07-11T08:00:57", "ticket_no": "TS0000179", "type": "transfer"}
+{"dept_id": "D06", "event_id": "S00001310", "event_time": "2026-08-09T09:33:18", "ingest_time": "2026-08-09T09:56:18", "result_code": "REJECTED_LAW", "ticket_no": "TS0000353", "type": "finish"}
+{"event_id": "S00000181", "event_time": "2026-05-13T10:55:20", "ingest_time": "2026-05-13T12:22:20", "satisfaction": 1, "ticket_no": "TS0000047", "type": "callback"}
+{"dept_id": "D04", "event_id": "S00002243", "event_time": "2026-06-18T21:34:57", "from_dept": "D09", "ingest_time": "2026-06-18T23:53:44", "ticket_no": "TS0000607", "type": "transfer"}
+{"event_id": "S00000174", "event_time": "2026-06-03T02:54:15", "ingest_time": "2026-06-03T02:57:15", "satisfaction": 1, "ticket_no": "TS0000045", "type": "callback"}
+{"dept_id": "D09", "event_id": "S00002247", "event_time": "2026-05-29T01:25:59", "from_dept": "D04", "ingest_time": "2026-05-29T03:10:45", "ticket_no": "TS0000608", "type": "transfer"}
+{"caller_key": "KC00096", "channel": "web", "dept_id": "D10", "event_id": "S00002239", "event_time": "2026-06-04T13:54:31", "ingest_time": "2026-06-04T15:42:37", "src_category": "h_quality", "ticket_no": "TS0000606", "type": "call"}
+{"caller_key": "KC00052", "channel": "visit", "dept_id": "D01", "event_id": "S00002266", "event_time": "2026-05-10T16:41:41", "ingest_time": "2026-05-10T19:12:41", "src_category": "s_market", "ticket_no": "TS0000614", "type": "call"}
+{"dept_id": "D09", "event_id": "S00001662", "event_time": "2026-05-23T00:05:25", "ingest_time": "2026-05-23T01:20:25", "result_code": "RESOLVED", "ticket_no": "TS0000449", "type": "finish"}
+{"event_id": "S00000569", "event_time": "2026-08-14T18:26:59", "ingest_time": "2026-08-14T18:29:59", "satisfaction": 5, "ticket_no": "TS0000146", "type": "callback"}
+{"dept_id": "D17", "event_id": "S00001115", "event_time": "2026-07-02T01:05:19", "from_dept": "D09", "ingest_time": "2026-07-02T03:28:20", "ticket_no": "TS0000300", "type": "transfer"}
+{"caller_key": "KC00091", "channel": "letter", "dept_id": "D07", "event_id": "S00000232", "event_time": "2026-06-14T03:04:22", "ingest_time": "2026-06-14T05:11:22", "src_category": "e_med", "ticket_no": "TS0000059", "type": "call"}
+{"caller_key": "KC00002", "channel": "web", "dept_id": "D17", "event_id": "S00000786", "event_time": "2026-05-28T19:25:30", "ingest_time": "2026-05-28T19:38:30", "src_category": "h_rent", "ticket_no": "TS0000207", "type": "call"}
+{"caller_key": "KC00064", "channel": "app", "dept_id": "D10", "event_id": "S00001242", "event_time": "2026-06-17T12:59:35", "ingest_time": "2026-06-17T15:09:35", "src_category": "h_rent", "ticket_no": "TS0000335", "type": "call"}
+{"event_id": "S00002008", "event_time": "2026-07-09T20:39:52", "ingest_time": "2026-07-09T21:35:52", "satisfaction": 1, "ticket_no": "TS0000543", "type": "callback"}
+{"dept_id": "D07", "event_id": "S00002165", "event_time": "2026-08-15T13:48:27", "ingest_time": "2026-08-15T14:01:27", "result_code": "TRANSFERRED", "ticket_no": "TS0000586", "type": "finish"}
+{"dept_id": "D07", "event_id": "S00000316", "event_time": "2026-05-24T13:00:35", "from_dept": "D05", "ingest_time": "2026-05-24T14:36:53", "ticket_no": "TS0000080", "type": "transfer"}
+{"event_id": "S00000595", "event_time": "2026-05-18T05:27:21", "ingest_time": "2026-05-18T06:08:21", "satisfaction": 1, "ticket_no": "TS0000153", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00001683", "event_time": "2026-05-09T03:22:07", "ingest_time": "2026-05-09T05:09:07", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000454", "type": "finish"}
+{"dept_id": "D06", "event_id": "S00002120", "event_time": "2026-08-17T06:27:14", "ingest_time": "2026-08-17T07:15:14", "result_code": "RESOLVED", "ticket_no": "TS0000573", "type": "finish"}
+{"event_id": "S00000054", "event_time": "2026-06-30T19:10:14", "ingest_time": "2026-06-30T19:28:14", "satisfaction": 2, "ticket_no": "TS0000013", "type": "callback"}
+{"event_id": "S00000447", "event_time": "2026-07-16T23:27:02", "ingest_time": "2026-07-16T23:33:02", "satisfaction": 1, "ticket_no": "TS0000114", "type": "callback"}
+{"caller_key": "KC00001", "channel": "letter", "dept_id": "D02", "event_id": "S00000396", "event_time": "2026-07-20T02:41:09", "ingest_time": "2026-07-20T04:47:09", "src_category": "h_quality", "ticket_no": "TS0000102", "type": "call"}
+{"dept_id": "D08", "event_id": "S00000540", "event_time": "2026-08-18T08:51:29", "ingest_time": "2026-08-18T12:03:04", "operator": "OP15", "ticket_no": "TS0000139", "type": "handle"}
+{"dept_id": "D07", "event_id": "S00001173", "event_time": "2026-08-03T18:54:02", "ingest_time": "2026-08-03T19:08:02", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000315", "type": "finish"}
+{"dept_id": "D17", "event_id": "S00000638", "event_time": "2026-06-07T23:58:21", "ingest_time": "2026-06-08T00:08:21", "result_code": "TRANSFERRED", "ticket_no": "TS0000163", "type": "finish"}
+{"caller_key": "KC00120", "channel": "phone", "dept_id": "D08", "event_id": "S00002145", "event_time": "2026-07-25T23:24:25", "ingest_time": "2026-07-26T00:48:25", "src_category": "m_price", "ticket_no": "TS0000581", "type": "call"}
+{"dept_id": "D03", "event_id": "S00000878", "event_time": "2026-06-30T13:40:48", "ingest_time": "2026-06-30T17:14:56", "operator": "OP11", "ticket_no": "TS0000233", "type": "handle"}
+{"dept_id": "D03", "event_id": "S00000415", "event_time": "2026-05-05T06:01:59", "from_dept": "D06", "ingest_time": "2026-05-05T07:56:30", "ticket_no": "TS0000106", "type": "transfer"}
+{"event_id": "S00001383", "event_time": "2026-08-11T22:13:28", "ingest_time": "2026-08-11T22:24:28", "satisfaction": 5, "ticket_no": "TS0000374", "type": "callback"}
+{"caller_key": "KC00111", "channel": "phone", "dept_id": "D08", "event_id": "S00001467", "event_time": "2026-08-06T14:13:01", "ingest_time": "2026-08-06T17:22:01", "src_category": "h_quality", "ticket_no": "TS0000399", "type": "call"}
+{"event_id": "S00000480", "event_time": "2026-07-06T11:56:46", "ingest_time": "2026-07-06T12:03:46", "satisfaction": 4, "ticket_no": "TS0000122", "type": "callback"}
+{"dept_id": "D09", "event_id": "S00001313", "event_time": "2026-08-02T21:17:52", "ingest_time": "2026-08-03T00:24:28", "operator": "OP24", "ticket_no": "TS0000354", "type": "handle"}
+{"event_id": "S00000260", "event_time": "2026-07-25T23:44:58", "ingest_time": "2026-07-26T00:40:58", "satisfaction": 3, "ticket_no": "TS0000066", "type": "callback"}
+{"dept_id": "D02", "event_id": "S00000526", "event_time": "2026-05-30T16:33:51", "from_dept": "D10", "ingest_time": "2026-05-30T18:50:37", "ticket_no": "TS0000135", "type": "transfer"}
+{"event_id": "S00000784", "event_time": "2026-05-15T06:11:38", "ingest_time": "2026-05-15T07:07:38", "satisfaction": 2, "ticket_no": "TS0000206", "type": "callback"}
+{"event_id": "S00000765", "event_time": "2026-08-11T15:21:45", "ingest_time": "2026-08-11T16:37:45", "satisfaction": 3, "ticket_no": "TS0000202", "type": "callback"}
+{"dept_id": "D10", "event_id": "S00001462", "event_time": "2026-06-04T17:53:00", "ingest_time": "2026-06-04T19:25:00", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000397", "type": "finish"}
+{"caller_key": "KC00060", "channel": "letter", "dept_id": "D04", "event_id": "S00000010", "event_time": "2026-05-15T08:07:00", "ingest_time": "2026-05-15T11:55:00", "src_category": "l_social", "ticket_no": "TS0000003", "type": "call"}
+{"caller_key": "KC00006", "channel": "web", "dept_id": "D05", "event_id": "S00001963", "event_time": "2026-07-12T07:08:53", "ingest_time": "2026-07-12T07:45:53", "src_category": "h_quality", "ticket_no": "TS0000531", "type": "call"}
+{"dept_id": "D04", "event_id": "S00000021", "event_time": "2026-08-05T08:50:28", "from_dept": "D03", "ingest_time": "2026-08-05T11:26:24", "ticket_no": "TS0000005", "type": "transfer"}
+{"dept_id": "D08", "event_id": "S00000079", "event_time": "2026-05-25T04:28:01", "ingest_time": "2026-05-25T06:45:09", "operator": "OP11", "ticket_no": "TS0000019", "type": "handle"}
+{"dept_id": "D02", "event_id": "S00000531", "event_time": "2026-07-06T00:13:29", "ingest_time": "2026-07-06T00:22:29", "result_code": "TRANSFERRED", "ticket_no": "TS0000136", "type": "finish"}
+{"caller_key": "KC00061", "channel": "web", "dept_id": "D07", "event_id": "S00000222", "event_time": "2026-07-23T03:48:44", "ingest_time": "2026-07-23T05:05:44", "src_category": "l_social", "ticket_no": "TS0000057", "type": "call"}
+{"dept_id": "D05", "event_id": "S00000597", "event_time": "2026-05-17T08:56:18", "from_dept": "D02", "ingest_time": "2026-05-17T11:13:28", "ticket_no": "TS0000154", "type": "transfer"}
+{"caller_key": "KC00006", "channel": "web", "dept_id": "D04", "event_id": "S00000947", "event_time": "2026-05-04T03:51:19", "ingest_time": "2026-05-04T06:23:19", "src_category": "h_rent", "ticket_no": "TS0000253", "type": "call"}
+{"event_id": "S00001671", "event_time": "2026-06-29T13:35:34", "ingest_time": "2026-06-29T13:40:34", "satisfaction": 2, "ticket_no": "TS0000451", "type": "callback"}
+{"dept_id": "D05", "event_id": "S00000739", "event_time": "2026-07-10T23:37:04", "ingest_time": "2026-07-11T02:28:48", "operator": "OP12", "ticket_no": "TS0000194", "type": "handle"}
+{"dept_id": "D09", "event_id": "S00000874", "event_time": "2026-08-12T05:07:25", "ingest_time": "2026-08-12T05:46:25", "result_code": "CLOSED_NO_CONTACT", "ticket_no": "TS0000232", "type": "finish"}
+{"dept_id": "D05", "event_id": "S00000975", "event_time": "2026-06-14T04:35:23", "ingest_time": "2026-06-14T05:15:23", "result_code": "TRANSFERRED", "ticket_no": "TS0000261", "type": "finish"}
+{"caller_key": "KC00064", "channel": "web", "dept_id": "D16", "event_id": "S00001448", "event_time": "2026-08-02T00:48:24", "ingest_time": "2026-08-02T02:33:24", "src_category": "l_wage", "ticket_no": "TS0000393", "type": "call"}
+{"dept_id": "D05", "event_id": "S00001705", "event_time": "2026-05-29T03:25:18", "ingest_time": "2026-05-29T04:05:18", "result_code": "REJECTED_LAW", "ticket_no": "TS0000461", "type": "finish"}
+{"event_id": "S00000617", "event_time": "2026-05-13T10:51:41", "ingest_time": "2026-05-13T11:49:41", "satisfaction": 5, "ticket_no": "TS0000158", "type": "callback"}
+{"caller_key": "KC00061", "channel": "web", "dept_id": "D04", "event_id": "S00000405", "event_time": "2026-06-19T11:00:42", "ingest_time": "2026-06-19T12:48:42", "src_category": "l_wage", "ticket_no": "TS0000104", "type": "call"}
+{"caller_key": "KC00029", "channel": "app", "dept_id": "D06", "event_id": "S00000242", "event_time": "2026-08-09T22:36:12", "ingest_time": "2026-08-09T23:31:12", "src_category": "l_social", "ticket_no": "TS0000062", "type": "call"}
+{"event_id": "S00000664", "event_time": "2026-08-22T18:00:02", "ingest_time": "2026-08-22T18:53:02", "satisfaction": 3, "ticket_no": "TS0000170", "type": "callback"}
+{"event_id": "S00001948", "event_time": "2026-05-17T19:07:43", "ingest_time": "2026-05-17T20:04:43", "satisfaction": 1, "ticket_no": "TS0000525", "type": "callback"}
+{"dept_id": "D05", "event_id": "S00000833", "event_time": "2026-07-30T10:59:16", "ingest_time": "2026-07-30T11:46:16", "result_code": "REJECTED_LAW", "ticket_no": "TS0000221", "type": "finish"}
+{"dept_id": "D10", "event_id": "S00000313", "event_time": "2026-07-30T06:54:37", "from_dept": "D10", "ingest_time": "2026-07-30T08:28:16", "ticket_no": "TS0000079", "type": "transfer"}
+{"caller_key": "KC00066", "channel": "phone", "dept_id": "D16", "event_id": "S00001195", "event_time": "2026-05-16T13:04:50", "ingest_time": "2026-05-16T16:09:50", "src_category": "t_road", "ticket_no": "TS0000322", "type": "call"}
+{"dept_id": "D01", "event_id": "S00001561", "event_time": "2026-05-27T16:42:22", "ingest_time": "2026-05-27T18:02:22", "result_code": "TRANSFERRED", "ticket_no": "TS0000421", "type": "finish"}
+{"event_id": "S00002221", "event_time": "2026-08-22T18:27:57", "ingest_time": "2026-08-22T19:47:57", "satisfaction": 4, "ticket_no": "TS0000601", "type": "callback"}
+{"event_id": "S00000699", "event_time": "2026-07-02T06:43:14", "ingest_time": "2026-07-02T07:17:14", "satisfaction": 5, "ticket_no": "TS0000180", "type": "callback"}
+{"caller_key": "KC00020", "channel": "web", "dept_id": "D09", "event_id": "S00000719", "event_time": "2026-07-08T02:02:33", "ingest_time": "2026-07-08T02:46:33", "src_category": "l_social", "ticket_no": "TS0000187", "type": "call"}
+{"caller_key": "KC00064", "channel": "app", "dept_id": "D10", "event_id": "S00001243", "event_time": "2026-06-17T13:24:01", "ingest_time": "2026-06-17T14:59:35", "src_category": "h_rent", "ticket_no": "TS0000335", "type": "call"}
+{"event_id": "S00001710", "event_time": "2026-08-05T03:35:06", "ingest_time": "2026-08-05T04:58:06", "satisfaction": 5, "ticket_no": "TS0000462", "type": "callback"}
+{"caller_key": "KC00079", "channel": "web", "dept_id": "D10", "event_id": "S00000468", "event_time": "2026-05-23T04:39:46", "ingest_time": "2026-05-23T06:01:46", "src_category": "h_rent", "ticket_no": "TS0000120", "type": "call"}

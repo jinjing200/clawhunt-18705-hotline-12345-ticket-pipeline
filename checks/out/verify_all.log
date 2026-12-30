@@ -1,0 +1,5 @@
+oracle       PASS  (3.38s)
+empty        PASS  (1.27s)
+determinism  PASS  (5.25s)
+mutants      FAIL  (53.96s)
+{"determinism": {"dev_case": true, "edge_case": true, "hidden_case": true}, "empty_reward": 0.0, "equivalent_pass": "1/1", "mode": "all", "mutants_caught": "14/15", "ok": false, "oracle_checks": "94/94", "oracle_reward": 1.0, "sections": {"determinism": true, "empty": true, "mutants": false, "oracle": true}, "task": "18705"}

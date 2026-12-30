@@ -1,0 +1,117 @@
+{
+ "blank_app": {
+  "expect": "reward 0.0",
+  "mode": "empty_blank_app",
+  "observed": {
+   "checks_failed": 90,
+   "checks_passed": 4,
+   "checks_total": 94,
+   "failed_first": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10"
+   ],
+   "groups": {
+    "A_audit": {
+     "failed": 15,
+     "passed": 0,
+     "total": 15
+    },
+    "F_feature": {
+     "failed": 26,
+     "passed": 1,
+     "total": 27
+    },
+    "I_idem": {
+     "failed": 6,
+     "passed": 2,
+     "total": 8
+    },
+    "O_org": {
+     "failed": 8,
+     "passed": 0,
+     "total": 8
+    },
+    "S_contract": {
+     "failed": 12,
+     "passed": 0,
+     "total": 12
+    },
+    "W_watermark": {
+     "failed": 23,
+     "passed": 1,
+     "total": 24
+    }
+   },
+   "rc": 0,
+   "reward": 0.0,
+   "reward_txt": "0",
+   "seconds": 0.32
+  },
+  "ok": true
+ },
+ "expect": "reward 0.0, failed>0",
+ "mode": "empty",
+ "observed": {
+  "checks_failed": 83,
+  "checks_passed": 11,
+  "checks_total": 94,
+  "failed_first": [
+   "S02",
+   "S03",
+   "S04",
+   "S05",
+   "S06",
+   "S07",
+   "S08",
+   "S09",
+   "S10",
+   "S11"
+  ],
+  "groups": {
+   "A_audit": {
+    "failed": 15,
+    "passed": 0,
+    "total": 15
+   },
+   "F_feature": {
+    "failed": 22,
+    "passed": 5,
+    "total": 27
+   },
+   "I_idem": {
+    "failed": 4,
+    "passed": 4,
+    "total": 8
+   },
+   "O_org": {
+    "failed": 8,
+    "passed": 0,
+    "total": 8
+   },
+   "S_contract": {
+    "failed": 11,
+    "passed": 1,
+    "total": 12
+   },
+   "W_watermark": {
+    "failed": 23,
+    "passed": 1,
+    "total": 24
+   }
+  },
+  "rc": 0,
+  "reward": 0.0,
+  "reward_txt": "0",
+  "seconds": 0.82
+ },
+ "ok": true,
+ "wall_seconds": 1.15
+}

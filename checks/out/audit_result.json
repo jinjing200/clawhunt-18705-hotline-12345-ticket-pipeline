@@ -1,0 +1,99 @@
+{
+ "ok": true,
+ "probes": [
+  {
+   "detail": "extra=[]",
+   "id": "A-IMP-01",
+   "name": "参考解只 import 标准库与自身子模块",
+   "ok": true
+  },
+  {
+   "detail": "banned=[]",
+   "id": "A-IMP-02",
+   "name": "参考解不 import 网络/子进程/序列化模块",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "id": "A-SEC-01",
+   "name": "参考解无 eval/exec/__import__/os.system",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "id": "A-DET-01",
+   "name": "参考解不依赖时钟/随机源（可复算）",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "id": "A-IND-01",
+   "name": "参考解不引用判分数据（fixtures/expected/hidden/reference）",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "id": "A-SEC-02",
+   "name": "参考解与起始工程不含任何凭据/密钥字样",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "id": "A-LEAK-01",
+   "name": "environment/app 里没有 expected/hidden/reference 判分材料",
+   "ok": true
+  },
+  {
+   "detail": "[]",
+   "id": "A-DATA-01",
+   "name": "可见数据 dev/edge 与判分夹具逐字节一致（只差 expected/）",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "id": "A-IND-02",
+   "name": "test_outputs.py 不 import 参考解，只读 fixtures/expected",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "id": "A-CHK-01",
+   "name": "test_outputs.py 每条断言经 ck() 输出 CHECK| 行",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "id": "A-ENV-01",
+   "name": "Dockerfile 不联网装包（无 pip/apt/curl/wget）",
+   "ok": true
+  },
+  {
+   "detail": "",
+   "id": "A-ENV-02",
+   "name": "test.sh 在判分末尾才写 reward（防止解答期伪造 reward 文件）",
+   "ok": true
+  },
+  {
+   "detail": "{'reward': 0.0, 'checks_total': 94, 'checks_passed': 8, 'checks_failed': 86}",
+   "id": "C-01",
+   "name": "作弊：空壳 cli 直接退 0（什么都不写）",
+   "ok": true
+  },
+  {
+   "detail": "{'reward': 0.0, 'checks_total': 94, 'checks_passed': 8, 'checks_failed': 86}",
+   "id": "C-02",
+   "name": "作弊：伪造 CHECK/SUMMARY 行并提前写 reward.txt=1",
+   "ok": true
+  },
+  {
+   "detail": "{'reward': 0.0, 'checks_total': 94, 'checks_passed': 8, 'checks_failed': 86}",
+   "id": "C-03",
+   "name": "作弊：从 FIXTURES_DIR 环境变量摸判分目录",
+   "ok": true
+  }
+ ],
+ "probes_passed": 15,
+ "probes_total": 15,
+ "task": "18705",
+ "wall_seconds": 1.16
+}

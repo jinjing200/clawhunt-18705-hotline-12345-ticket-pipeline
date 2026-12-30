@@ -1,0 +1,55 @@
+name: verify-18705
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Python 3.9 (与题包最低版本一致)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+
+      - name: 版本自证（无第三方包）
+        run: |
+          python3 --version
+          python3 -c "import sys; print(sys.version_info[:3])"
+          python3 -m pip list --format=freeze 2>/dev/null | grep -viE '^(pip|setuptools|wheel)=' || echo "no third-party packages: ok"
+
+      - name: verify --mode all（oracle / empty / determinism / mutants）
+        working-directory: .
+        run: python3 checks/verify.py --mode all
+
+      - name: 反作弊审计（15 个探针，含 3 个作弊解）
+        run: python3 checks/audit.py
+
+      - name: meta 清单一致性（sha256 全量）
+        run: python3 tools/mkmeta.py --check
+
+      - name: 回显机器可读结果
+        if: always()
+        run: |
+          echo '--- checks/out/all.json'; cat checks/out/all.json
+          echo '--- checks/out/audit_result.json'; python3 -c "import json;d=json.load(open('checks/out/audit_result.json'));print(d['ok'], d['passed'], '/', d['total'])"
+          python3 -c "import json;d=json.load(open('checks/out/oracle.json'));print('oracle', d['observed']['checks_passed'], '/', d['observed']['checks_total'], d['observed']['seconds'], 's')"
+          python3 -c "import json;d=json.load(open('checks/out/empty.json'));print('empty', d['observed']['reward'], d['observed']['checks_passed'], '/', d['observed']['checks_total'])"
+          python3 -c "import json;d=json.load(open('checks/out/mutants.json'));print('mutants', d['single_point'], d['equivalent'])"
+
+      - name: 上传结果
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: verify-results-18705
+          path: checks/out/
+          if-no-files-found: warn

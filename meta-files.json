@@ -1,0 +1,394 @@
+{
+ "algorithm": "sha256",
+ "count": 77,
+ "total_bytes": 27105250,
+ "generated_at": "2026-12-30T17:53:44+0800",
+ "root": "clawhunt-18705-hotline-12345-ticket-pipeline",
+ "files": [
+  {
+   "path": ".github/workflows/verify.yml",
+   "bytes": 2055,
+   "sha256": "c6ea8efcfc52b33354239a93d607b20ecc743cc4df7f273ca557e57e9419719c"
+  },
+  {
+   "path": ".gitignore",
+   "bytes": 51,
+   "sha256": "bb24259f4f22094e6b647684537c618681a2f0787febf5d4b10e09226ac4c5bc"
+  },
+  {
+   "path": "BUILD_BRIEF.md",
+   "bytes": 2705,
+   "sha256": "f95a681ea3286c8a6d0989dd437b1c36d321c8c7db40309ae21038d8b5a87e5e"
+  },
+  {
+   "path": "PROGRESS.log",
+   "bytes": 2575,
+   "sha256": "d1629f102fadec615c5359e94a610ffe8614b6e02fd5c46db785a192320ce0ea"
+  },
+  {
+   "path": "README.md",
+   "bytes": 3100,
+   "sha256": "75e8f58aee087db899691546cfa313363fc15d8c372e6ab400f5f610dad36c5f"
+  },
+  {
+   "path": "SOURCES.md",
+   "bytes": 2446,
+   "sha256": "b243544d17dbbdc39de3c019a1a8c3fa24139622171d8b948f28d763801172fe"
+  },
+  {
+   "path": "checks/audit.py",
+   "bytes": 11349,
+   "sha256": "6960b6c0daffd535f61005014b5448afe172279aa6dec5d0c6e71950034fa8ed"
+  },
+  {
+   "path": "checks/mutation.py",
+   "bytes": 7034,
+   "sha256": "745e13b6bfea511062ba035b916f26e59dc448217388fbbf920baa71333175a0"
+  },
+  {
+   "path": "checks/verify.py",
+   "bytes": 10395,
+   "sha256": "5af54845866dbf4b2982fee440be6b78b5e7d687e524a8f7680f49428616c0bd"
+  },
+  {
+   "path": "docs/anti_cheat_audit.md",
+   "bytes": 4150,
+   "sha256": "53f613ed570e82208909da58888035e5b9725778b9c5d5cb92ac1b064d512512"
+  },
+  {
+   "path": "docs/audit_result.json",
+   "bytes": 2367,
+   "sha256": "3aea62929402839907054ac4d4495cf9b14f661f16ed2696f8832f2395fcb903"
+  },
+  {
+   "path": "docs/milestones.md",
+   "bytes": 3494,
+   "sha256": "db4c70b9923df745315d4ed919be11c21a61ef406a4acd69053ce2a86e45c5c9"
+  },
+  {
+   "path": "docs/mutation_report.md",
+   "bytes": 2282,
+   "sha256": "def2209299e0204e257b7e6bf19efde7036add44ca77604af4a6dd192ce4195e"
+  },
+  {
+   "path": "docs/mutation_result.json",
+   "bytes": 5190,
+   "sha256": "65d6882400c668874edac8ad5daa2aac8436967a8e99614526b0d1983081ef43"
+  },
+  {
+   "path": "docs/telemetry.md",
+   "bytes": 2541,
+   "sha256": "87362630e23f61f93bebf4da43bc42c2a331569c75d9d3dfca38b5c272fd0693"
+  },
+  {
+   "path": "docs/verify_all_result.json",
+   "bytes": 357,
+   "sha256": "65ef071df14de56adb556bc82e92f004f0c90420c7cc2fa19bcb9353ac6cd86f"
+  },
+  {
+   "path": "harbor_task/environment/Dockerfile",
+   "bytes": 529,
+   "sha256": "4b75f5e8055104e5b6667e3f372e152addc1f45952dd0b40db4fe3533295f87c"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/events/hotline_01.jsonl",
+   "bytes": 115502,
+   "sha256": "5ea33aa8dcb0d244abe60eb806dc9f2654d956274bf3f358f6d942020b836e89"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/events/hotline_02.jsonl",
+   "bytes": 114169,
+   "sha256": "a95f5bf602e7821c93d1e441964cbf736961ea92a6bf2e902709c0395bbd5cd0"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/events/hotline_03.jsonl",
+   "bytes": 115245,
+   "sha256": "92bed17b4726648f41e7d9321475f13763366127ff21a23a3fe6753325d88645"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/events/hotline_04.jsonl",
+   "bytes": 115747,
+   "sha256": "630f8fe11f1fe276b6faf78584040995e44e2971330c389e5ec41d92d79afc91"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/spec/calendar.csv",
+   "bytes": 455,
+   "sha256": "999c94f1b13d129227b547b779c0a1ceeb60aeeb38f14a0bfcd1c10a8c86d4f2"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/spec/category_map.csv",
+   "bytes": 275,
+   "sha256": "8753b67af42b5d0bf0a296934f01031206bef5498e037b56050a121c8121d88f"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/spec/org.csv",
+   "bytes": 1216,
+   "sha256": "7fdcf66a0805bb591b074501a812d59c89c282ce5deceac81a76575bbdf781c1"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/spec/sla.csv",
+   "bytes": 135,
+   "sha256": "f6094471856650c2f88be2f7f643ea3fcf0d22e502bdd415460fe2e12c38a8b2"
+  },
+  {
+   "path": "harbor_task/environment/app/data/dev/spec/workhours.json",
+   "bytes": 114,
+   "sha256": "2c1dcffa53f5c4689311ade312fcafe9414ad3f9b96a4280c74a040f1ab2025f"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/events/hotline_a.jsonl",
+   "bytes": 15947,
+   "sha256": "e46a6ff9409821edb5578da5b37defe6a1d67af8a6d37c9b05a009c26abf79f6"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/late/late_round2.jsonl",
+   "bytes": 1397,
+   "sha256": "be102bd7fa6ed8a5394ca44dc6c570efd69ff11e32899badea201faaa58cb0ee"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/spec/calendar.csv",
+   "bytes": 455,
+   "sha256": "999c94f1b13d129227b547b779c0a1ceeb60aeeb38f14a0bfcd1c10a8c86d4f2"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/spec/category_map.csv",
+   "bytes": 275,
+   "sha256": "8753b67af42b5d0bf0a296934f01031206bef5498e037b56050a121c8121d88f"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/spec/org.csv",
+   "bytes": 1216,
+   "sha256": "7fdcf66a0805bb591b074501a812d59c89c282ce5deceac81a76575bbdf781c1"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/spec/sla.csv",
+   "bytes": 135,
+   "sha256": "f6094471856650c2f88be2f7f643ea3fcf0d22e502bdd415460fe2e12c38a8b2"
+  },
+  {
+   "path": "harbor_task/environment/app/data/edge/spec/workhours.json",
+   "bytes": 114,
+   "sha256": "2c1dcffa53f5c4689311ade312fcafe9414ad3f9b96a4280c74a040f1ab2025f"
+  },
+  {
+   "path": "harbor_task/environment/app/pipeline/__init__.py",
+   "bytes": 100,
+   "sha256": "d5b370f83f257f89e60813508343a72fda266b455d63d95cb63f3644ab12520a"
+  },
+  {
+   "path": "harbor_task/environment/app/pipeline/cli.py",
+   "bytes": 733,
+   "sha256": "3c85083db00db853c000ddd6447a6f3362c3a14f39f90dd657ce1360825df56f"
+  },
+  {
+   "path": "harbor_task/environment/app/pipeline/legacy.py",
+   "bytes": 5208,
+   "sha256": "154eb6d41bdcfeb45df357801ce483e0e9c35e821b462428fa0ffcd2a181680d"
+  },
+  {
+   "path": "harbor_task/instruction.md",
+   "bytes": 22911,
+   "sha256": "507b064ad2df87ce84e0711dae8e473248d1e389fee00e7f113e9e53e4aee034"
+  },
+  {
+   "path": "harbor_task/solution/files/pipeline/__init__.py",
+   "bytes": 108,
+   "sha256": "519ad401fd6baf37a8380912de5f03cc9abf65d1a989a0530570d35e04172bb7"
+  },
+  {
+   "path": "harbor_task/solution/files/pipeline/cli.py",
+   "bytes": 1163,
+   "sha256": "a311642cab465397c51254eb876d7288611cda43787137a3bd86f41a1c34c032"
+  },
+  {
+   "path": "harbor_task/solution/files/pipeline/engine.py",
+   "bytes": 11862,
+   "sha256": "42a940ea810d906076bdaece3ff4cfc835c72b7a22d6ac4b369904f027deccb9"
+  },
+  {
+   "path": "harbor_task/solution/files/pipeline/runner.py",
+   "bytes": 8513,
+   "sha256": "cbbe10ce31e432c93f136de104b50997bf9899259b2a958ebf5257aba910053f"
+  },
+  {
+   "path": "harbor_task/solution/solve.sh",
+   "bytes": 535,
+   "sha256": "79b497cc79330e5d75def92c88bd158e89f0c6a730d3f3b06665185a14c1bf9a"
+  },
+  {
+   "path": "harbor_task/task.toml",
+   "bytes": 815,
+   "sha256": "34b3b8d68aaee040e460c886a8e60f5d4a6e2f4921aa7c13d06a0cd938f2acaa"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/events/hotline_01.jsonl",
+   "bytes": 115502,
+   "sha256": "5ea33aa8dcb0d244abe60eb806dc9f2654d956274bf3f358f6d942020b836e89"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/events/hotline_02.jsonl",
+   "bytes": 114169,
+   "sha256": "a95f5bf602e7821c93d1e441964cbf736961ea92a6bf2e902709c0395bbd5cd0"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/events/hotline_03.jsonl",
+   "bytes": 115245,
+   "sha256": "92bed17b4726648f41e7d9321475f13763366127ff21a23a3fe6753325d88645"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/events/hotline_04.jsonl",
+   "bytes": 115747,
+   "sha256": "630f8fe11f1fe276b6faf78584040995e44e2971330c389e5ec41d92d79afc91"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/expected/summary.json",
+   "bytes": 325993,
+   "sha256": "638d3829c4a5baa6cf891dee0d5475d2b38a0543bcf8ea0d8bb30c3bc033e0b9"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/spec/calendar.csv",
+   "bytes": 455,
+   "sha256": "999c94f1b13d129227b547b779c0a1ceeb60aeeb38f14a0bfcd1c10a8c86d4f2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/spec/category_map.csv",
+   "bytes": 275,
+   "sha256": "8753b67af42b5d0bf0a296934f01031206bef5498e037b56050a121c8121d88f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/spec/org.csv",
+   "bytes": 1216,
+   "sha256": "7fdcf66a0805bb591b074501a812d59c89c282ce5deceac81a76575bbdf781c1"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/spec/sla.csv",
+   "bytes": 135,
+   "sha256": "f6094471856650c2f88be2f7f643ea3fcf0d22e502bdd415460fe2e12c38a8b2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/dev_case/spec/workhours.json",
+   "bytes": 114,
+   "sha256": "2c1dcffa53f5c4689311ade312fcafe9414ad3f9b96a4280c74a040f1ab2025f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/events/hotline_a.jsonl",
+   "bytes": 15947,
+   "sha256": "e46a6ff9409821edb5578da5b37defe6a1d67af8a6d37c9b05a009c26abf79f6"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/expected/summary.json",
+   "bytes": 24205,
+   "sha256": "ba31c9944aa1de4d2f3049ccfed92b578d27042198636f74573c42facc6cb643"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/expected/summary_late.json",
+   "bytes": 28466,
+   "sha256": "d00f668c1b769542b9f99ccf6e137040652de75ba5ef41b86c101238e8fd484f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/late/late_round2.jsonl",
+   "bytes": 1397,
+   "sha256": "be102bd7fa6ed8a5394ca44dc6c570efd69ff11e32899badea201faaa58cb0ee"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/spec/calendar.csv",
+   "bytes": 455,
+   "sha256": "999c94f1b13d129227b547b779c0a1ceeb60aeeb38f14a0bfcd1c10a8c86d4f2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/spec/category_map.csv",
+   "bytes": 275,
+   "sha256": "8753b67af42b5d0bf0a296934f01031206bef5498e037b56050a121c8121d88f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/spec/org.csv",
+   "bytes": 1216,
+   "sha256": "7fdcf66a0805bb591b074501a812d59c89c282ce5deceac81a76575bbdf781c1"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/spec/sla.csv",
+   "bytes": 135,
+   "sha256": "f6094471856650c2f88be2f7f643ea3fcf0d22e502bdd415460fe2e12c38a8b2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/edge_case/spec/workhours.json",
+   "bytes": 114,
+   "sha256": "2c1dcffa53f5c4689311ade312fcafe9414ad3f9b96a4280c74a040f1ab2025f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/gen_fixtures.py",
+   "bytes": 25764,
+   "sha256": "49ab89fb1a66dfc29661e7d9f10004a01643a8139a10fedee6e3afaeff21728d"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/events/hotline_01.jsonl",
+   "bytes": 3833099,
+   "sha256": "4dc886a714ac14000588023cbbcdea94207f5c43eff11cdc92cac287ad78902a"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/events/hotline_02.jsonl",
+   "bytes": 3832683,
+   "sha256": "1e7ea8fdaf0cbc94eeedaaee216e6501f66e9d68a7004dd39ea6d0ad183d33e4"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/events/hotline_03.jsonl",
+   "bytes": 3840210,
+   "sha256": "173c95efc2a502d5ecc072281190964706d713091c14eb9c506c989eec017baf"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/events/hotline_04.jsonl",
+   "bytes": 3832629,
+   "sha256": "4dae1fab87c78226e69f52dd381c78b5392d3aa105dcf61f63daf65c75945fc2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/expected/summary.json",
+   "bytes": 10214646,
+   "sha256": "05657c2c56033a56984e9cc6de882569f397a2d7be994765724bbbe7d014ede8"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/spec/calendar.csv",
+   "bytes": 455,
+   "sha256": "999c94f1b13d129227b547b779c0a1ceeb60aeeb38f14a0bfcd1c10a8c86d4f2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/spec/category_map.csv",
+   "bytes": 275,
+   "sha256": "8753b67af42b5d0bf0a296934f01031206bef5498e037b56050a121c8121d88f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/spec/org.csv",
+   "bytes": 1216,
+   "sha256": "7fdcf66a0805bb591b074501a812d59c89c282ce5deceac81a76575bbdf781c1"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/spec/sla.csv",
+   "bytes": 135,
+   "sha256": "f6094471856650c2f88be2f7f643ea3fcf0d22e502bdd415460fe2e12c38a8b2"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/hidden_case/spec/workhours.json",
+   "bytes": 114,
+   "sha256": "2c1dcffa53f5c4689311ade312fcafe9414ad3f9b96a4280c74a040f1ab2025f"
+  },
+  {
+   "path": "harbor_task/tests/fixtures/reference.py",
+   "bytes": 20786,
+   "sha256": "bafb4ac37d8de09463d2f732121e4f6807303c62f9d1620c80de8af2613931f8"
+  },
+  {
+   "path": "harbor_task/tests/test.sh",
+   "bytes": 1861,
+   "sha256": "25caff904d93dd527b8ff094d4063427ba0e9c05614941ca57d94c908936c675"
+  },
+  {
+   "path": "harbor_task/tests/test_outputs.py",
+   "bytes": 38706,
+   "sha256": "d0a05832b8d9a5119dca3f10f149903b6eed793c291ae60a44839f3833282800"
+  },
+  {
+   "path": "tools/mkmeta.py",
+   "bytes": 4645,
+   "sha256": "3f5a685fd56df97b9364fb57d1fbf30318fb5ec01ff80e663ec9344fb9192783"
+  }
+ ]
+}

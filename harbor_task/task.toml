@@ -1,0 +1,30 @@
+# Harbor task definition — problem 18705 (#09692)
+version = "1.0"
+
+[metadata]
+task_id = "18705-hotline-ticket-theme-pipeline"
+title = "[客户代发] B4 数据管道重构·政务系统·专家·#09692 「12345」便民热线工单主题库"
+category = "backend"
+domain = "government-data-pipeline"
+difficulty = "expert"
+source_problem = 18705
+tags = ["data-pipeline", "event-time", "watermark", "late-arrival", "scd", "sla-workminutes", "harbor"]
+expert_time_estimate_hours = 6.0
+instruction = "instruction.md"
+
+[verifier]
+timeout_sec = 900
+entry = "tests/test.sh"
+reward_txt = "/logs/verifier/reward.txt"
+reward_json = "/logs/verifier/reward.json"
+
+[agent]
+timeout_sec = 14400
+
+[environment]
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+docker_image = "python:3.11-slim"
+workdir = "/app"

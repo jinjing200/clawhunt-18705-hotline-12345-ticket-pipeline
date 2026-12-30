@@ -1,0 +1,9 @@
+{
+ "dataset": "edge_case",
+ "events": 81,
+ "late_events": 7,
+ "late_expected": "expected/summary_late.json",
+ "late_file": "late/late_round2.jsonl",
+ "second_watermark": "2026-11-30T23:59:59",
+ "watermark": "2026-10-31T23:59:59"
+}

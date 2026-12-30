@@ -1,0 +1,283 @@
+{
+ "equivalent": {
+  "still_passing": 1,
+  "total": 1
+ },
+ "mode": "mutants",
+ "ok": true,
+ "rows": [
+  {
+   "checks_failed": 4,
+   "checks_passed": 90,
+   "description": "合并窗口边界：恰好 24h 不再合并",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F09",
+    "W08",
+    "A07"
+   ],
+   "file": "engine.py",
+   "id": "MUT-01",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 17,
+   "checks_passed": 77,
+   "description": "办结后再来电不再挂子单（parent_ticket_no 全空）",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F06",
+    "F10",
+    "W08",
+    "W09"
+   ],
+   "file": "engine.py",
+   "id": "MUT-02",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 12,
+   "checks_passed": 82,
+   "description": "合并组办结时间取最早而不是最晚",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F08",
+    "W08"
+   ],
+   "file": "engine.py",
+   "id": "MUT-03",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 12,
+   "checks_passed": 82,
+   "description": "回访取最早一条而不是最晚一条",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F13",
+    "W08"
+   ],
+   "file": "engine.py",
+   "id": "MUT-04",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 6,
+   "checks_passed": 88,
+   "description": "办结取最晚一条而不是最早一条",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F04",
+    "F14",
+    "W08",
+    "W09",
+    "A07"
+   ],
+   "file": "engine.py",
+   "id": "MUT-05",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 13,
+   "checks_passed": 81,
+   "description": "忽略 calendar.csv 的节假日与调休上班",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F17",
+    "F18"
+   ],
+   "file": "engine.py",
+   "id": "MUT-06",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 15,
+   "checks_passed": 79,
+   "description": "工作时段不扣午休（午休也算工作分钟）",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F04",
+    "F05",
+    "F06",
+    "F15",
+    "F19"
+   ],
+   "file": "engine.py",
+   "id": "MUT-07",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 9,
+   "checks_passed": 85,
+   "description": "SLA 边界改成 >=，恰好用满被判超期",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F03",
+    "F04",
+    "F06",
+    "F19",
+    "W08",
+    "W09",
+    "A07"
+   ],
+   "file": "runner.py",
+   "id": "MUT-08",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 12,
+   "checks_passed": 82,
+   "description": "org 沿革区间改成闭区间：改革时点之后旧部门仍被判有效",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F04",
+    "W08",
+    "W09",
+    "W15",
+    "W18",
+    "O05",
+    "O06"
+   ],
+   "file": "engine.py",
+   "id": "MUT-09",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 5,
+   "checks_passed": 89,
+   "description": "同 event_id 重复时保留 ingest_time 最晚那条",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "W03",
+    "W08",
+    "W22",
+    "A07"
+   ],
+   "file": "engine.py",
+   "id": "MUT-10",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 4,
+   "checks_passed": 90,
+   "description": "均值舍入改成默认的银行家舍入（0.25 → 0.2）",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F04",
+    "F05",
+    "F22",
+    "W09"
+   ],
+   "file": "engine.py",
+   "id": "MUT-11",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 15,
+   "checks_passed": 79,
+   "description": "merged_from 分隔符改成逗号",
+   "expected": "fail",
+   "failed_check_ids": [
+    "F01",
+    "F02",
+    "F03",
+    "F07",
+    "F09",
+    "W08",
+    "W10",
+    "W11"
+   ],
+   "file": "engine.py",
+   "id": "MUT-12",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 1,
+   "checks_passed": 93,
+   "description": "--resume 时仍重写内容未变的分区文件",
+   "expected": "fail",
+   "failed_check_ids": [
+    "I04"
+   ],
+   "file": "runner.py",
+   "id": "MUT-13",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 1,
+   "checks_passed": 93,
+   "description": "同一水位线 --resume 重跑不再沿用 prev_watermark（幂等被破坏）",
+   "expected": "fail",
+   "failed_check_ids": [
+    "I03"
+   ],
+   "file": "runner.py",
+   "id": "MUT-14",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 9,
+   "checks_passed": 85,
+   "description": "events_total 把孤儿拒绝重复计入，总账不守恒",
+   "expected": "fail",
+   "failed_check_ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+   ],
+   "file": "runner.py",
+   "id": "MUT-15",
+   "verdict": "pass"
+  },
+  {
+   "checks_failed": 0,
+   "checks_passed": 94,
+   "description": "等价变异：工作日判断等价写法，产物必须逐字节不变",
+   "expected": "pass",
+   "failed_check_ids": [],
+   "file": "engine.py",
+   "id": "EQ-01",
+   "verdict": "pass"
+  }
+ ],
+ "single_point": {
+  "caught": 15,
+  "total": 15
+ },
+ "wall_seconds": 46.39
+}
