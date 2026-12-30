@@ -4,3 +4,6 @@
 2026-12-30 18:25:27 CST
 start
 2026-12-30 18:26:57 CST 读完题面(§0-§10)+edge样例，开始写 core.py
+2026-12-30 18:29:14 CST 写完 core.py+cli.py；dev 616 单/edge 28 单首次跑通
+2026-12-30 18:29:14 CST edge 二轮 --late-arrival+--resume 跑通（32 单, late=6）；幂等/确定性/exit2 全过
+2026-12-30 18:29:14 CST 优化工作分钟前缀和、复核守恒式，写 REPORT.md

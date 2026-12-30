@@ -1,0 +1,95 @@
+CHECK|S01|S_contract|PASS|CLI 退出码 0（edge/dev/hidden）|rc=0/0/0 err=
+CHECK|S02|S_contract|PASS|tickets.csv 表头与列序（edge）|header=['ticket_no', 'parent_ticket_no', 'accept_time', 'std_category', 'channel', 'caller_key', 'dept_accept', 'dept_current', 'merged_calls', 'merged_from', 'finish_time', 'status', 'sla_work_minutes', 'used_work_minutes', 'satisfaction', 'partition']
+CHECK|S03|S_contract|PASS|dept_monthly.csv 表头与列序（edge）|header=['month', 'caliber', 'dept_id', 'tickets', 'finished', 'overdue', 'open', 'calls', 'sla_avg_work_minutes', 'satisfaction_avg', 'callback_count']
+CHECK|S04|S_contract|PASS|rejects.csv 表头与列序（edge）|header=['source', 'line', 'event_id', 'ticket_no', 'reason_code', 'detail']
+CHECK|S05|S_contract|PASS|side_output.csv 表头与列序（edge）|header=['event_id', 'event_type', 'ticket_no', 'event_time', 'ingest_time']
+CHECK|S06|S_contract|PASS|late_impact.csv 表头与列序（edge）|header=['event_id', 'event_type', 'ticket_no', 'event_time', 'partition', 'effect']
+CHECK|S07|S_contract|PASS|8 类产物齐全（edge）|missing=[]
+CHECK|S08|S_contract|PASS|dq_report.json 键齐全且水位线原样回显|missing=[] wm=2026-10-31T23:59:59
+CHECK|S09|S_contract|PASS|state.json 键齐全|missing=[]
+CHECK|S10|S_contract|PASS|水位线非法 → 退出码 2 且不写产物|rc=2 files=[]
+CHECK|S11|S_contract|PASS|缺必需 spec 文件 → 退出码 2|rc=2
+CHECK|S12|S_contract|PASS|CSV 无 BOM、LF 换行|bad=[]
+CHECK|F01|F_feature|PASS|edge tickets.csv 逐单元格 == 预言机|
+CHECK|F02|F_feature|PASS|dev tickets.csv 逐单元格 == 预言机|
+CHECK|F03|F_feature|FAIL|hidden tickets.csv 逐单元格 == 预言机|row 273: ['TS0007450', '', '2026-05-03T17:51:17', '市场监管', 'visit', 'KC03122', 'D08', 'D14', '2', 'TS0005532|TS0007450', '', 'OPEN_OVERDUE', '960', '36900', '', '2026-05'] || ['TS0007450', '', '2026-05-03T17:51:17', '市场监管', 'visit', 'KC03122', 'D08', 'D14', '2', 'TS0005532|TS0007450', '2026-05-07T19:
+CHECK|F04|F_feature|PASS|edge dept_monthly.csv == 预言机|
+CHECK|F05|F_feature|PASS|dev dept_monthly.csv == 预言机|
+CHECK|F06|F_feature|FAIL|hidden dept_monthly.csv == 预言机|row 0: ['2026-05', 'accept', 'D01', '434', '321', '206', '113', '520', '942.9', '3.0', '174'] || ['2026-05', 'accept', 'D01', '434', '322', '205', '112', '520', '944.2', '3.0', '174']
+CHECK|F07|F_feature|PASS|24h 内同呼叫者同类目合并（T1001←T1002），merged_calls 累加 3|merged_from=T1001|T1002 calls=3 T1002_in=False
+CHECK|F08|F_feature|PASS|合并组取最晚办结、最晚回访（T1001 finish 08-04T11:00 sat 4）|finish=2026-08-04T11:00:00 sat=4
+CHECK|F09|F_feature|PASS|合并窗口边界：恰好 24h 合并（T1003←T1004），多 1 秒另起且不挂父单（T1005）|T1003=T1003|T1004 T1005=T1005/
+CHECK|F10|F_feature|PASS|办结后再来电 → 子单 parent_ticket_no=T1006|parent=T1006
+CHECK|F11|F_feature|PASS|同呼叫者不同标准类目不合并（T1008 市容环境 / T1009 交通出行）|T1008=T1008 T1009=T1009
+CHECK|F12|F_feature|PASS|同一工单多通 call 计入 merged_calls（T1010=3，单成员组）|calls=3 from=T1010
+CHECK|F13|F_feature|PASS|回访取最晚一条（T1010 sat 5 覆盖 3）|sat=5
+CHECK|F14|F_feature|PASS|办结取最早一条（T1011 finish 08-13T17:00）|finish=2026-08-13T17:00:00
+CHECK|F15|F_feature|PASS|扣午休：11:00→14:30 = 120 工作分钟|used=120 status=FINISHED_OK
+CHECK|F16|F_feature|PASS|扣周末：周五17:00→周一09:30 = 90|used=90
+CHECK|F17|F_feature|PASS|扣国庆假期（calendar）：09-30T17:00→10-08T09:00 = 60|used=60
+CHECK|F18|F_feature|PASS|认调休上班（周六 10-10 工作）：T1015 = 120|used=120
+CHECK|F19|F_feature|PASS|SLA 边界：恰好用满 960 = FINISHED_OK；961 = FINISHED_OVERDUE|T1016=960/FINISHED_OK T1017=961/FINISHED_OVERDUE
+CHECK|F20|F_feature|PASS|未办结但未超期：T1018 = OPEN / 90 分钟（算到水位线）|status=OPEN used=90
+CHECK|F21|F_feature|PASS|未办结且超期：T1003 = OPEN_OVERDUE|status=OPEN_OVERDUE
+CHECK|F22|F_feature|PASS|SLA 均值 ROUND_HALF_UP：(1+0+0+0)/4 = 0.25 → 0.3；满意度 4.5|row={'month': '2026-10', 'caliber': 'accept', 'dept_id': 'D18', 'tickets': '4', 'finished': '4', 'overdue': '0', 'open': '0', 'calls': '4', 'sla_avg_work_minutes': '0.3', 'satisfaction_avg': '4.5', 'callback_count': '2'}
+CHECK|F23|F_feature|PASS|无已办结工单的分组 sla_avg 为空串（且确实存在这样的分组）|groups=10 sample=[('2026-08', 'accept', 'D02'), ('2026-08', 'accept', 'D03')]
+CHECK|F24|F_feature|PASS|源类目映射标准类目（l_social→劳动就业、h_rent→住房保障）|T1026=劳动就业 T1024=住房保障
+CHECK|F25|F_feature|PASS|合并组 channel/caller_key 取主单（T1001 phone，不取 T1002 的 app）|channel=phone caller=K1
+CHECK|F26|F_feature|PASS|status 取值 ⊆ 4 个枚举（三套数据）|bad=[]
+CHECK|F27|F_feature|PASS|sla_work_minutes 取自 sla.csv（T1011 劳动就业=4320）|sla=4320
+CHECK|W01|W_watermark|PASS|edge side_output.csv == 预言机（4 条越线事件）|
+CHECK|W02|W_watermark|PASS|dev side_output.csv == 预言机|
+CHECK|W03|W_watermark|PASS|hidden side_output.csv == 预言机（696 条）|
+CHECK|W04|W_watermark|PASS|越线事件不产出工单：T1034/T1035 不在 edge 工单表|T1034_in=False T1035_in=False
+CHECK|W05|W_watermark|PASS|越线新工单未出现且越线办结未生效（T1018 首轮 OPEN、无 finish_time）|T1034_in=False T1035_in=False T1018_finish=''
+CHECK|W06|W_watermark|PASS|两轮增量（--late-arrival + --resume）退出码 0|rc=0/0 err=
+CHECK|W07|W_watermark|PASS|迟到回填记 prev_watermark / watermark / late_backfilled=6|prev=2026-10-31T23:59:59 wm=2026-11-30T23:59:59 late=6
+CHECK|W08|W_watermark|PASS|迟到回填后 tickets.csv == 预言机（与一次性全量重算一致）|
+CHECK|W09|W_watermark|PASS|迟到回填后 dept_monthly.csv == 预言机|
+CHECK|W10|W_watermark|PASS|late_impact.csv 逐行 == 预言机|
+CHECK|W11|W_watermark|PASS|六种 effect 都出现（new_ticket/merged_call/call_count_changed/updated_finish/updated_callback/no_change）|effects=['call_count_changed', 'merged_call', 'new_ticket', 'no_change', 'updated_callback', 'updated_finish']
+CHECK|W12|W_watermark|PASS|迟到回填后 side_output.csv == 预言机（W2 之后无越线）|
+CHECK|W13|W_watermark|PASS|迟到回访/办结生效（T1007 finish 08-12T09:00、sat 5、720 分钟）|T1007={'ticket_no': 'T1007', 'parent_ticket_no': 'T1006', 'accept_time': '2026-08-10T13:00:00', 'std_category': '市容环境', 'channel': 'phone', 'caller_key': 'K3', 'dept_accept': 'D01', 'dept_current': 'D11', 'merged_calls': '1', 'merged_from': 'T1007', 'finish_time': '2026-08-12T09:00:00', 'status': 'F
+CHECK|W14|W_watermark|PASS|迟到来电并入既有主单（T1001 merged_from=T1001|T1002|T2002，calls 5）|T1001={'ticket_no': 'T1001', 'parent_ticket_no': '', 'accept_time': '2026-08-03T09:00:00', 'std_category': '市容环境', 'channel': 'phone', 'caller_key': 'K1', 'dept_accept': 'D01', 'dept_current': 'D11', 'merged_calls': '5', 'merged_from': 'T1001|T1002|T2002', 'finish_time': '2026-08-04T11:00:00', 'stat
+CHECK|W15|W_watermark|PASS|rejects.csv 逐行 == 预言机（edge，15 行）+ detail 合规|
+CHECK|W16|W_watermark|FAIL|rejects.csv 逐行 == 预言机（dev，21 行）+ detail 合规|row 1: ['hotline_01.jsonl', '3', 'B000007', 'TB000007', 'E_FIELD'] || ['hotline_01.jsonl', '2', 'O000001', 'TO000001', 'E_ORPHAN']
+CHECK|W17|W_watermark|FAIL|rejects.csv 逐行 == 预言机（hidden，925 行）+ detail 合规|row 4: ['hotline_01.jsonl', '6', 'B000499', 'TB000499', 'E_TIME'] || ['hotline_01.jsonl', '5', 'O000170', 'TO000170', 'E_ORPHAN']
+CHECK|W18|W_watermark|PASS|原因码枚举闭合 + rejects_by_reason 与明细一致（edge）|codes=[] dq={'E_CATEGORY': 1, 'E_DEPT': 2, 'E_FIELD': 5, 'E_ORPHAN': 2, 'E_PARSE': 2, 'E_TIME': 2, 'E_TYPE': 1} want={'E_CATEGORY': 1, 'E_DEPT': 2, 'E_FIELD': 5, 'E_ORPHAN': 2, 'E_PARSE': 2, 'E_TIME': 2, 'E_TYPE': 1}
+CHECK|W19|W_watermark|PASS|原因码枚举闭合 + rejects_by_reason 与明细一致（dev）|codes=[] dq={'E_CATEGORY': 2, 'E_DEPT': 1, 'E_FIELD': 5, 'E_ORPHAN': 6, 'E_PARSE': 3, 'E_TIME': 2, 'E_TYPE': 2} want={'E_CATEGORY': 2, 'E_DEPT': 1, 'E_FIELD': 5, 'E_ORPHAN': 6, 'E_PARSE': 3, 'E_TIME': 2, 'E_TYPE': 2}
+CHECK|W20|W_watermark|PASS|原因码枚举闭合 + rejects_by_reason 与明细一致（hidden）|codes=[] dq={'E_CATEGORY': 69, 'E_DEPT': 68, 'E_FIELD': 273, 'E_ORPHAN': 307, 'E_PARSE': 3, 'E_TIME': 136, 'E_TYPE': 69} want={'E_CATEGORY': 69, 'E_DEPT': 68, 'E_FIELD': 273, 'E_ORPHAN': 307, 'E_PARSE': 3, 'E_TIME': 136, 'E_TYPE': 69}
+CHECK|W21|W_watermark|PASS|无 call 的 ticket_no 记 E_ORPHAN 且不产出工单（TO1，2 条）|orphans=[('80', 'TO1', 'E_ORPHAN'), ('81', 'TO1', 'E_ORPHAN')]
+CHECK|W22|W_watermark|PASS|同 event_id 重复计入 events_duplicate 且不进 rejects；保留 ingest_time 最早那条（T1036 channel=phone）|dup=1 T1036={'ticket_no': 'T1036', 'parent_ticket_no': '', 'accept_time': '2026-09-10T09:00:00', 'std_category': '市容环境', 'channel': 'phone', 'caller_key': 'K36', 'dept_accept': 'D11', 'dept_current': 'D11', 'merged_calls': '1', 'merged_from': 'T1036', 'finish_time': '', 'status': 'OPEN_OVERDUE', 'sl
+CHECK|W23|W_watermark|PASS|dev/hidden 去重计数 == 预言机|dev=18/18 hid=922/922
+CHECK|W24|W_watermark|PASS|首轮无迟到文件：late_impact.csv 只有表头、late_backfilled=0|rows=0 late=0
+CHECK|O01|O_org|PASS|改革前受理：dept_accept=D01（受理时点归属），dept_current=D11（当前归属）|T1001=D01/D11
+CHECK|O02|O_org|PASS|改革后新代码：T1020 两套口径都等于 D12|T1020=D12/D12
+CHECK|O03|O_org|PASS|current_id 非空即生效：T1015 D17→D16；T1011 D09→D15|T1015=D17/D16 T1011=D09/D15
+CHECK|O04|O_org|PASS|valid_from 含端点：dept D15 在 2026-09-01T00:00:00 有效（T1021 在表）|T1021={'ticket_no': 'T1021', 'parent_ticket_no': '', 'accept_time': '2026-09-01T00:00:00', 'std_category': '劳动就业', 'channel': 'phone', 'caller_key': 'K16', 'dept_accept': 'D15', 'dept_current': 'D15', 'merged_calls': '1', 'merged_from': 'T1021', 'finish_time': '', 'status': 'OPEN_OVERDUE', 'sla_work
+CHECK|O05|O_org|PASS|valid_to 不含端点 + 改革后旧代码失效：E_DEPT 2 条（T1022@D01、T1023@D02）|rej=[('43', 'T1022', 'E_DEPT'), ('44', 'T1023', 'E_DEPT')]
+CHECK|O06|O_org|PASS|org_attribution_diff == 预言机（edge 10 / dev / hidden）|edge=10 dev=498 hid=17074
+CHECK|O07|O_org|PASS|两套口径各落各的部门：2026-08 有 accept/D01 与 current/D11，且 accept/D11、current/D01 都不存在|accept/D01=6 current/D11=7 extra=[('2026-08', 'current', 'D11'), ('2026-08', 'current', 'D12'), ('2026-08', 'current', 'D15'), ('2026-08', 'current', 'D16')]
+CHECK|O08|O_org|PASS|两套口径工单总数都等于 tickets.csv 行数|accept=28 current=28 tickets=28
+CHECK|I01|I_idem|PASS|同输入连跑两次：edge 全部产物 sha256 一致|diff=[]
+CHECK|I02|I_idem|PASS|同输入连跑两次：dev 全部产物 sha256 一致|diff=[]
+CHECK|I03|I_idem|PASS|--resume 同参数重跑：退出码 0 且全部产物逐字节不变|diff=[]
+CHECK|I04|I_idem|PASS|内容未变的月份分区文件在 --resume 时不被重写（2026-10 mtime/inode 不变）|ino 3425564→3425564 mtime_ns 1798626616921297348→1798626616921297348
+CHECK|I05|I_idem|PASS|state.partitions 记录的 sha256 与分区文件一致（迟到回填后）|
+CHECK|I06|I_idem|PASS|分区目录无 .tmp 残留|left=[]
+CHECK|I07|I_idem|PASS|hidden 规模（约 77k 事件）单次运行 < 120 s|secs=1.57
+CHECK|I08|I_idem|PASS|不带 --resume 时 partitions 先清空（旧月份目录被删）|stale_exists=False
+CHECK|A01|A_audit|PASS|事件总账守恒（edge）|total=83 valid=69 dup=1 applied=65 beyond=4 rej=15 orph=2 tickets=28 rows=28
+CHECK|A02|A_audit|PASS|事件总账守恒（dev）|total=2325 valid=2292 dup=18 applied=2280 beyond=12 rej=21 orph=6 tickets=616 rows=616
+CHECK|A03|A_audit|PASS|事件总账守恒（hidden）|total=77274 valid=75734 dup=922 applied=75038 beyond=696 rej=925 orph=307 tickets=20382 rows=20382
+CHECK|A04|A_audit|PASS|dq_report.json 整体 == 预言机（edge）|
+CHECK|A05|A_audit|PASS|dq_report.json 整体 == 预言机（dev）|
+CHECK|A06|A_audit|FAIL|dq_report.json 整体 == 预言机（hidden）|subtickets got=4515 want=4528
+CHECK|A07|A_audit|PASS|state.json == 预言机（水位线/主单清单/分区 sha256/counts，edge）|wm=2026-10-31T23:59:59 ntickets=28 nparts=3
+CHECK|A08|A_audit|PASS|state.json == 预言机（水位线/主单清单/分区 sha256/counts，dev）|wm=2026-08-19T23:59:59 ntickets=616 nparts=4
+CHECK|A09|A_audit|FAIL|state.json == 预言机（水位线/主单清单/分区 sha256/counts，hidden）|wm=2026-08-27T23:59:59 ntickets=20382 nparts=4
+CHECK|A10|A_audit|PASS|merged_groups / subtickets / org_attribution_diff 可由工单表复算（edge）|calc=2/1/10 dq=2/1/10
+CHECK|A11|A_audit|PASS|merged_groups / subtickets / org_attribution_diff 可由工单表复算（dev）|calc=4/132/498 dq=4/132/498
+CHECK|A12|A_audit|PASS|月报与工单表交叉对平（工单数/来电数，edge）|acc=28 cur=28 rows=28 calls=33/33
+CHECK|A13|A_audit|PASS|月报与工单表交叉对平（工单数/来电数，dev）|acc=616 cur=616 rows=616 calls=725/725
+CHECK|A14|A_audit|PASS|月报与工单表交叉对平（工单数/来电数，hidden）|acc=20382 cur=20382 rows=20382 calls=24226/24226
+CHECK|A15|A_audit|PASS|迟到回填后月报仍与工单表对平且行数 == 预言机|rows=32 want=32
+SUMMARY|total=94|passed=88|failed=6
