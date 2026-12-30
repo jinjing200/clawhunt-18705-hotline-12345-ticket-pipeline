@@ -10,3 +10,4 @@
 2026-12-30 17:50 CST meta.json/meta-files.json 生成并 --check 通过；推 GitHub（api.github.com 可用，github.com:443 被墙 → 走 Git Data API 推）
 2026-12-30 17:56 CST 终检（当前盘面）：verify --mode all ok=true（oracle 94/94 reward 1.0 2.88s / empty 0.0 11/94 / determinism 3/3 / mutants 15/15 + 等价 1/1 46.4s）；audit 15/15 1.2s；mkmeta --check mismatch=0
 2026-12-30 17:57 CST GitHub 已推：https://github.com/jinjing200/clawhunt-18705-hotline-12345-ticket-pipeline（main，89 文件，meta-files 77 文件 27,104,765 字节，remote blob sha 与本地一致）
+2026-12-30 18:30 CST 接单参谋：README 重写为 8.0KB 含客户 6 条 AC 逐条命令/预期输出对照表（§2）+ 已知缺口 R1/R2；新建 docs/model_trial.md（进行中版本，含隔离设置与 TRIAL.log 原文，回执后替换数字）；18:28 实测 test.sh 快跑：reward.txt=1、94/94、reward.json 一致
