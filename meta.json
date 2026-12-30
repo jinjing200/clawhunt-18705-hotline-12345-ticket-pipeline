@@ -4,10 +4,10 @@
  "difficulty": "expert",
  "meta_files": {
   "algorithm": "sha256",
-  "count": 77,
+  "count": 78,
   "file": "meta-files.json",
-  "generated_at": "2026-12-30T18:02:11+0800",
-  "total_bytes": 27105272
+  "generated_at": "2026-12-30T18:28:41+0800",
+  "total_bytes": 27112795
  },
  "problem_id": 18705,
  "task_id": "#09692",
