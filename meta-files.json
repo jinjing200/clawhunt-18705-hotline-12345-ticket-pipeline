@@ -1,8 +1,8 @@
 {
  "algorithm": "sha256",
  "count": 78,
- "total_bytes": 27117993,
- "generated_at": "2026-12-30T18:33:55+0800",
+ "total_bytes": 27117209,
+ "generated_at": "2026-12-30T18:33:47+0800",
  "root": "clawhunt-18705-hotline-12345-ticket-pipeline",
  "files": [
   {
@@ -22,8 +22,8 @@
   },
   {
    "path": "PROGRESS.log",
-   "bytes": 4161,
-   "sha256": "9ea5e49b61403e2e00296e22d92d7c73fd79f8d7ab6ca298fd5994a0f07fdeb9"
+   "bytes": 3678,
+   "sha256": "75835db5b55a714a2e2d4a0a1904446141600f69654ddb1af2ac5cb7e4a6fb7c"
   },
   {
    "path": "README.md",
@@ -67,8 +67,8 @@
   },
   {
    "path": "docs/model_trial.md",
-   "bytes": 5821,
-   "sha256": "a5738aa737aa07fa6a1dc5331d0f4a981e2e5269112d46a96231c7e0ae867af4"
+   "bytes": 5520,
+   "sha256": "db2a0e2c489cf61f57adacf505cfdc36f5b6fbff11606c1d449b34907bf83612"
   },
   {
    "path": "docs/mutation_report.md",
